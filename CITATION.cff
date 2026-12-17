@@ -8,6 +8,7 @@ authors:
     website: "https://dartsnightly.com"
 version: "2026.12.17"
 date-released: "2026-12-17"
+doi: "10.5281/zenodo.25319077"
 license: CC-BY-4.0
 url: "https://dartsnightly.com/data-license"
 repository: "https://github.com/nightlydata-official/darts-analytics-open-data"

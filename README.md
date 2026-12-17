@@ -27,6 +27,7 @@ ds = load_dataset("nightlydata/darts-analytics-open-data", "players")
 - GitHub: https://github.com/nightlydata-official/darts-analytics-open-data
 - Hugging Face: https://huggingface.co/datasets/nightlydata/darts-analytics-open-data
 - Kaggle: https://www.kaggle.com/datasets/nightlydata/darts-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.25319077
 - Live JSON API: https://dartsnightly.com/api/open
 - Column types and descriptions: `datapackage.json`
 
@@ -224,19 +225,21 @@ Live JSON: https://dartsnightly.com/api/open?part=upsets
 ### tournament-odds
 Our tournament simulations (10,000 runs) for televised events in progress: each player's probability of reaching each stage and of winning.
 
-- `data/tournament-odds.csv` (695 rows, 9 columns)
+- `data/tournament-odds.csv` (696 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=tournament-odds
 
 ### order-of-merit-projection
 The Order of Merit projected to the end of the event in progress from the same simulations: money now and expected, rank now and expected, and the chance of finishing No. 1, top 16, top 32 and top 64.
 
-- `data/order-of-merit-projection.csv` (161 rows, 13 columns)
+- `data/order-of-merit-projection.csv` (162 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-projection
 
 
 ## How to cite
+DOI: [10.5281/zenodo.25319077](https://doi.org/10.5281/zenodo.25319077) (Zenodo, always resolves to the latest version)
+
 
 > Source: Darts Nightly, dartsnightly.com (CC BY 4.0)
 
@@ -249,7 +252,8 @@ Full terms: https://dartsnightly.com/data-license
   author    = {Darts Nightly},
   year      = {2026},
   publisher = {Zenodo},
-  url       = {https://dartsnightly.com/data-license}
+  url       = {https://dartsnightly.com/data-license},
+  doi       = {10.5281/zenodo.25319077}
 }
 ```
 
