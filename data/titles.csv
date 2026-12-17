@@ -1,0 +1,970 @@
+participant_id,name,kind,series,season,tournament_id,date
+11902,Martin Schindler,major,players-championship-finals,2026,10872,2026-11-29
+11788,Gerwyn Price,major,grand-slam,2026,10871,2026-11-22
+38498,Tommy Morris,tour,players-championship,2026,10793,2026-11-05
+32102,Luke Humphries,tour,players-championship,2026,10792,2026-11-04
+11843,Chris Dobey,tour,players-championship,2026,10791,2026-10-29
+38279,Charlie Manby,tour,players-championship,2026,10790,2026-10-28
+754,Ross Smith,major,european-championship,2026,10870,2026-10-25
+33014,Niels Zonneveld,tour,european-tour,2026,10824,2026-10-18
+30859,Jonny Clayton,tour,european-tour,2026,10823,2026-10-11
+32102,Luke Humphries,major,world-grand-prix,2026,10869,2026-10-04
+2771,Karel Sedlacek,tour,players-championship,2026,10788,2026-09-23
+2040,Cameron Menzies,tour,players-championship,2026,10787,2026-09-22
+754,Ross Smith,tour,world-series-finals,2026,10868,2026-09-20
+22,James Wade,tour,european-tour,2026,10822,2026-09-13
+40676,Luke Littler,tour,european-tour,2026,10821,2026-09-06
+754,Ross Smith,tour,european-tour,2026,10820,2026-08-30
+32102,Luke Humphries,tour,players-championship,2026,10786,2026-08-26
+30844,Jermaine Wattimena,tour,players-championship,2026,10785,2026-08-25
+22,James Wade,tour,world-series,2026,10867,2026-08-22
+30859,Jonny Clayton,tour,world-series,2026,10866,2026-08-15
+36287,Sebastian Bialecki,tour,players-championship,2026,10781,2026-07-29
+39687,Henry Coates,tour,players-championship,2026,10780,2026-07-28
+40676,Luke Littler,major,world-matchplay,2026,10864,2026-07-26
+224,Krzysztof Ratajski,tour,european-tour,2026,10819,2026-07-12
+11156,Gabriel Clemens,tour,players-championship,2026,10777,2026-07-07
+2040,Cameron Menzies,tour,players-championship,2026,10776,2026-07-06
+32102,Luke Humphries,tour,world-series,2026,10862,2026-06-27
+32956,Wessel Nijman,tour,european-tour,2026,10818,2026-06-21
+31041,Rob Cross,tour,players-championship,2026,10775,2026-06-17
+32956,Wessel Nijman,tour,players-championship,2026,10774,2026-06-16
+19,Michael van Gerwen,tour,world-series,2026,10860,2026-06-06
+754,Ross Smith,tour,players-championship,2026,10773,2026-06-03
+31031,Jeffrey De Graaf,tour,players-championship,2026,10772,2026-06-02
+11804,Luke Woodhouse,tour,european-tour,2026,10817,2026-05-31
+40676,Luke Littler,major,premier-league,2026,10718,2026-05-28
+754,Ross Smith,tour,european-tour,2026,10816,2026-05-24
+11804,Luke Woodhouse,tour,players-championship,2026,10769,2026-05-19
+32102,Luke Humphries,tour,players-championship,2026,10768,2026-05-18
+231,Andrew Gilding,tour,players-championship,2026,10767,2026-05-13
+19,Michael van Gerwen,tour,players-championship,2026,10766,2026-05-12
+38552,Josh Rock,tour,european-tour,2026,10815,2026-05-10
+32956,Wessel Nijman,tour,players-championship,2026,10765,2026-05-05
+32895,Kevin Doets,tour,players-championship,2026,10764,2026-05-04
+32956,Wessel Nijman,tour,players-championship,2026,10763,2026-04-28
+36640,Beau Greaves,tour,players-championship,2026,10762,2026-04-27
+11788,Gerwyn Price,tour,european-tour,2026,10814,2026-04-19
+32956,Wessel Nijman,tour,players-championship,2026,10759,2026-04-14
+11843,Chris Dobey,tour,players-championship,2026,10758,2026-04-13
+11821,Nathan Aspinall,tour,european-tour,2026,10813,2026-04-06
+32956,Wessel Nijman,tour,players-championship,2026,10755,2026-03-31
+32037,Ryan Searle,tour,players-championship,2026,10754,2026-03-30
+32102,Luke Humphries,tour,european-tour,2026,10812,2026-03-22
+32956,Wessel Nijman,tour,european-tour,2026,10811,2026-03-15
+40676,Luke Littler,major,uk-open,2026,10859,2026-03-08
+11788,Gerwyn Price,tour,players-championship,2026,10753,2026-02-25
+754,Ross Smith,tour,players-championship,2026,10752,2026-02-24
+40676,Luke Littler,tour,european-tour,2026,10810,2026-02-22
+32102,Luke Humphries,tour,players-championship,2026,10749,2026-02-17
+11843,Chris Dobey,tour,players-championship,2026,10748,2026-02-16
+32956,Wessel Nijman,tour,players-championship,2026,10745,2026-02-10
+22,James Wade,tour,players-championship,2026,10744,2026-02-09
+40676,Luke Littler,major,masters,2026,10701,2026-02-01
+40676,Luke Littler,tour,world-series,2026,10856,2026-01-20
+19,Michael van Gerwen,tour,world-series,2026,10855,2026-01-16
+40676,Luke Littler,major,world-championship,2025,10639,2026-01-03
+40676,Luke Littler,major,players-championship-finals,2025,10637,2025-11-23
+40676,Luke Littler,major,grand-slam,2025,10636,2025-11-16
+32956,Wessel Nijman,tour,players-championship,2025,10551,2025-10-30
+11843,Chris Dobey,tour,players-championship,2025,10550,2025-10-29
+33091,Gian van Veen,major,european-championship,2025,10635,2025-10-26
+11821,Nathan Aspinall,tour,european-tour,2025,10406,2025-10-19
+40676,Luke Littler,tour,players-championship,2025,10549,2025-10-15
+30844,Jermaine Wattimena,tour,players-championship,2025,10548,2025-10-14
+40676,Luke Littler,major,world-grand-prix,2025,10634,2025-10-12
+32956,Wessel Nijman,tour,players-championship,2025,10547,2025-10-02
+754,Ross Smith,tour,players-championship,2025,10546,2025-10-01
+32037,Ryan Searle,tour,players-championship,2025,10545,2025-09-30
+876,Stephen Bunting,tour,european-tour,2025,10405,2025-09-28
+34874,Niko Springer,tour,european-tour,2025,10404,2025-09-21
+19,Michael van Gerwen,tour,world-series-finals,2025,10640,2025-09-14
+81,Joe Cullen,tour,players-championship,2025,10542,2025-09-10
+11788,Gerwyn Price,tour,players-championship,2025,10541,2025-09-09
+32102,Luke Humphries,tour,european-tour,2025,10403,2025-09-07
+40676,Luke Littler,tour,european-tour,2025,10402,2025-08-31
+876,Stephen Bunting,tour,players-championship,2025,10540,2025-08-26
+31031,Jeffrey De Graaf,tour,players-championship,2025,10539,2025-08-25
+40676,Luke Littler,tour,world-series,2025,10631,2025-08-16
+40676,Luke Littler,tour,world-series,2025,10630,2025-08-09
+30844,Jermaine Wattimena,tour,players-championship,2025,10530,2025-07-30
+36287,Sebastian Bialecki,tour,players-championship,2025,10513,2025-07-29
+40676,Luke Littler,major,world-matchplay,2025,10632,2025-07-27
+11788,Gerwyn Price,tour,european-tour,2025,10401,2025-07-13
+32078,Bradley Brooks,tour,players-championship,2025,10510,2025-07-09
+36314,Damon Heta,tour,players-championship,2025,10509,2025-07-08
+11788,Gerwyn Price,tour,world-series,2025,10629,2025-07-05
+32102,Luke Humphries,tour,world-series,2025,10627,2025-06-29
+22,James Wade,tour,players-championship,2025,10506,2025-06-19
+876,Stephen Bunting,tour,players-championship,2025,10505,2025-06-18
+11843,Chris Dobey,tour,players-championship,2025,10504,2025-06-17
+876,Stephen Bunting,tour,world-series,2025,10626,2025-06-07
+11821,Nathan Aspinall,tour,european-tour,2025,10400,2025-06-01
+32102,Luke Humphries,major,premier-league,2025,10426,2025-05-29
+30859,Jonny Clayton,tour,european-tour,2025,10399,2025-05-25
+754,Ross Smith,tour,players-championship,2025,10501,2025-05-13
+224,Krzysztof Ratajski,tour,players-championship,2025,10500,2025-05-12
+4,Gary Anderson,tour,european-tour,2025,10398,2025-05-04
+11902,Martin Schindler,tour,european-tour,2025,10397,2025-04-27
+19,Michael van Gerwen,tour,european-tour,2025,10396,2025-04-21
+30859,Jonny Clayton,tour,players-championship,2025,10499,2025-04-15
+36314,Damon Heta,tour,players-championship,2025,10498,2025-04-14
+11788,Gerwyn Price,tour,players-championship,2025,10497,2025-04-09
+2040,Cameron Menzies,tour,players-championship,2025,10496,2025-04-08
+876,Stephen Bunting,tour,european-tour,2025,10395,2025-04-06
+38552,Josh Rock,tour,players-championship,2025,10493,2025-04-01
+11788,Gerwyn Price,tour,players-championship,2025,10492,2025-03-31
+11821,Nathan Aspinall,tour,european-tour,2025,10394,2025-03-23
+11902,Martin Schindler,tour,players-championship,2025,10491,2025-03-18
+4,Gary Anderson,tour,players-championship,2025,10490,2025-03-17
+33091,Gian van Veen,tour,players-championship,2025,10489,2025-03-12
+81,Joe Cullen,tour,players-championship,2025,10488,2025-03-11
+40676,Luke Littler,tour,european-tour,2025,10393,2025-03-09
+40676,Luke Littler,major,uk-open,2025,10413,2025-03-02
+32037,Ryan Searle,tour,players-championship,2025,10485,2025-02-18
+11843,Chris Dobey,tour,players-championship,2025,10484,2025-02-17
+11788,Gerwyn Price,tour,players-championship,2025,10481,2025-02-11
+31041,Rob Cross,tour,players-championship,2025,10480,2025-02-10
+32102,Luke Humphries,major,masters,2025,10412,2025-02-02
+31041,Rob Cross,tour,world-series,2025,10391,2025-01-25
+876,Stephen Bunting,tour,world-series,2025,10390,2025-01-17
+40676,Luke Littler,major,world-championship,2024,10268,2025-01-03
+32102,Luke Humphries,major,players-championship-finals,2024,10266,2024-11-24
+40676,Luke Littler,major,grand-slam,2024,10265,2024-11-17
+38552,Josh Rock,tour,players-championship,2024,10233,2024-10-31
+2040,Cameron Menzies,tour,players-championship,2024,10232,2024-10-30
+31028,Ritchie Edhouse,major,european-championship,2024,10264,2024-10-27
+32102,Luke Humphries,tour,european-tour,2024,10255,2024-10-20
+33876,Wesley Plaisier,tour,players-championship,2024,10230,2024-10-16
+19,Michael van Gerwen,tour,players-championship,2024,10229,2024-10-15
+30829,Mike De Decker,major,world-grand-prix,2024,10263,2024-10-13
+32102,Luke Humphries,tour,players-championship,2024,10228,2024-10-03
+11843,Chris Dobey,tour,players-championship,2024,10227,2024-10-02
+32956,Wessel Nijman,tour,players-championship,2024,10226,2024-10-01
+11902,Martin Schindler,tour,european-tour,2024,10253,2024-09-29
+142,Dave Chisnall,tour,players-championship,2024,10225,2024-09-25
+4,Gary Anderson,tour,players-championship,2024,10224,2024-09-24
+19,Michael van Gerwen,tour,european-tour,2024,10251,2024-09-22
+19,Michael van Gerwen,tour,players-championship,2024,10223,2024-09-18
+40676,Luke Littler,tour,players-championship,2024,10222,2024-09-17
+40676,Luke Littler,tour,world-series-finals,2024,10262,2024-09-15
+142,Dave Chisnall,tour,european-tour,2024,10249,2024-09-08
+139,Peter Wright,tour,european-tour,2024,10247,2024-09-01
+11843,Chris Dobey,tour,players-championship,2024,10218,2024-08-22
+36314,Damon Heta,tour,players-championship,2024,10217,2024-08-21
+32102,Luke Humphries,tour,world-series,2024,10273,2024-08-17
+11788,Gerwyn Price,tour,world-series,2024,10274,2024-08-10
+38552,Josh Rock,tour,players-championship,2024,10216,2024-08-02
+30829,Mike De Decker,tour,players-championship,2024,10215,2024-08-01
+40676,Luke Littler,tour,players-championship,2024,10214,2024-07-31
+32102,Luke Humphries,major,world-matchplay,2024,10260,2024-07-21
+30859,Jonny Clayton,tour,players-championship,2024,10211,2024-07-03
+754,Ross Smith,tour,players-championship,2024,10210,2024-07-02
+142,Dave Chisnall,tour,european-tour,2024,10246,2024-06-23
+40676,Luke Littler,tour,world-series,2024,10270,2024-06-15
+34245,Dimitri Van den Bergh,tour,players-championship,2024,10207,2024-06-12
+37349,Alan Soutar,tour,players-championship,2024,10206,2024-06-11
+11788,Gerwyn Price,tour,world-series,2024,10269,2024-06-08
+31041,Rob Cross,tour,world-series,2024,10271,2024-06-02
+38552,Josh Rock,tour,european-tour,2024,10245,2024-05-26
+40676,Luke Littler,major,premier-league,2024,10186,2024-05-23
+31041,Rob Cross,tour,european-tour,2024,10243,2024-05-12
+136,Brendan Dolan,tour,players-championship,2024,10203,2024-05-07
+104,Michael Smith,tour,players-championship,2024,10202,2024-05-06
+40676,Luke Littler,tour,european-tour,2024,10241,2024-04-28
+4,Gary Anderson,tour,european-tour,2024,10239,2024-04-21
+11902,Martin Schindler,tour,european-tour,2024,10238,2024-04-14
+31356,Danny Noppert,tour,players-championship,2024,10199,2024-04-09
+11843,Chris Dobey,tour,players-championship,2024,10198,2024-04-08
+32102,Luke Humphries,tour,european-tour,2024,10237,2024-04-01
+142,Dave Chisnall,tour,players-championship,2024,10197,2024-03-19
+317,Raymond van Barneveld,tour,players-championship,2024,10196,2024-03-18
+40676,Luke Littler,tour,european-tour,2024,10235,2024-03-10
+34245,Dimitri Van den Bergh,major,uk-open,2024,10258,2024-03-03
+36314,Damon Heta,tour,players-championship,2024,10193,2024-02-20
+32037,Ryan Searle,tour,players-championship,2024,10192,2024-02-19
+4,Gary Anderson,tour,players-championship,2024,10188,2024-02-13
+40676,Luke Littler,tour,players-championship,2024,10375,2024-02-12
+876,Stephen Bunting,major,masters,2024,10189,2024-02-04
+19,Michael van Gerwen,tour,world-series,2024,10257,2024-01-27
+40676,Luke Littler,tour,world-series,2024,10256,2024-01-19
+32102,Luke Humphries,major,world-championship,2023,10119,2024-01-03
+32102,Luke Humphries,major,players-championship-finals,2023,10118,2023-11-26
+32102,Luke Humphries,major,grand-slam,2023,10116,2023-11-19
+142,Dave Chisnall,tour,players-championship,2023,10024,2023-11-02
+11788,Gerwyn Price,tour,players-championship,2023,10023,2023-11-01
+139,Peter Wright,major,european-championship,2023,10117,2023-10-29
+754,Ross Smith,tour,players-championship,2023,10022,2023-10-21
+1951,Radek Szaganski,tour,players-championship,2023,10021,2023-10-20
+31501,Ryan Joyce,tour,players-championship,2023,10020,2023-10-19
+4,Gary Anderson,tour,players-championship,2023,10019,2023-10-18
+33672,Ricardo Pietreczko,tour,european-tour,2023,10091,2023-10-15
+32102,Luke Humphries,major,world-grand-prix,2023,10115,2023-10-08
+4,Gary Anderson,tour,players-championship,2023,10018,2023-09-29
+142,Dave Chisnall,tour,players-championship,2023,10016,2023-09-28
+31356,Danny Noppert,tour,players-championship,2023,10015,2023-09-27
+142,Dave Chisnall,tour,european-tour,2023,10090,2023-09-24
+19,Michael van Gerwen,tour,world-series-finals,2023,10114,2023-09-17
+224,Krzysztof Ratajski,tour,european-tour,2023,10089,2023-09-10
+11788,Gerwyn Price,tour,players-championship,2023,10012,2023-09-05
+32102,Luke Humphries,tour,players-championship,2023,10011,2023-09-04
+32079,Callan Rydz,tour,players-championship,2023,10010,2023-09-03
+11788,Gerwyn Price,tour,players-championship,2023,10007,2023-08-27
+11788,Gerwyn Price,tour,players-championship,2023,10006,2023-08-26
+31041,Rob Cross,tour,world-series,2023,10113,2023-08-12
+31041,Rob Cross,tour,world-series,2023,10112,2023-08-05
+11821,Nathan Aspinall,major,world-matchplay,2023,10111,2023-07-23
+36314,Damon Heta,tour,players-championship,2023,10005,2023-07-11
+32102,Luke Humphries,tour,players-championship,2023,10004,2023-07-10
+19,Michael van Gerwen,tour,world-series,2023,10157,2023-07-08
+32102,Luke Humphries,tour,european-tour,2023,10088,2023-07-02
+36314,Damon Heta,tour,players-championship,2023,10003,2023-06-13
+104,Michael Smith,tour,players-championship,2023,10002,2023-06-12
+19,Michael van Gerwen,tour,world-series,2023,10109,2023-06-04
+31041,Rob Cross,tour,european-tour,2023,10087,2023-05-28
+19,Michael van Gerwen,major,premier-league,2023,10108,2023-05-25
+30859,Jonny Clayton,tour,players-championship,2023,10001,2023-05-21
+31041,Rob Cross,tour,players-championship,2023,10000,2023-05-20
+139,Peter Wright,tour,european-tour,2023,10086,2023-05-14
+19,Michael van Gerwen,tour,european-tour,2023,10032,2023-05-07
+142,Dave Chisnall,tour,european-tour,2023,10031,2023-04-30
+30859,Jonny Clayton,tour,european-tour,2023,10030,2023-04-23
+246,Dirk van Duijvenbode,tour,players-championship,2023,9997,2023-04-16
+224,Krzysztof Ratajski,tour,players-championship,2023,9996,2023-04-15
+104,Michael Smith,tour,european-tour,2023,10029,2023-04-10
+11788,Gerwyn Price,tour,european-tour,2023,10028,2023-04-02
+11788,Gerwyn Price,tour,european-tour,2023,10027,2023-03-26
+4,Gary Anderson,tour,players-championship,2023,9993,2023-03-20
+19,Michael van Gerwen,tour,players-championship,2023,9992,2023-03-19
+246,Dirk van Duijvenbode,tour,players-championship,2023,9989,2023-03-12
+754,Ross Smith,tour,players-championship,2023,9988,2023-03-11
+231,Andrew Gilding,major,uk-open,2023,10120,2023-03-05
+142,Dave Chisnall,tour,european-tour,2023,10026,2023-02-26
+246,Dirk van Duijvenbode,tour,players-championship,2023,9985,2023-02-19
+156,Kim Huybrechts,tour,players-championship,2023,9984,2023-02-18
+31356,Danny Noppert,tour,players-championship,2023,9976,2023-02-12
+32037,Ryan Searle,tour,players-championship,2023,9975,2023-02-11
+11843,Chris Dobey,major,masters,2023,10017,2023-01-29
+139,Peter Wright,tour,world-series,2023,9946,2023-01-21
+104,Michael Smith,tour,world-series,2023,9945,2023-01-13
+104,Michael Smith,major,world-championship,2022,9934,2023-01-03
+19,Michael van Gerwen,major,players-championship-finals,2022,9932,2022-11-27
+104,Michael Smith,major,grand-slam,2022,9931,2022-11-20
+22,James Wade,tour,players-championship,2022,9824,2022-11-05
+11788,Gerwyn Price,tour,players-championship,2022,9823,2022-11-04
+754,Ross Smith,major,european-championship,2022,9944,2022-10-30
+38552,Josh Rock,tour,players-championship,2022,9779,2022-10-23
+31041,Rob Cross,tour,players-championship,2022,9778,2022-10-22
+36314,Damon Heta,tour,players-championship,2022,9885,2022-10-21
+142,Dave Chisnall,tour,players-championship,2022,9777,2022-10-20
+36314,Damon Heta,tour,european-tour,2022,9913,2022-10-16
+19,Michael van Gerwen,major,world-grand-prix,2022,9922,2022-10-09
+142,Dave Chisnall,tour,european-tour,2022,9912,2022-09-25
+11788,Gerwyn Price,tour,world-series-finals,2022,9937,2022-09-18
+139,Peter Wright,tour,european-tour,2022,9911,2022-09-11
+81,Joe Cullen,tour,european-tour,2022,9910,2022-09-04
+11788,Gerwyn Price,tour,world-series,2022,9890,2022-08-27
+30859,Jonny Clayton,tour,world-series,2022,9889,2022-08-20
+19,Michael van Gerwen,tour,world-series,2022,9888,2022-08-13
+31041,Rob Cross,tour,players-championship,2022,9776,2022-08-05
+741,Keegan Brown,tour,players-championship,2022,9775,2022-08-04
+11821,Nathan Aspinall,tour,players-championship,2022,9774,2022-08-03
+19,Michael van Gerwen,major,world-matchplay,2022,9785,2022-07-24
+136,Brendan Dolan,tour,players-championship,2022,9773,2022-07-11
+133,Adrian Lewis,tour,players-championship,2022,9771,2022-07-10
+31356,Danny Noppert,tour,players-championship,2022,9770,2022-07-09
+246,Dirk van Duijvenbode,tour,players-championship,2022,9769,2022-07-08
+32102,Luke Humphries,tour,european-tour,2022,9909,2022-07-03
+34245,Dimitri Van den Bergh,tour,world-series,2022,9903,2022-06-25
+36712,Scott Williams,tour,players-championship,2022,9768,2022-06-15
+104,Michael Smith,tour,players-championship,2022,9767,2022-06-14
+19,Michael van Gerwen,major,premier-league,2022,9782,2022-06-13
+34245,Dimitri Van den Bergh,tour,world-series,2022,9887,2022-06-11
+104,Michael Smith,tour,world-series,2022,9783,2022-06-05
+104,Michael Smith,tour,european-tour,2022,9908,2022-05-29
+32102,Luke Humphries,tour,european-tour,2022,9907,2022-05-22
+32102,Luke Humphries,tour,european-tour,2022,9906,2022-05-15
+104,Michael Smith,tour,players-championship,2022,9766,2022-05-11
+104,Michael Smith,tour,players-championship,2022,9765,2022-05-10
+19,Michael van Gerwen,tour,european-tour,2022,9905,2022-05-08
+19,Michael van Gerwen,tour,european-tour,2022,9904,2022-05-01
+32102,Luke Humphries,tour,european-tour,2022,9822,2022-04-18
+11821,Nathan Aspinall,tour,players-championship,2022,9764,2022-04-10
+246,Dirk van Duijvenbode,tour,players-championship,2022,9763,2022-04-09
+32037,Ryan Searle,tour,players-championship,2022,9762,2022-04-03
+19,Michael van Gerwen,tour,players-championship,2022,9761,2022-04-02
+35330,Danny Jansen,tour,players-championship,2022,9760,2022-04-01
+19,Michael van Gerwen,tour,players-championship,2022,9759,2022-03-27
+11788,Gerwyn Price,tour,players-championship,2022,9758,2022-03-26
+2712,Jim Williams,tour,players-championship,2022,9757,2022-03-20
+36314,Damon Heta,tour,players-championship,2022,9756,2022-03-19
+19,Michael van Gerwen,tour,european-tour,2022,9821,2022-03-13
+31356,Danny Noppert,major,uk-open,2022,9830,2022-03-06
+11788,Gerwyn Price,tour,european-tour,2022,9820,2022-02-27
+81,Joe Cullen,tour,players-championship,2022,9755,2022-02-13
+81,Joe Cullen,tour,players-championship,2022,9754,2022-02-12
+139,Peter Wright,tour,players-championship,2022,9752,2022-02-06
+32102,Luke Humphries,tour,players-championship,2022,9751,2022-02-05
+81,Joe Cullen,major,masters,2022,9728,2022-01-30
+139,Peter Wright,major,world-championship,2021,9716,2022-01-03
+139,Peter Wright,major,players-championship-finals,2021,9620,2021-11-28
+11788,Gerwyn Price,major,grand-slam,2021,9715,2021-11-21
+224,Krzysztof Ratajski,tour,players-championship,2021,9711,2021-11-04
+19,Michael van Gerwen,tour,players-championship,2021,9710,2021-11-03
+11843,Chris Dobey,tour,players-championship,2021,9709,2021-11-02
+30859,Jonny Clayton,tour,world-series-finals,2021,9622,2021-10-31
+104,Michael Smith,tour,players-championship,2021,9708,2021-10-22
+31041,Rob Cross,tour,players-championship,2021,9707,2021-10-21
+32079,Callan Rydz,tour,players-championship,2021,9706,2021-10-20
+34245,Dimitri Van den Bergh,tour,players-championship,2021,9705,2021-10-19
+31041,Rob Cross,major,european-championship,2021,9717,2021-10-17
+30859,Jonny Clayton,major,world-grand-prix,2021,9621,2021-10-09
+11788,Gerwyn Price,tour,european-tour,2021,9713,2021-09-26
+19,Michael van Gerwen,tour,world-series,2021,9623,2021-09-18
+11788,Gerwyn Price,tour,european-tour,2021,9712,2021-09-05
+139,Peter Wright,tour,players-championship,2021,9692,2021-08-04
+32037,Ryan Searle,tour,players-championship,2021,9691,2021-08-03
+11788,Gerwyn Price,tour,players-championship,2021,9690,2021-08-02
+139,Peter Wright,major,world-matchplay,2021,9618,2021-07-25
+139,Peter Wright,tour,players-championship,2021,9631,2021-07-08
+754,Ross Smith,tour,players-championship,2021,9630,2021-07-07
+11843,Chris Dobey,tour,players-championship,2021,9629,2021-07-06
+876,Stephen Bunting,tour,players-championship,2021,9628,2021-07-05
+139,Peter Wright,tour,players-championship,2021,9627,2021-06-17
+34051,Jose De Sousa,tour,players-championship,2021,9626,2021-06-16
+34051,Jose De Sousa,tour,players-championship,2021,9625,2021-06-15
+81,Joe Cullen,tour,players-championship,2021,9624,2021-06-14
+30859,Jonny Clayton,major,premier-league,2021,9617,2021-05-28
+34245,Dimitri Van den Bergh,tour,players-championship,2021,9600,2021-04-27
+246,Dirk van Duijvenbode,tour,players-championship,2021,9599,2021-04-26
+104,Michael Smith,tour,players-championship,2021,9598,2021-04-25
+34051,Jose De Sousa,tour,players-championship,2021,9597,2021-04-24
+139,Peter Wright,tour,players-championship,2021,9596,2021-03-19
+30859,Jonny Clayton,tour,players-championship,2021,9595,2021-03-18
+11788,Gerwyn Price,tour,players-championship,2021,9594,2021-03-17
+136,Brendan Dolan,tour,players-championship,2021,9593,2021-03-16
+22,James Wade,major,uk-open,2021,9588,2021-03-07
+30859,Jonny Clayton,tour,players-championship,2021,9592,2021-02-28
+317,Raymond van Barneveld,tour,players-championship,2021,9591,2021-02-27
+32079,Callan Rydz,tour,players-championship,2021,9590,2021-02-26
+81,Joe Cullen,tour,players-championship,2021,9589,2021-02-25
+30859,Jonny Clayton,major,masters,2021,9565,2021-01-31
+11788,Gerwyn Price,major,world-championship,2020,9395,2021-01-03
+19,Michael van Gerwen,major,players-championship-finals,2020,9394,2020-11-29
+34051,Jose De Sousa,major,grand-slam,2020,9393,2020-11-24
+81,Joe Cullen,tour,players-championship,2020,9561,2020-11-14
+139,Peter Wright,tour,players-championship,2020,9560,2020-11-13
+11788,Gerwyn Price,tour,players-championship,2020,9559,2020-11-12
+104,Michael Smith,tour,players-championship,2020,9558,2020-11-11
+104,Michael Smith,tour,players-championship,2020,9557,2020-11-10
+139,Peter Wright,major,european-championship,2020,9392,2020-11-01
+81,Joe Cullen,tour,european-tour,2020,9485,2020-10-25
+34051,Jose De Sousa,tour,european-tour,2020,9478,2020-10-18
+859,Glen Durrant,major,premier-league,2020,9344,2020-10-15
+11788,Gerwyn Price,major,world-grand-prix,2020,9390,2020-10-12
+168,Devon Petersen,tour,european-tour,2020,9552,2020-09-27
+11788,Gerwyn Price,tour,world-series-finals,2020,9391,2020-09-20
+11788,Gerwyn Price,tour,players-championship,2020,9541,2020-09-16
+11788,Gerwyn Price,tour,players-championship,2020,9540,2020-09-15
+19,Michael van Gerwen,tour,players-championship,2020,9539,2020-09-14
+36314,Damon Heta,tour,players-championship,2020,9538,2020-09-13
+139,Peter Wright,tour,players-championship,2020,9537,2020-09-12
+34245,Dimitri Van den Bergh,major,world-matchplay,2020,9388,2020-07-26
+139,Peter Wright,tour,players-championship,2020,9536,2020-07-12
+22,James Wade,tour,players-championship,2020,9535,2020-07-11
+19,Michael van Gerwen,tour,players-championship,2020,9534,2020-07-10
+31501,Ryan Joyce,tour,players-championship,2020,9533,2020-07-09
+19,Michael van Gerwen,tour,players-championship,2020,9532,2020-07-08
+76,Ian White,tour,players-championship,2020,9409,2020-03-15
+11821,Nathan Aspinall,tour,players-championship,2020,9408,2020-03-14
+19,Michael van Gerwen,major,uk-open,2020,9386,2020-03-08
+11788,Gerwyn Price,tour,european-tour,2020,9405,2020-03-01
+11788,Gerwyn Price,tour,players-championship,2020,9407,2020-02-23
+139,Peter Wright,tour,players-championship,2020,9406,2020-02-22
+224,Krzysztof Ratajski,tour,players-championship,2020,9399,2020-02-16
+32037,Ryan Searle,tour,players-championship,2020,9398,2020-02-15
+11821,Nathan Aspinall,tour,players-championship,2020,9397,2020-02-09
+4,Gary Anderson,tour,players-championship,2020,9396,2020-02-08
+139,Peter Wright,major,masters,2020,9385,2020-02-02
+139,Peter Wright,major,world-championship,2019,9248,2020-01-01
+19,Michael van Gerwen,major,players-championship-finals,2019,9227,2019-11-24
+11788,Gerwyn Price,major,grand-slam,2019,9226,2019-11-17
+19,Michael van Gerwen,tour,world-series-finals,2019,9219,2019-11-03
+31041,Rob Cross,major,european-championship,2019,9218,2019-10-27
+139,Peter Wright,tour,players-championship,2019,9215,2019-10-15
+136,Brendan Dolan,tour,players-championship,2019,9214,2019-10-14
+19,Michael van Gerwen,major,world-grand-prix,2019,9213,2019-10-12
+34051,Jose De Sousa,tour,players-championship,2019,9207,2019-10-05
+11788,Gerwyn Price,tour,players-championship,2019,9206,2019-10-04
+224,Krzysztof Ratajski,tour,european-tour,2019,9201,2019-09-29
+146,Mensur Suljovic,tour,players-championship,2019,9200,2019-09-22
+2554,Daryl Gurney,tour,players-championship,2019,9199,2019-09-21
+11788,Gerwyn Price,tour,european-tour,2019,9198,2019-09-15
+22,James Wade,tour,players-championship,2019,9197,2019-09-11
+34051,Jose De Sousa,tour,players-championship,2019,9196,2019-09-10
+81,Joe Cullen,tour,european-tour,2019,9195,2019-09-08
+146,Mensur Suljovic,tour,european-tour,2019,9194,2019-09-01
+19,Michael van Gerwen,tour,world-series,2019,9193,2019-08-24
+19,Michael van Gerwen,tour,world-series,2019,9208,2019-08-17
+36314,Damon Heta,tour,world-series,2019,9188,2019-08-10
+136,Brendan Dolan,tour,players-championship,2019,9187,2019-08-04
+224,Krzysztof Ratajski,tour,players-championship,2019,9186,2019-08-03
+31041,Rob Cross,major,world-matchplay,2019,9185,2019-07-28
+139,Peter Wright,tour,players-championship,2019,9184,2019-07-17
+139,Peter Wright,tour,players-championship,2019,9183,2019-07-16
+139,Peter Wright,tour,world-series,2019,9178,2019-07-13
+11821,Nathan Aspinall,tour,world-series,2019,9177,2019-07-05
+2170,Jamie Hughes,tour,european-tour,2019,9171,2019-06-30
+22,James Wade,tour,players-championship,2019,9170,2019-06-23
+224,Krzysztof Ratajski,tour,players-championship,2019,9169,2019-06-22
+142,Dave Chisnall,tour,european-tour,2019,9168,2019-06-16
+76,Ian White,tour,european-tour,2019,9162,2019-05-26
+31014,Harry Ward,tour,players-championship,2019,9160,2019-05-19
+859,Glen Durrant,tour,players-championship,2019,9159,2019-05-18
+76,Ian White,tour,european-tour,2019,9153,2019-05-12
+19,Michael van Gerwen,tour,european-tour,2019,9151,2019-05-05
+668,Jeffrey De Zwaan,tour,players-championship,2019,9149,2019-05-01
+153,William O'Connor,tour,players-championship,2019,9148,2019-04-30
+19,Michael van Gerwen,tour,european-tour,2019,9147,2019-04-28
+19,Michael van Gerwen,tour,european-tour,2019,9143,2019-04-22
+22,James Wade,tour,players-championship,2019,9139,2019-04-14
+22,James Wade,tour,players-championship,2019,9138,2019-04-13
+30859,Jonny Clayton,tour,players-championship,2019,9134,2019-04-07
+22,James Wade,tour,players-championship,2019,9133,2019-04-06
+2554,Daryl Gurney,tour,european-tour,2019,9131,2019-03-31
+19,Michael van Gerwen,tour,european-tour,2019,9128,2019-03-24
+133,Adrian Lewis,tour,players-championship,2019,9126,2019-03-17
+142,Dave Chisnall,tour,players-championship,2019,9125,2019-03-16
+11821,Nathan Aspinall,major,uk-open,2019,9035,2019-03-03
+11788,Gerwyn Price,tour,players-championship,2019,9034,2019-02-24
+11788,Gerwyn Price,tour,players-championship,2019,9033,2019-02-23
+859,Glen Durrant,tour,players-championship,2019,9032,2019-02-17
+19,Michael van Gerwen,tour,players-championship,2019,9031,2019-02-16
+142,Dave Chisnall,tour,players-championship,2019,9030,2019-02-10
+19,Michael van Gerwen,tour,players-championship,2019,9029,2019-02-09
+19,Michael van Gerwen,major,masters,2019,8882,2019-02-03
+19,Michael van Gerwen,major,world-championship,2018,8879,2019-01-01
+2554,Daryl Gurney,major,players-championship-finals,2018,8854,2018-11-25
+11788,Gerwyn Price,major,grand-slam,2018,8853,2018-11-18
+22,James Wade,tour,world-series-finals,2018,8855,2018-11-04
+22,James Wade,major,european-championship,2018,8852,2018-10-28
+224,Krzysztof Ratajski,tour,players-championship,2018,8877,2018-10-21
+224,Krzysztof Ratajski,tour,players-championship,2018,8876,2018-10-20
+19,Michael van Gerwen,tour,european-tour,2018,8822,2018-10-14
+19,Michael van Gerwen,major,world-grand-prix,2018,8878,2018-10-06
+31356,Danny Noppert,tour,players-championship,2018,8851,2018-09-29
+585,Max Hopp,tour,players-championship,2018,8850,2018-09-28
+11788,Gerwyn Price,tour,european-tour,2018,8821,2018-09-16
+76,Ian White,tour,european-tour,2018,8820,2018-09-09
+11821,Nathan Aspinall,tour,players-championship,2018,8849,2018-09-05
+139,Peter Wright,tour,players-championship,2018,8848,2018-09-04
+19,Michael van Gerwen,tour,european-tour,2018,8819,2018-09-02
+31041,Rob Cross,tour,world-series,2018,8873,2018-08-19
+139,Peter Wright,tour,world-series,2018,8872,2018-08-12
+19,Michael van Gerwen,tour,world-series,2018,8874,2018-08-05
+4,Gary Anderson,major,world-matchplay,2018,8832,2018-07-29
+104,Michael Smith,tour,world-series,2018,8858,2018-07-14
+4,Gary Anderson,tour,world-series,2018,8856,2018-07-07
+19,Michael van Gerwen,tour,european-tour,2018,8818,2018-07-01
+76,Ian White,tour,players-championship,2018,8847,2018-06-27
+34,Mervyn King,tour,players-championship,2018,8846,2018-06-26
+146,Mensur Suljovic,tour,european-tour,2018,8817,2018-06-24
+139,Peter Wright,tour,players-championship,2018,8845,2018-06-17
+31041,Rob Cross,tour,players-championship,2018,8844,2018-06-16
+19,Michael van Gerwen,tour,european-tour,2018,8816,2018-06-10
+146,Mensur Suljovic,tour,world-series,2018,8830,2018-05-25
+39188,Josh Payne,tour,players-championship,2018,8843,2018-05-20
+4,Gary Anderson,tour,players-championship,2018,8842,2018-05-19
+19,Michael van Gerwen,tour,european-tour,2018,8815,2018-05-13
+19,Michael van Gerwen,tour,european-tour,2018,8814,2018-05-06
+668,Jeffrey De Zwaan,tour,players-championship,2018,8841,2018-04-29
+19,Michael van Gerwen,tour,players-championship,2018,8840,2018-04-28
+30859,Jonny Clayton,tour,european-tour,2018,8813,2018-04-22
+585,Max Hopp,tour,european-tour,2018,8812,2018-04-15
+162,Mickey Mansell,tour,players-championship,2018,8839,2018-04-08
+104,Michael Smith,tour,players-championship,2018,8838,2018-04-07
+19,Michael van Gerwen,tour,european-tour,2018,8811,2018-04-02
+19,Michael van Gerwen,tour,european-tour,2018,8810,2018-03-25
+76,Ian White,tour,players-championship,2018,8837,2018-03-18
+19,Michael van Gerwen,tour,players-championship,2018,8836,2018-03-17
+4,Gary Anderson,tour,players-championship,2018,8835,2018-03-11
+4,Gary Anderson,tour,players-championship,2018,8834,2018-03-10
+4,Gary Anderson,major,uk-open,2018,8805,2018-03-04
+19,Michael van Gerwen,tour,players-championship,2018,8799,2018-02-18
+19,Michael van Gerwen,tour,players-championship,2018,8798,2018-02-17
+19,Michael van Gerwen,major,masters,2018,8787,2018-01-28
+31041,Rob Cross,major,world-championship,2017,8786,2018-01-01
+19,Michael van Gerwen,major,players-championship-finals,2017,8774,2017-11-26
+19,Michael van Gerwen,major,grand-slam,2017,8773,2017-11-19
+19,Michael van Gerwen,tour,world-series-finals,2017,8778,2017-11-05
+19,Michael van Gerwen,major,european-championship,2017,8772,2017-10-29
+139,Peter Wright,tour,world-series,2017,8884,2017-10-21
+19,Michael van Gerwen,tour,european-tour,2017,8769,2017-10-15
+30859,Jonny Clayton,tour,players-championship,2017,8771,2017-10-11
+31041,Rob Cross,tour,players-championship,2017,8770,2017-10-10
+2554,Daryl Gurney,major,world-grand-prix,2017,8768,2017-10-07
+146,Mensur Suljovic,tour,players-championship,2017,8767,2017-09-30
+31041,Rob Cross,tour,players-championship,2017,8766,2017-09-29
+139,Peter Wright,tour,european-tour,2017,8765,2017-09-24
+19,Michael van Gerwen,tour,european-tour,2017,8763,2017-09-10
+19,Michael van Gerwen,tour,european-tour,2017,8762,2017-09-03
+4,Gary Anderson,tour,world-series,2017,8781,2017-08-27
+332,Phil Taylor,tour,world-series,2017,8780,2017-08-20
+11122,Kyle Anderson,tour,world-series,2017,8779,2017-08-13
+142,Dave Chisnall,tour,players-championship,2017,8761,2017-08-06
+11122,Kyle Anderson,tour,players-championship,2017,8760,2017-08-05
+332,Phil Taylor,major,world-matchplay,2017,8759,2017-07-30
+19,Michael van Gerwen,tour,world-series,2017,8777,2017-07-15
+81,Joe Cullen,tour,players-championship,2017,8758,2017-07-09
+220,Darren Webster,tour,players-championship,2017,8757,2017-07-08
+19,Michael van Gerwen,tour,world-series,2017,8775,2017-07-07
+139,Peter Wright,tour,european-tour,2017,8756,2017-07-02
+19,Michael van Gerwen,tour,european-tour,2017,8755,2017-06-25
+4,Gary Anderson,tour,players-championship,2017,8754,2017-06-18
+20,Steve Beaton,tour,players-championship,2017,8753,2017-06-17
+19,Michael van Gerwen,tour,european-tour,2017,8752,2017-06-11
+4,Gary Anderson,tour,world-series,2017,8706,2017-05-25
+31041,Rob Cross,tour,players-championship,2017,8718,2017-05-21
+139,Peter Wright,tour,players-championship,2017,8717,2017-05-20
+104,Michael Smith,tour,european-tour,2017,8704,2017-05-14
+139,Peter Wright,tour,european-tour,2017,8703,2017-05-07
+4,Gary Anderson,tour,players-championship,2017,8716,2017-04-30
+19,Michael van Gerwen,tour,players-championship,2017,8715,2017-04-29
+139,Peter Wright,tour,european-tour,2017,8702,2017-04-23
+19,Michael van Gerwen,tour,european-tour,2017,8701,2017-04-17
+81,Joe Cullen,tour,players-championship,2017,8714,2017-04-09
+2554,Daryl Gurney,tour,players-championship,2017,8713,2017-04-08
+19,Michael van Gerwen,tour,players-championship,2017,8712,2017-04-02
+133,Adrian Lewis,tour,players-championship,2017,8711,2017-04-01
+139,Peter Wright,tour,european-tour,2017,8692,2017-03-26
+9,Simon Whitlock,tour,players-championship,2017,8710,2017-03-12
+31041,Rob Cross,tour,players-championship,2017,8709,2017-03-11
+139,Peter Wright,major,uk-open,2017,8685,2017-03-05
+4,Gary Anderson,tour,players-championship,2017,8708,2017-02-26
+30836,Alan Norris,tour,players-championship,2017,8707,2017-02-25
+19,Michael van Gerwen,major,masters,2017,8478,2017-01-27
+19,Michael van Gerwen,major,world-championship,2016,8263,2016-12-15
+19,Michael van Gerwen,major,players-championship-finals,2016,8262,2016-11-25
+19,Michael van Gerwen,major,grand-slam,2016,8261,2016-11-12
+19,Michael van Gerwen,tour,world-series-finals,2016,8365,2016-11-05
+19,Michael van Gerwen,major,european-championship,2016,8260,2016-10-28
+211,Benito van de Pas,tour,players-championship,2016,8750,2016-10-22
+9,Simon Whitlock,tour,players-championship,2016,8749,2016-10-21
+30836,Alan Norris,tour,european-tour,2016,8259,2016-10-14
+19,Michael van Gerwen,major,world-grand-prix,2016,8258,2016-10-02
+9,Simon Whitlock,tour,players-championship,2016,8748,2016-10-01
+19,Michael van Gerwen,tour,players-championship,2016,8747,2016-09-30
+19,Michael van Gerwen,tour,players-championship,2016,8746,2016-09-22
+19,Michael van Gerwen,tour,players-championship,2016,8745,2016-09-21
+19,Michael van Gerwen,tour,players-championship,2016,8744,2016-09-20
+19,Michael van Gerwen,tour,european-tour,2016,8257,2016-09-16
+19,Michael van Gerwen,tour,european-tour,2016,8256,2016-09-09
+146,Mensur Suljovic,tour,european-tour,2016,8255,2016-09-02
+19,Michael van Gerwen,tour,world-series,2016,8291,2016-08-25
+332,Phil Taylor,tour,world-series,2016,8290,2016-08-18
+76,Ian White,tour,players-championship,2016,8743,2016-08-07
+4,Gary Anderson,tour,players-championship,2016,8742,2016-08-06
+19,Michael van Gerwen,tour,european-tour,2016,8253,2016-07-29
+19,Michael van Gerwen,major,world-matchplay,2016,8252,2016-07-16
+4,Gary Anderson,tour,world-series,2016,8327,2016-07-06
+76,Ian White,tour,players-championship,2016,8741,2016-07-03
+142,Dave Chisnall,tour,players-championship,2016,8740,2016-07-02
+19,Michael van Gerwen,tour,world-series,2016,8289,2016-06-25
+4,Gary Anderson,tour,world-series,2016,8288,2016-06-17
+332,Phil Taylor,tour,european-tour,2016,8251,2016-06-10
+4,Gary Anderson,tour,world-series,2016,8287,2016-05-26
+211,Benito van de Pas,tour,players-championship,2016,8739,2016-05-22
+11788,Gerwyn Price,tour,players-championship,2016,8738,2016-05-21
+22,James Wade,tour,european-tour,2016,8248,2016-05-13
+19,Michael van Gerwen,tour,european-tour,2016,8247,2016-05-06
+11788,Gerwyn Price,tour,players-championship,2016,8737,2016-05-01
+39188,Josh Payne,tour,players-championship,2016,8736,2016-04-30
+76,Ian White,tour,players-championship,2016,8735,2016-04-10
+211,Benito van de Pas,tour,players-championship,2016,8734,2016-04-09
+19,Michael van Gerwen,tour,players-championship,2016,8733,2016-04-08
+19,Michael van Gerwen,tour,european-tour,2016,8295,2016-03-26
+876,Stephen Bunting,tour,players-championship,2016,8732,2016-03-13
+139,Peter Wright,tour,players-championship,2016,8731,2016-03-12
+19,Michael van Gerwen,major,uk-open,2016,8235,2016-03-04
+19,Michael van Gerwen,tour,european-tour,2016,8239,2016-02-12
+19,Michael van Gerwen,major,masters,2016,8228,2016-01-30
+4,Gary Anderson,major,world-championship,2015,8121,2015-12-17
+19,Michael van Gerwen,major,players-championship-finals,2015,8118,2015-11-27
+19,Michael van Gerwen,tour,world-series-finals,2015,8152,2015-11-21
+19,Michael van Gerwen,major,grand-slam,2015,8116,2015-11-07
+19,Michael van Gerwen,major,european-championship,2015,8109,2015-10-30
+4,Gary Anderson,tour,players-championship,2015,8115,2015-10-25
+139,Peter Wright,tour,players-championship,2015,8114,2015-10-24
+156,Kim Huybrechts,tour,european-tour,2015,8108,2015-10-16
+13,Robert Thornton,major,world-grand-prix,2015,8107,2015-10-04
+30836,Alan Norris,tour,players-championship,2015,8106,2015-10-03
+76,Ian White,tour,players-championship,2015,8105,2015-10-02
+892,Jelle Klaasen,tour,players-championship,2015,8104,2015-09-27
+25,Terry Jenkins,tour,players-championship,2015,8103,2015-09-26
+19,Michael van Gerwen,tour,european-tour,2015,8149,2015-09-18
+104,Michael Smith,tour,european-tour,2015,8097,2015-09-11
+133,Adrian Lewis,tour,world-series,2015,8172,2015-08-28
+332,Phil Taylor,tour,world-series,2015,8171,2015-08-20
+332,Phil Taylor,tour,world-series,2015,8170,2015-08-14
+19,Michael van Gerwen,major,world-matchplay,2015,8093,2015-07-18
+13,Robert Thornton,tour,european-tour,2015,8092,2015-07-10
+892,Jelle Klaasen,tour,players-championship,2015,8089,2015-07-05
+22,James Wade,tour,players-championship,2015,8088,2015-07-04
+332,Phil Taylor,tour,world-series,2015,8094,2015-06-27
+104,Michael Smith,tour,european-tour,2015,8084,2015-06-19
+19,Michael van Gerwen,tour,european-tour,2015,8079,2015-06-05
+19,Michael van Gerwen,tour,world-series,2015,8076,2015-05-28
+139,Peter Wright,tour,players-championship,2015,8083,2015-05-24
+142,Dave Chisnall,tour,players-championship,2015,8082,2015-05-23
+228,Joe Murnan,tour,players-championship,2015,8081,2015-05-17
+332,Phil Taylor,tour,players-championship,2015,8073,2015-05-16
+741,Keegan Brown,tour,players-championship,2015,8072,2015-05-03
+139,Peter Wright,tour,players-championship,2015,8068,2015-05-02
+19,Michael van Gerwen,tour,players-championship,2015,8067,2015-05-01
+133,Adrian Lewis,tour,players-championship,2015,8066,2015-04-12
+19,Michael van Gerwen,tour,players-championship,2015,8060,2015-04-11
+133,Adrian Lewis,tour,players-championship,2015,8059,2015-04-10
+19,Michael van Gerwen,tour,european-tour,2015,8057,2015-04-04
+19,Michael van Gerwen,tour,european-tour,2015,8052,2015-03-20
+22,James Wade,tour,players-championship,2015,8050,2015-03-15
+4,Gary Anderson,tour,players-championship,2015,8043,2015-03-14
+19,Michael van Gerwen,major,uk-open,2015,8040,2015-03-06
+19,Michael van Gerwen,tour,european-tour,2015,8028,2015-02-13
+19,Michael van Gerwen,major,masters,2015,8117,2015-01-31
+4,Gary Anderson,major,world-championship,2014,1537,2014-12-18
+4,Gary Anderson,major,players-championship-finals,2014,1468,2014-11-28
+4,Gary Anderson,tour,players-championship,2014,1463,2014-11-23
+76,Ian White,tour,players-championship,2014,1462,2014-11-22
+332,Phil Taylor,major,grand-slam,2014,1467,2014-11-08
+22,James Wade,major,masters,2014,1461,2014-11-01
+19,Michael van Gerwen,major,european-championship,2014,1460,2014-10-24
+19,Michael van Gerwen,tour,players-championship,2014,1459,2014-10-19
+22,James Wade,tour,players-championship,2014,1458,2014-10-18
+19,Michael van Gerwen,major,world-grand-prix,2014,1457,2014-10-06
+136,Brendan Dolan,tour,players-championship,2014,1456,2014-10-05
+137,Justin Pipe,tour,players-championship,2014,1455,2014-10-04
+104,Michael Smith,tour,european-tour,2014,1452,2014-09-19
+19,Michael van Gerwen,tour,players-championship,2014,1451,2014-09-14
+4,Gary Anderson,tour,players-championship,2014,1450,2014-09-13
+34,Mervyn King,tour,european-tour,2014,1449,2014-09-05
+332,Phil Taylor,tour,world-series,2014,1448,2014-08-28
+332,Phil Taylor,tour,world-series,2014,1546,2014-08-22
+19,Michael van Gerwen,tour,world-series,2014,1545,2014-08-15
+332,Phil Taylor,major,world-matchplay,2014,1447,2014-07-19
+139,Peter Wright,tour,european-tour,2014,1497,2014-07-11
+22,James Wade,tour,european-tour,2014,1480,2014-06-27
+15,Vincent van der voort,tour,european-tour,2014,1479,2014-06-20
+9,Simon Whitlock,tour,players-championship,2014,1492,2014-06-15
+4,Gary Anderson,tour,players-championship,2014,1491,2014-06-14
+19,Michael van Gerwen,tour,world-series,2014,1498,2014-05-29
+25,Terry Jenkins,tour,players-championship,2014,1490,2014-05-25
+139,Peter Wright,tour,players-championship,2014,1489,2014-05-24
+13,Robert Thornton,tour,players-championship,2014,1488,2014-05-04
+13,Robert Thornton,tour,players-championship,2014,1487,2014-05-03
+332,Phil Taylor,tour,european-tour,2014,1478,2014-04-19
+13,Robert Thornton,tour,players-championship,2014,1486,2014-04-13
+136,Brendan Dolan,tour,players-championship,2014,1485,2014-04-12
+4,Gary Anderson,tour,players-championship,2014,1483,2014-03-22
+19,Michael van Gerwen,tour,players-championship,2014,1482,2014-03-16
+4,Gary Anderson,tour,players-championship,2014,1481,2014-03-15
+133,Adrian Lewis,major,uk-open,2014,1493,2014-03-07
+19,Michael van Gerwen,tour,european-tour,2014,1477,2014-02-14
+4,Gary Anderson,tour,european-tour,2014,1496,2014-01-31
+19,Michael van Gerwen,major,world-championship,2013,1377,2013-12-19
+19,Michael van Gerwen,major,players-championship-finals,2013,1374,2013-11-29
+136,Brendan Dolan,tour,players-championship,2013,1303,2013-11-24
+142,Dave Chisnall,tour,players-championship,2013,1302,2013-11-23
+332,Phil Taylor,major,grand-slam,2013,1367,2013-11-09
+76,Ian White,tour,players-championship,2013,1301,2013-11-03
+136,Brendan Dolan,tour,players-championship,2013,1300,2013-11-02
+332,Phil Taylor,major,masters,2013,1366,2013-11-01
+156,Kim Huybrechts,tour,european-tour,2013,1365,2013-10-25
+156,Kim Huybrechts,tour,players-championship,2013,8309,2013-10-20
+13,Robert Thornton,tour,players-championship,2013,8411,2013-10-19
+332,Phil Taylor,major,world-grand-prix,2013,1360,2013-10-07
+317,Raymond van Barneveld,tour,players-championship,2013,1268,2013-10-06
+133,Adrian Lewis,tour,players-championship,2013,1267,2013-10-05
+20,Steve Beaton,tour,european-tour,2013,1284,2013-09-20
+76,Ian White,tour,players-championship,2013,1265,2013-09-15
+142,Dave Chisnall,tour,players-championship,2013,1264,2013-09-14
+142,Dave Chisnall,tour,european-tour,2013,1274,2013-09-06
+332,Phil Taylor,tour,world-series,2013,1285,2013-08-29
+332,Phil Taylor,major,world-matchplay,2013,1252,2013-07-20
+133,Adrian Lewis,major,european-championship,2013,1229,2013-07-04
+332,Phil Taylor,tour,european-tour,2013,1176,2013-06-28
+19,Michael van Gerwen,tour,players-championship,2013,1158,2013-06-23
+139,Peter Wright,tour,players-championship,2013,1157,2013-06-22
+332,Phil Taylor,major,uk-open,2013,1184,2013-06-06
+19,Michael van Gerwen,tour,european-tour,2013,1156,2013-05-31
+10,Jamie Caven,tour,players-championship,2013,1155,2013-05-26
+10,Jamie Caven,tour,players-championship,2013,1154,2013-05-25
+19,Michael van Gerwen,tour,world-series,2013,1204,2013-05-23
+19,Michael van Gerwen,tour,european-tour,2013,1153,2013-05-17
+19,Michael van Gerwen,tour,players-championship,2013,1152,2013-05-05
+13,Robert Thornton,tour,players-championship,2013,1151,2013-05-04
+24,Wes Newton,tour,european-tour,2013,1145,2013-03-30
+36,John Part,tour,european-tour,2013,1131,2013-03-08
+332,Phil Taylor,major,world-championship,2012,1043,2012-12-18
+332,Phil Taylor,major,players-championship-finals,2012,1022,2012-11-30
+19,Michael van Gerwen,tour,players-championship,2012,102,2012-11-25
+142,Dave Chisnall,tour,players-championship,2012,101,2012-11-24
+317,Raymond van Barneveld,major,grand-slam,2012,996,2012-11-10
+19,Michael van Gerwen,tour,players-championship,2012,100,2012-11-04
+9,Simon Whitlock,tour,players-championship,2012,99,2012-11-03
+9,Simon Whitlock,tour,european-tour,2012,942,2012-10-26
+19,Michael van Gerwen,tour,players-championship,2012,98,2012-10-21
+139,Peter Wright,tour,players-championship,2012,941,2012-10-20
+19,Michael van Gerwen,major,world-grand-prix,2012,936,2012-10-08
+13,Robert Thornton,tour,players-championship,2012,97,2012-10-07
+19,Michael van Gerwen,tour,players-championship,2012,96,2012-10-06
+9,Simon Whitlock,major,european-championship,2012,919,2012-09-20
+9,Simon Whitlock,tour,players-championship,2012,92,2012-09-16
+19,Michael van Gerwen,tour,players-championship,2012,91,2012-09-15
+133,Adrian Lewis,tour,european-tour,2012,859,2012-09-07
+332,Phil Taylor,major,world-matchplay,2012,825,2012-07-21
+317,Raymond van Barneveld,tour,european-tour,2012,816,2012-07-06
+37,Colin Lloyd,tour,players-championship,2012,84,2012-07-01
+142,Dave Chisnall,tour,players-championship,2012,83,2012-06-30
+332,Phil Taylor,tour,european-tour,2012,743,2012-06-22
+19,Michael van Gerwen,tour,players-championship,2012,82,2012-06-17
+18,Ronnie Baxter,tour,players-championship,2012,81,2012-06-16
+13,Robert Thornton,major,uk-open,2012,71,2012-06-07
+142,Dave Chisnall,tour,players-championship,2012,110,2012-05-27
+142,Dave Chisnall,tour,players-championship,2012,109,2012-05-26
+137,Justin Pipe,tour,european-tour,2012,8324,2012-04-27
+142,Dave Chisnall,tour,players-championship,2012,25,2012-03-11
+332,Phil Taylor,tour,players-championship,2012,8782,2012-03-10
+104,Michael Smith,tour,players-championship,2012,1133,2012-01-29
+137,Justin Pipe,tour,players-championship,2012,8323,2012-01-28
+133,Adrian Lewis,major,world-championship,2011,10,2011-12-15
+32,Kevin Painter,major,players-championship-finals,2011,8,2011-12-08
+332,Phil Taylor,tour,players-championship,2011,847,2011-11-27
+332,Phil Taylor,tour,players-championship,2011,846,2011-11-26
+332,Phil Taylor,major,grand-slam,2011,814,2011-11-12
+142,Dave Chisnall,tour,players-championship,2011,845,2011-11-06
+137,Justin Pipe,tour,players-championship,2011,844,2011-11-05
+34,Mervyn King,tour,players-championship,2011,842,2011-10-30
+22,James Wade,tour,players-championship,2011,841,2011-10-29
+27,Colin Osborne,tour,players-championship,2011,840,2011-10-23
+22,James Wade,tour,players-championship,2011,839,2011-10-22
+137,Justin Pipe,tour,players-championship,2011,838,2011-10-16
+332,Phil Taylor,major,world-grand-prix,2011,819,2011-10-03
+137,Justin Pipe,tour,players-championship,2011,833,2011-10-02
+332,Phil Taylor,tour,players-championship,2011,832,2011-10-01
+141,Richie Burnett,tour,players-championship,2011,831,2011-09-25
+4,Gary Anderson,tour,players-championship,2011,830,2011-09-24
+4,Gary Anderson,tour,players-championship,2011,828,2011-09-04
+317,Raymond van Barneveld,tour,players-championship,2011,827,2011-09-03
+18,Ronnie Baxter,tour,players-championship,2011,826,2011-08-28
+36,John Part,tour,players-championship,2011,824,2011-08-27
+332,Phil Taylor,major,european-championship,2011,815,2011-07-28
+332,Phil Taylor,major,world-matchplay,2011,811,2011-07-16
+4,Gary Anderson,tour,players-championship,2011,820,2011-06-19
+4,Gary Anderson,tour,players-championship,2011,179,2011-06-18
+30,Andy Smith,tour,players-championship,2011,178,2011-06-12
+5,Paul Nicholson,tour,players-championship,2011,177,2011-06-11
+22,James Wade,major,uk-open,2011,76,2011-06-02
+5,Paul Nicholson,tour,players-championship,2011,176,2011-05-22
+4,Gary Anderson,tour,players-championship,2011,175,2011-05-21
+15,Vincent van der voort,tour,players-championship,2011,174,2011-05-15
+36,John Part,tour,players-championship,2011,173,2011-05-14
+24,Wes Newton,tour,players-championship,2011,168,2011-03-27
+5,Paul Nicholson,tour,players-championship,2011,167,2011-03-26
+36,John Part,tour,players-championship,2011,162,2011-02-20
+10,Jamie Caven,tour,players-championship,2011,161,2011-02-19
+18,Ronnie Baxter,tour,players-championship,2011,160,2011-01-30
+34,Mervyn King,tour,players-championship,2011,159,2011-01-29
+133,Adrian Lewis,major,world-championship,2010,36,2010-12-16
+23,Mark Walsh,tour,players-championship,2010,149,2010-11-28
+332,Phil Taylor,tour,players-championship,2010,148,2010-11-27
+135,Scott Waites,major,grand-slam,2010,44,2010-11-13
+24,Wes Newton,tour,players-championship,2010,147,2010-11-07
+24,Wes Newton,tour,players-championship,2010,146,2010-11-06
+9,Simon Whitlock,tour,players-championship,2010,145,2010-10-24
+14,Mark Webster,tour,players-championship,2010,144,2010-10-23
+4,Gary Anderson,tour,players-championship,2010,143,2010-10-17
+22,James Wade,major,world-grand-prix,2010,72,2010-10-04
+10,Jamie Caven,tour,players-championship,2010,141,2010-10-03
+9,Simon Whitlock,tour,players-championship,2010,140,2010-10-02
+143,Steve Farmer,tour,players-championship,2010,139,2010-09-19
+22,James Wade,tour,players-championship,2010,138,2010-09-18
+37,Colin Lloyd,tour,players-championship,2010,137,2010-09-05
+133,Adrian Lewis,tour,players-championship,2010,136,2010-09-04
+37,Colin Lloyd,tour,players-championship,2010,135,2010-08-29
+10,Jamie Caven,tour,players-championship,2010,134,2010-08-28
+68,Dennis Priestley,tour,players-championship,2010,8338,2010-08-22
+332,Phil Taylor,major,european-championship,2010,132,2010-07-29
+332,Phil Taylor,major,world-matchplay,2010,8017,2010-07-17
+11,Co Stompe,tour,players-championship,2010,156,2010-06-29
+4,Gary Anderson,tour,players-championship,2010,8370,2010-06-28
+332,Phil Taylor,tour,players-championship,2010,154,2010-06-27
+30,Andy Smith,tour,players-championship,2010,129,2010-06-20
+15,Vincent van der voort,tour,players-championship,2010,128,2010-06-19
+18,Ronnie Baxter,tour,players-championship,2010,208,2010-06-13
+4,Gary Anderson,tour,players-championship,2010,207,2010-06-12
+332,Phil Taylor,major,uk-open,2010,206,2010-06-03
+332,Phil Taylor,tour,players-championship,2010,205,2010-05-16
+9,Simon Whitlock,tour,players-championship,2010,204,2010-05-15
+9,Simon Whitlock,tour,players-championship,2010,202,2010-05-08
+24,Wes Newton,tour,players-championship,2010,200,2010-04-24
+9,Simon Whitlock,tour,players-championship,2010,198,2010-04-17
+9,Simon Whitlock,tour,players-championship,2010,196,2010-04-10
+17,Barrie Bates,tour,players-championship,2010,194,2010-03-20
+332,Phil Taylor,tour,players-championship,2010,192,2010-03-13
+133,Adrian Lewis,tour,players-championship,2010,191,2010-03-07
+15,Vincent van der voort,tour,players-championship,2010,190,2010-03-06
+332,Phil Taylor,tour,players-championship,2010,188,2010-02-27
+34,Mervyn King,tour,players-championship,2010,186,2010-02-20
+29,Denis Ovens,tour,players-championship,2010,185,2010-02-07
+37,Colin Lloyd,tour,players-championship,2010,184,2010-02-06
+5,Paul Nicholson,major,players-championship-finals,2010,47,2010-01-28
+332,Phil Taylor,major,world-matchplay,2009,477,2009-07-19
+18,Ronnie Baxter,tour,players-championship,2009,475,2009-06-30
+23,Mark Walsh,tour,players-championship,2009,473,2009-06-21
+30,Andy Smith,tour,players-championship,2009,472,2009-06-20
+27,Colin Osborne,tour,players-championship,2009,471,2009-06-14
+23,Mark Walsh,tour,players-championship,2009,470,2009-06-13
+332,Phil Taylor,major,uk-open,2009,469,2009-06-07
+4,Gary Anderson,tour,players-championship,2009,466,2009-05-09
+22,James Wade,tour,players-championship,2009,464,2009-04-18
+19,Michael van Gerwen,tour,players-championship,2009,462,2009-04-11
+332,Phil Taylor,tour,players-championship,2009,461,2009-04-05
+332,Phil Taylor,tour,players-championship,2009,460,2009-04-04
+23,Mark Walsh,tour,players-championship,2009,458,2009-03-28
+332,Phil Taylor,tour,players-championship,2009,456,2009-03-21
+68,Dennis Priestley,tour,players-championship,2009,454,2009-03-14
+13,Robert Thornton,tour,players-championship,2009,452,2009-03-07
+332,Phil Taylor,tour,players-championship,2009,451,2009-03-01
+332,Phil Taylor,tour,players-championship,2009,870,2009-02-28
+332,Phil Taylor,major,players-championship-finals,2009,449,2009-01-30
+332,Phil Taylor,tour,players-championship,2009,902,2009-01-18
+332,Phil Taylor,tour,players-championship,2009,901,2009-01-17
+25,Terry Jenkins,tour,players-championship,2009,897,2009-01-10
+332,Phil Taylor,major,world-championship,2008,444,2009-01-04
+11,Co Stompe,tour,european-tour,2008,442,2008-11-29
+332,Phil Taylor,major,grand-slam,2008,1000,2008-11-15
+22,James Wade,tour,players-championship,2008,441,2008-11-09
+34,Mervyn King,tour,players-championship,2008,440,2008-11-08
+25,Terry Jenkins,tour,players-championship,2008,438,2008-11-02
+332,Phil Taylor,major,european-championship,2008,439,2008-10-30
+27,Colin Osborne,tour,players-championship,2008,437,2008-10-25
+22,James Wade,tour,players-championship,2008,436,2008-10-19
+48,Alex Roy,tour,players-championship,2008,435,2008-10-18
+332,Phil Taylor,major,world-grand-prix,2008,434,2008-10-06
+68,Dennis Priestley,tour,players-championship,2008,433,2008-10-05
+332,Phil Taylor,tour,players-championship,2008,432,2008-10-04
+35,Alan Tabern,tour,players-championship,2008,431,2008-09-21
+18,Ronnie Baxter,tour,players-championship,2008,430,2008-09-20
+37,Colin Lloyd,tour,players-championship,2008,429,2008-09-14
+1337,Felix McBrearty,tour,players-championship,2008,428,2008-09-06
+332,Phil Taylor,tour,players-championship,2008,427,2008-08-31
+332,Phil Taylor,tour,players-championship,2008,426,2008-08-30
+35,Alan Tabern,tour,players-championship,2008,425,2008-08-24
+68,Dennis Priestley,tour,players-championship,2008,424,2008-08-17
+13,Robert Thornton,tour,players-championship,2008,423,2008-08-10
+332,Phil Taylor,major,world-matchplay,2008,422,2008-07-20
+332,Phil Taylor,tour,players-championship,2008,421,2008-07-19
+332,Phil Taylor,tour,players-championship,2008,418,2008-06-29
+68,Dennis Priestley,tour,players-championship,2008,417,2008-06-15
+332,Phil Taylor,tour,players-championship,2008,416,2008-06-14
+22,James Wade,major,uk-open,2008,415,2008-06-05
+317,Raymond van Barneveld,tour,players-championship,2008,413,2008-04-26
+34,Mervyn King,tour,players-championship,2008,412,2008-04-19
+332,Phil Taylor,tour,players-championship,2008,411,2008-04-12
+332,Phil Taylor,tour,players-championship,2008,409,2008-03-29
+332,Phil Taylor,tour,players-championship,2008,408,2008-03-23
+332,Phil Taylor,tour,players-championship,2008,407,2008-03-22
+35,Alan Tabern,tour,players-championship,2008,405,2008-03-15
+332,Phil Taylor,tour,players-championship,2008,403,2008-03-01
+22,James Wade,tour,players-championship,2008,968,2008-01-20
+36,John Part,tour,players-championship,2008,967,2008-01-19
+36,John Part,major,world-championship,2007,398,2008-01-01
+332,Phil Taylor,tour,european-tour,2007,397,2007-12-02
+332,Phil Taylor,major,grand-slam,2007,1159,2007-11-17
+332,Phil Taylor,tour,players-championship,2007,395,2007-11-11
+332,Phil Taylor,tour,players-championship,2007,394,2007-11-10
+892,Jelle Klaasen,tour,players-championship,2007,393,2007-11-04
+21,Wayne Mardle,tour,players-championship,2007,392,2007-10-27
+30,Andy Smith,tour,players-championship,2007,390,2007-10-20
+22,James Wade,major,world-grand-prix,2007,389,2007-10-08
+332,Phil Taylor,tour,players-championship,2007,387,2007-10-06
+317,Raymond van Barneveld,tour,players-championship,2007,385,2007-09-22
+18,Ronnie Baxter,tour,players-championship,2007,384,2007-09-16
+29,Denis Ovens,tour,players-championship,2007,1336,2007-09-09
+21,Wayne Mardle,tour,players-championship,2007,8863,2007-08-26
+22,James Wade,major,world-matchplay,2007,1031,2007-07-22
+332,Phil Taylor,tour,players-championship,2007,1364,2007-07-21
+317,Raymond van Barneveld,tour,players-championship,2007,1362,2007-07-01
+36,John Part,tour,players-championship,2007,1363,2007-06-17
+25,Terry Jenkins,tour,players-championship,2007,1338,2007-06-16
+317,Raymond van Barneveld,major,uk-open,2007,1029,2007-06-10
+26,Roland Scholten,tour,players-championship,2007,8483,2007-06-03
+16,Peter Manley,tour,players-championship,2007,1361,2007-04-29
+25,Terry Jenkins,tour,players-championship,2007,8482,2007-04-15
+317,Raymond van Barneveld,tour,players-championship,2007,1067,2007-03-24
+33,Andy Hamilton,tour,players-championship,2007,1062,2007-01-21
+317,Raymond van Barneveld,tour,players-championship,2007,988,2007-01-20
+317,Raymond van Barneveld,major,world-championship,2006,1053,2006-12-18
+17,Barrie Bates,tour,players-championship,2006,1375,2006-11-12
+37,Colin Lloyd,tour,players-championship,2006,1339,2006-11-11
+133,Adrian Lewis,tour,players-championship,2006,8459,2006-11-04
+332,Phil Taylor,major,world-grand-prix,2006,1052,2006-10-24
+332,Phil Taylor,tour,players-championship,2006,1371,2006-10-21
+332,Phil Taylor,tour,players-championship,2006,8475,2006-09-23
+332,Phil Taylor,major,world-matchplay,2006,1051,2006-07-23
+332,Phil Taylor,tour,players-championship,2006,8462,2006-07-22
+317,Raymond van Barneveld,tour,players-championship,2006,8471,2006-06-18
+37,Colin Lloyd,tour,players-championship,2006,8470,2006-06-17
+317,Raymond van Barneveld,major,uk-open,2006,1335,2006-06-09
+332,Phil Taylor,tour,world-series,2006,1048,2006-05-20
+68,Dennis Priestley,tour,players-championship,2006,8458,2006-01-21
+332,Phil Taylor,major,world-championship,2005,1085,2005-12-19
+332,Phil Taylor,tour,players-championship,2005,8506,2005-11-13
+332,Phil Taylor,tour,players-championship,2005,8514,2005-11-12
+133,Adrian Lewis,tour,players-championship,2005,8510,2005-11-05
+332,Phil Taylor,major,world-grand-prix,2005,1082,2005-10-24
+332,Phil Taylor,tour,players-championship,2005,8412,2005-10-22
+332,Phil Taylor,tour,players-championship,2005,8429,2005-09-24
+37,Colin Lloyd,major,world-matchplay,2005,1079,2005-07-24
+332,Phil Taylor,tour,players-championship,2005,1076,2005-07-23
+37,Colin Lloyd,tour,players-championship,2005,8532,2005-06-19
+18,Ronnie Baxter,tour,players-championship,2005,1074,2005-06-18
+332,Phil Taylor,major,uk-open,2005,8351,2005-06-11
+332,Phil Taylor,major,world-championship,2004,1137,2004-12-26
+39,Mark Dudbridge,tour,players-championship,2004,8387,2004-11-13
+18,Ronnie Baxter,tour,players-championship,2004,8388,2004-11-06
+37,Colin Lloyd,major,world-grand-prix,2004,1135,2004-10-18
+37,Colin Lloyd,tour,players-championship,2004,8541,2004-10-16
+21,Wayne Mardle,tour,players-championship,2004,8389,2004-09-25
+332,Phil Taylor,major,world-matchplay,2004,1128,2004-07-25
+332,Phil Taylor,tour,players-championship,2004,1127,2004-07-24
+26,Roland Scholten,major,uk-open,2004,1170,2004-06-06
+332,Phil Taylor,major,world-championship,2003,1129,2003-12-27
+332,Phil Taylor,major,world-grand-prix,2003,1171,2003-10-20
+332,Phil Taylor,major,world-matchplay,2003,1200,2003-07-27
+332,Phil Taylor,tour,players-championship,2003,8293,2003-07-26
+332,Phil Taylor,major,uk-open,2003,1168,2003-05-31
+36,John Part,major,world-championship,2002,1287,2002-12-27
+332,Phil Taylor,major,world-grand-prix,2002,1172,2002-10-22
+332,Phil Taylor,major,world-matchplay,2002,1202,2002-07-28
+332,Phil Taylor,major,world-championship,2001,1286,2001-12-28
+1490,Alan Warriner-Little,major,world-grand-prix,2001,1174,2001-10-24
+332,Phil Taylor,major,world-matchplay,2001,1210,2001-07-29
+332,Phil Taylor,major,world-championship,2000,1283,2000-12-28
+332,Phil Taylor,major,world-grand-prix,2000,1186,2000-10-25
+332,Phil Taylor,major,world-matchplay,2000,1215,2000-07-23
+332,Phil Taylor,major,world-championship,1999,1276,1999-12-28
+332,Phil Taylor,major,world-grand-prix,1999,1197,1999-10-20
+10971,Rod Harrington,major,world-matchplay,1999,1218,1999-07-25
+332,Phil Taylor,major,world-championship,1998,1275,1998-12-28
+332,Phil Taylor,major,world-grand-prix,1998,1199,1998-10-14
+10971,Rod Harrington,major,world-matchplay,1998,1220,1998-07-28
+332,Phil Taylor,major,world-championship,1997,1260,1997-12-29
+332,Phil Taylor,major,world-matchplay,1997,1232,1997-07-28
+332,Phil Taylor,major,world-championship,1996,1259,1996-12-29
+743,Peter Evison,major,world-matchplay,1996,1239,1996-07-28
+332,Phil Taylor,major,world-championship,1995,1257,1995-12-27
+332,Phil Taylor,major,world-matchplay,1995,1254,1995-07-31
+332,Phil Taylor,major,world-championship,1994,1256,1994-12-27
+237,Larry Butler,major,world-matchplay,1994,1255,1994-08-01
+68,Dennis Priestley,major,world-championship,1993,8626,1993-12-28

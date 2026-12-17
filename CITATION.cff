@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Darts Analytics Open Data (Darts Nightly)"
+abstract: "Weekly PDC darts hold and break, doubles by target, checkout odds, Order of Merit and win model data. Updated weekly from https://dartsnightly.com."
+authors:
+  - name: "Darts Nightly"
+    website: "https://dartsnightly.com"
+version: "2026.12.17"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+url: "https://dartsnightly.com/data-license"
+repository: "https://github.com/nightlydata-official/darts-analytics-open-data"
+keywords:
+  - "darts"
+  - "sports"
+  - "tabular"
+  - "pdc"
+  - "sports analytics"
+  - "open data"

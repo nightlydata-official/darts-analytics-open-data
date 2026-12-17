@@ -1,0 +1,696 @@
+tournament_id,tournament,participant_id,name,stage_name,round_number,prob,sims,updated_at
+10873,2026/27 World Championship,40676,Luke Littler,Winner,0,0.2035,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Winner,0,0.2027,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Winner,0,0.0731,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Winner,0,0.0624,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Winner,0,0.0549,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Winner,0,0.0513,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Winner,0,0.0417,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Winner,0,0.0383,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Winner,0,0.0274,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Winner,0,0.0241,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Winner,0,0.0227,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Winner,0,0.0165,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Winner,0,0.0155,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Winner,0,0.0134,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Winner,0,0.0118,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Winner,0,0.0107,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Winner,0,0.0106,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Winner,0,0.0105,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Winner,0,0.01,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Winner,0,0.0086,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Winner,0,0.0078,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Winner,0,0.0076,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Winner,0,0.0073,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Winner,0,0.0069,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Winner,0,0.0063,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Winner,0,0.0053,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Winner,0,0.0052,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Winner,0,0.0047,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Winner,0,0.004,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Winner,0,0.0031,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Winner,0,0.003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Winner,0,0.0027,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Winner,0,0.0022,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Winner,0,0.0018,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Winner,0,0.0017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Winner,0,0.0017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Winner,0,0.0017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Winner,0,0.0016,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Winner,0,0.0013,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Winner,0,0.0013,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Winner,0,0.0013,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Winner,0,0.0011,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Winner,0,0.0011,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Winner,0,0.001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Winner,0,0.0009,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Winner,0,0.0009,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Winner,0,0.0007,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Winner,0,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Winner,0,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Winner,0,0.0005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Winner,0,0.0005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Winner,0,0.0004,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Winner,0,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Winner,0,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Winner,0,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Winner,0,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Winner,0,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Winner,0,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Final,1,0.2774,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Final,1,0.2758,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Final,1,0.1376,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Final,1,0.1335,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Final,1,0.1133,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Final,1,0.0954,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Final,1,0.0927,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Final,1,0.0879,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Final,1,0.0613,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Final,1,0.0488,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Final,1,0.0453,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Final,1,0.0442,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Final,1,0.0412,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Final,1,0.0375,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Final,1,0.0344,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Final,1,0.0318,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Final,1,0.0314,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Final,1,0.028,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Final,1,0.0267,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Final,1,0.0259,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Final,1,0.0255,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Final,1,0.0238,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Final,1,0.0213,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Final,1,0.0211,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Final,1,0.018,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Final,1,0.017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Final,1,0.0162,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Final,1,0.0157,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Final,1,0.0127,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Final,1,0.0098,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Final,1,0.0092,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Final,1,0.0083,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Final,1,0.0083,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Final,1,0.0082,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Final,1,0.0081,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Final,1,0.0074,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Final,1,0.0063,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Final,1,0.0061,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Final,1,0.0059,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Final,1,0.0057,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Final,1,0.0049,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Final,1,0.0048,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Final,1,0.0048,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Final,1,0.0043,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Final,1,0.0043,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Final,1,0.0042,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Final,1,0.0039,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Final,1,0.0036,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Final,1,0.0031,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Final,1,0.0029,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Final,1,0.0026,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Final,1,0.0025,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Final,1,0.0025,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Final,1,0.0024,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Final,1,0.0022,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Final,1,0.0022,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Final,1,0.002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Final,1,0.002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Final,1,0.0018,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Final,1,0.0018,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Final,1,0.0017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Final,1,0.0016,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Final,1,0.0014,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Final,1,0.0009,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Final,1,0.0009,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Final,1,0.0008,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Final,1,0.0008,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Final,1,0.0008,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Final,1,0.0007,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Final,1,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Final,1,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Final,1,0.0005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Final,1,0.0005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Final,1,0.0004,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Final,1,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Final,1,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Semi-Final,2,0.4209,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Semi-Final,2,0.3918,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Semi-Final,2,0.2319,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Semi-Final,2,0.2052,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Semi-Final,2,0.1904,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Semi-Final,2,0.1754,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Semi-Final,2,0.1644,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Semi-Final,2,0.1575,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Semi-Final,2,0.1212,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Semi-Final,2,0.0994,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Semi-Final,2,0.0946,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Semi-Final,2,0.0894,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Semi-Final,2,0.0838,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Semi-Final,2,0.0822,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Semi-Final,2,0.0802,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Semi-Final,2,0.0784,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Semi-Final,2,0.0705,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Semi-Final,2,0.0699,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Semi-Final,2,0.0697,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Semi-Final,2,0.066,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Semi-Final,2,0.0617,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Semi-Final,2,0.0595,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Semi-Final,2,0.0563,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Semi-Final,2,0.054,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Semi-Final,2,0.0527,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Semi-Final,2,0.0527,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Semi-Final,2,0.0522,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Semi-Final,2,0.0417,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Semi-Final,2,0.0385,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Semi-Final,2,0.0331,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Semi-Final,2,0.0289,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Semi-Final,2,0.0282,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Semi-Final,2,0.0251,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Semi-Final,2,0.025,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Semi-Final,2,0.0243,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Semi-Final,2,0.0236,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Semi-Final,2,0.0223,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Semi-Final,2,0.0219,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Semi-Final,2,0.0198,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Semi-Final,2,0.0189,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Semi-Final,2,0.0174,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Semi-Final,2,0.0171,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Semi-Final,2,0.0168,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Semi-Final,2,0.0163,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Semi-Final,2,0.0162,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Semi-Final,2,0.0162,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Semi-Final,2,0.0145,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Semi-Final,2,0.0137,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Semi-Final,2,0.0123,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Semi-Final,2,0.0117,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Semi-Final,2,0.0116,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Semi-Final,2,0.0111,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Semi-Final,2,0.0111,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Semi-Final,2,0.0107,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Semi-Final,2,0.0103,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Semi-Final,2,0.01,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Semi-Final,2,0.0093,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Semi-Final,2,0.0092,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Semi-Final,2,0.0078,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Semi-Final,2,0.0076,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Semi-Final,2,0.0075,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Semi-Final,2,0.0071,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Semi-Final,2,0.0061,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Semi-Final,2,0.0061,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Semi-Final,2,0.005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Semi-Final,2,0.0045,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Semi-Final,2,0.0042,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Semi-Final,2,0.0038,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Semi-Final,2,0.0035,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Semi-Final,2,0.0035,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Semi-Final,2,0.0032,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Semi-Final,2,0.0028,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Semi-Final,2,0.0026,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Semi-Final,2,0.0019,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Semi-Final,2,0.0018,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Semi-Final,2,0.0017,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Semi-Final,2,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Quarter-Final,3,0.5205,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Quarter-Final,3,0.5101,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Quarter-Final,3,0.3687,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Quarter-Final,3,0.3197,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Quarter-Final,3,0.3009,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Quarter-Final,3,0.2969,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Quarter-Final,3,0.2773,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Quarter-Final,3,0.2728,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Quarter-Final,3,0.2385,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Quarter-Final,3,0.2124,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Quarter-Final,3,0.2013,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Quarter-Final,3,0.1936,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Quarter-Final,3,0.1735,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Quarter-Final,3,0.1687,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Quarter-Final,3,0.1681,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Quarter-Final,3,0.1627,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Quarter-Final,3,0.1607,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Quarter-Final,3,0.1591,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Quarter-Final,3,0.1567,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Quarter-Final,3,0.1557,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Quarter-Final,3,0.1529,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Quarter-Final,3,0.1523,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Quarter-Final,3,0.1437,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Quarter-Final,3,0.1416,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Quarter-Final,3,0.1359,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Quarter-Final,3,0.1288,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Quarter-Final,3,0.1277,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Quarter-Final,3,0.1102,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Quarter-Final,3,0.1052,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Quarter-Final,3,0.081,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Quarter-Final,3,0.0792,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Quarter-Final,3,0.0788,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Quarter-Final,3,0.0737,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Quarter-Final,3,0.0695,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Quarter-Final,3,0.0671,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Quarter-Final,3,0.0634,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Quarter-Final,3,0.0626,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Quarter-Final,3,0.0596,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Quarter-Final,3,0.0593,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Quarter-Final,3,0.0566,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Quarter-Final,3,0.0546,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Quarter-Final,3,0.0526,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Quarter-Final,3,0.0518,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Quarter-Final,3,0.046,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Quarter-Final,3,0.0459,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Quarter-Final,3,0.0448,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Quarter-Final,3,0.0417,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Quarter-Final,3,0.0417,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Quarter-Final,3,0.0397,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Quarter-Final,3,0.0381,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Quarter-Final,3,0.0359,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Quarter-Final,3,0.0351,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Quarter-Final,3,0.0335,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Quarter-Final,3,0.0333,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Quarter-Final,3,0.0332,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Quarter-Final,3,0.0308,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Quarter-Final,3,0.03,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Quarter-Final,3,0.0284,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Quarter-Final,3,0.0283,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Quarter-Final,3,0.0258,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Quarter-Final,3,0.0236,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Quarter-Final,3,0.0228,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Quarter-Final,3,0.0222,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Quarter-Final,3,0.0222,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Quarter-Final,3,0.02,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Quarter-Final,3,0.0198,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Quarter-Final,3,0.0193,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Quarter-Final,3,0.0161,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Quarter-Final,3,0.0152,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Quarter-Final,3,0.0127,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Quarter-Final,3,0.0121,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Quarter-Final,3,0.0112,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Quarter-Final,3,0.0111,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Quarter-Final,3,0.0104,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Quarter-Final,3,0.0072,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Quarter-Final,3,0.0068,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Quarter-Final,3,0.0062,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41742,Leon Weber,Quarter-Final,3,0.0011,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42063,Ryuta Arihara,Quarter-Final,3,0.0006,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33666,Ben Robb,Quarter-Final,3,0.0005,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46095,Jesus Salate,Quarter-Final,3,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31493,Fallon Sherrock,Quarter-Final,3,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37400,Jose Marques,Quarter-Final,3,0.0002,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Last 16,4,0.6846,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Last 16,4,0.6219,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Last 16,4,0.5883,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Last 16,4,0.5799,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Last 16,4,0.4836,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Last 16,4,0.4751,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Last 16,4,0.4603,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Last 16,4,0.4331,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Last 16,4,0.3897,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Last 16,4,0.3812,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Last 16,4,0.3711,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Last 16,4,0.3528,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Last 16,4,0.3479,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Last 16,4,0.337,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Last 16,4,0.3315,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Last 16,4,0.331,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Last 16,4,0.3244,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Last 16,4,0.3241,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Last 16,4,0.3241,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Last 16,4,0.3152,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Last 16,4,0.2976,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Last 16,4,0.2943,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Last 16,4,0.2926,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Last 16,4,0.2904,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Last 16,4,0.2869,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Last 16,4,0.2773,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Last 16,4,0.2738,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Last 16,4,0.2647,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Last 16,4,0.2061,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Last 16,4,0.2043,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Last 16,4,0.1967,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Last 16,4,0.187,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Last 16,4,0.1788,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Last 16,4,0.1726,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Last 16,4,0.168,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Last 16,4,0.1662,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Last 16,4,0.166,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Last 16,4,0.1626,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Last 16,4,0.1558,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Last 16,4,0.1535,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Last 16,4,0.1489,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Last 16,4,0.1488,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Last 16,4,0.1412,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Last 16,4,0.1377,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Last 16,4,0.1371,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Last 16,4,0.1366,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Last 16,4,0.1286,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Last 16,4,0.1262,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Last 16,4,0.1225,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Last 16,4,0.1129,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Last 16,4,0.1111,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Last 16,4,0.1096,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Last 16,4,0.1061,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Last 16,4,0.1051,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Last 16,4,0.1036,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Last 16,4,0.1003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Last 16,4,0.093,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Last 16,4,0.0924,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Last 16,4,0.0797,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Last 16,4,0.0739,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Last 16,4,0.0722,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Last 16,4,0.0689,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Last 16,4,0.0658,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Last 16,4,0.0648,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Last 16,4,0.0583,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Last 16,4,0.0548,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Last 16,4,0.0545,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Last 16,4,0.0484,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Last 16,4,0.0461,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Last 16,4,0.0417,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Last 16,4,0.0397,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Last 16,4,0.0389,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Last 16,4,0.0366,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Last 16,4,0.0329,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Last 16,4,0.0281,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Last 16,4,0.0247,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Last 16,4,0.0233,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41742,Leon Weber,Last 16,4,0.0111,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33666,Ben Robb,Last 16,4,0.0058,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42063,Ryuta Arihara,Last 16,4,0.0055,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46095,Jesus Salate,Last 16,4,0.0051,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31493,Fallon Sherrock,Last 16,4,0.0031,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37400,Jose Marques,Last 16,4,0.0013,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31491,Lisa Ashton,Last 16,4,0.0008,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11870,Nitin Kumar,Last 16,4,0.0003,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Last 32,5,0.8312,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Last 32,5,0.7799,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Last 32,5,0.7633,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Last 32,5,0.7624,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Last 32,5,0.7351,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Last 32,5,0.7057,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Last 32,5,0.6902,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Last 32,5,0.6718,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Last 32,5,0.6709,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Last 32,5,0.6656,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Last 32,5,0.6616,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Last 32,5,0.6496,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Last 32,5,0.6477,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Last 32,5,0.6403,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Last 32,5,0.6309,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Last 32,5,0.6126,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Last 32,5,0.5949,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Last 32,5,0.5929,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Last 32,5,0.5922,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Last 32,5,0.5784,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Last 32,5,0.5747,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Last 32,5,0.5646,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Last 32,5,0.5534,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Last 32,5,0.5457,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Last 32,5,0.5411,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Last 32,5,0.536,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Last 32,5,0.5353,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Last 32,5,0.5338,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Last 32,5,0.5015,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Last 32,5,0.4985,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Last 32,5,0.4925,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Last 32,5,0.4836,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Last 32,5,0.464,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Last 32,5,0.4579,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Last 32,5,0.4561,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Last 32,5,0.4498,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Last 32,5,0.4354,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Last 32,5,0.4253,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Last 32,5,0.4216,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Last 32,5,0.4044,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Last 32,5,0.3874,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Last 32,5,0.3691,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Last 32,5,0.363,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Last 32,5,0.3523,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Last 32,5,0.3297,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Last 32,5,0.3291,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Last 32,5,0.3205,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Last 32,5,0.3139,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Last 32,5,0.3129,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Last 32,5,0.3098,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Last 32,5,0.3059,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Last 32,5,0.3041,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Last 32,5,0.2943,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Last 32,5,0.2759,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Last 32,5,0.2707,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Last 32,5,0.2649,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Last 32,5,0.242,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Last 32,5,0.2399,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Last 32,5,0.2367,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Last 32,5,0.2101,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Last 32,5,0.1973,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Last 32,5,0.1818,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Last 32,5,0.1688,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Last 32,5,0.1575,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Last 32,5,0.1495,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Last 32,5,0.1464,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Last 32,5,0.1445,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Last 32,5,0.1425,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Last 32,5,0.1404,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Last 32,5,0.1397,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Last 32,5,0.135,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Last 32,5,0.1344,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Last 32,5,0.1312,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Last 32,5,0.1272,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Last 32,5,0.112,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Last 32,5,0.0979,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41742,Leon Weber,Last 32,5,0.0793,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Last 32,5,0.0626,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42063,Ryuta Arihara,Last 32,5,0.0445,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33666,Ben Robb,Last 32,5,0.0386,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46095,Jesus Salate,Last 32,5,0.029,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31493,Fallon Sherrock,Last 32,5,0.0172,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11870,Nitin Kumar,Last 32,5,0.0148,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31491,Lisa Ashton,Last 32,5,0.0139,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37400,Jose Marques,Last 32,5,0.0083,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41371,Brayden Hall,Last 32,5,0.001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31157,Lihao Wen,Last 32,5,0.0001,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Last 64,6,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Last 64,6,0.9936,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Last 64,6,0.9858,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Last 64,6,0.9697,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Last 64,6,0.9467,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Last 64,6,0.8927,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Last 64,6,0.8638,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Last 64,6,0.8622,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Last 64,6,0.8392,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Last 64,6,0.8369,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Last 64,6,0.7582,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Last 64,6,0.7577,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Last 64,6,0.7537,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Last 64,6,0.7345,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Last 64,6,0.733,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Last 64,6,0.7076,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Last 64,6,0.6401,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Last 64,6,0.6195,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Last 64,6,0.6167,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Last 64,6,0.6109,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Last 64,6,0.6053,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Last 64,6,0.5535,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Last 64,6,0.5471,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Last 64,6,0.5335,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Last 64,6,0.529,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Last 64,6,0.471,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Last 64,6,0.4665,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Last 64,6,0.4529,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Last 64,6,0.4465,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Last 64,6,0.3947,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Last 64,6,0.3891,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Last 64,6,0.3833,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Last 64,6,0.3805,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Last 64,6,0.3599,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Last 64,6,0.2924,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Last 64,6,0.267,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Last 64,6,0.2655,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42063,Ryuta Arihara,Last 64,6,0.2463,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Last 64,6,0.2423,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41742,Leon Weber,Last 64,6,0.2418,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31493,Fallon Sherrock,Last 64,6,0.1631,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31491,Lisa Ashton,Last 64,6,0.1608,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33666,Ben Robb,Last 64,6,0.1378,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46095,Jesus Salate,Last 64,6,0.1362,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11870,Nitin Kumar,Last 64,6,0.1073,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37400,Jose Marques,Last 64,6,0.0533,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41371,Brayden Hall,Last 64,6,0.0303,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31157,Lihao Wen,Last 64,6,0.0142,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,49727,Rudie van Staden,Last 64,6,0.0064,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40676,Luke Littler,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31356,Danny Noppert,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41371,Brayden Hall,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36303,Justin Hood,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,44684,Stef Kosters,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,146,Mensur Suljovic,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30977,Daniel Larsson,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,4,Gary Anderson,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39583,Andras Borbely,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2554,Daryl Gurney,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34625,Jurjen van der Velde,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,104,Michael Smith,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39687,Henry Coates,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,139,Peter Wright,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43235,Brody Klinge,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,754,Ross Smith,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2620,Fred Krueger,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33091,Gian van Veen,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32107,Rusty-Jake Rodriguez,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11795,Rob Owen,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,183,Christian Perez,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36287,Sebastian Bialecki,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,380,David Cameron,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33014,Niels Zonneveld,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,358,Jim Long,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,224,Krzysztof Ratajski,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46707,David Munyua,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,72,Gary Mawson,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32094,Madars Razma,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32736,Paolo Nebrida,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2771,Karel Sedlacek,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,876,Stephen Bunting,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31213,Mario Vandenbogaerde,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11902,Martin Schindler,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47144,Motomu Sakai,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,176,Haruki Muramatsu,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,156,Kim Huybrechts,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37069,Lok Yin Lee,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33009,Lukas Wenig,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,231,Andrew Gilding,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,47320,Archie Self,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37010,Vicky Pruim,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,246,Dirk van Duijvenbode,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30843,Cristo Reyes,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33558,Joe Hunt,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30859,Jonny Clayton,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,49727,Rudie van Staden,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,317,Raymond van Barneveld,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33598,Darryl Pilgrim,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42633,Gemma Hayter,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11788,Gerwyn Price,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,271,Ricky Evans,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,46095,Jesus Salate,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31498,Raymond Smith,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30844,Jermaine Wattimena,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38279,Charlie Manby,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37349,Alan Soutar,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36373,James Hurrell,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35168,Adam Gawlas,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38552,Josh Rock,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33768,Alexander Merkx,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34874,Niko Springer,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31502,Darius Labanauskas,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43829,Tom Bissell,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,136,Brendan Dolan,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31028,Ritchie Edhouse,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31157,Lihao Wen,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,42063,Ryuta Arihara,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,153,William O'Connor,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32037,Ryan Searle,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41158,Paul Krohne,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32627,Tom Sykes,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,162,Mickey Mansell,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32078,Bradley Brooks,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38149,Owen Bates,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32102,Luke Humphries,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38159,Cam Crabtree,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,34958,Daniel Klose,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11804,Luke Woodhouse,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33672,Ricardo Pietreczko,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33908,Derek Coulson,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31041,Rob Cross,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33666,Ben Robb,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,49046,Kaya Baysal,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31027,Richard Veenstra,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32079,Callan Rydz,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2713,Jimmy van Schie,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35633,Man Lok Leung,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11821,Nathan Aspinall,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39689,David Fidler,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,19,Michael van Gerwen,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31031,Jeffrey De Graaf,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,37400,Jose Marques,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,45904,Jack Drayton,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,2040,Cameron Menzies,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33144,Keane Barry,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,39658,Mal Cuming,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11156,Gabriel Clemens,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31493,Fallon Sherrock,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36640,Beau Greaves,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31501,Ryan Joyce,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,22,James Wade,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31593,Carl Wilson,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32081,Connor Scutt,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,41742,Leon Weber,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,40395,Dawid Herberg,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,30829,Mike De Decker,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32895,Kevin Doets,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,49728,Kam Weng Cheng,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11870,Nitin Kumar,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32956,Wessel Nijman,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,76,Ian White,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31054,Cor Dekker,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11843,Chris Dobey,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35892,Jamai van den Herik,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,585,Max Hopp,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,668,Jeffrey De Zwaan,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36712,Scott Williams,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,38498,Tommy Morris,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,32087,Greg Ritchie,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,36314,Damon Heta,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,81,Joe Cullen,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,35046,Anton Ostlund,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,142,Dave Chisnall,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,43097,Adam Sevada,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,33630,Maik Kuivenhoven,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,11109,Christian Kist,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
+10873,2026/27 World Championship,31491,Lisa Ashton,Last 128,7,1,10000,2026-12-17T07:17:22.872Z
