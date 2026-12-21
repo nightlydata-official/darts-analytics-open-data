@@ -99,7 +99,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 34,Mervyn King,2028-10-01,0,56500,0,103
 34,Mervyn King,2028-11-01,1250,57750,0,73
 34,Mervyn King,2028-12-01,0,57750,0,73
-76,Ian White,2026-12-01,0,0,137250,59
+76,Ian White,2026-12-01,25000,0,137250,59
 76,Ian White,2027-01-01,0,0,137250,59
 76,Ian White,2027-02-01,1000,1000,136250,57
 76,Ian White,2027-03-01,5000,6000,131250,57
@@ -124,7 +124,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 76,Ian White,2028-10-01,0,109500,27750,36
 76,Ian White,2028-11-01,1250,110750,26500,19
 76,Ian White,2028-12-01,0,110750,26500,19
-81,Joe Cullen,2026-12-01,0,0,282500,32
+81,Joe Cullen,2026-12-01,25000,0,282500,32
 81,Joe Cullen,2027-01-01,5000,5000,277500,32
 81,Joe Cullen,2027-02-01,30500,35500,247000,33
 81,Joe Cullen,2027-03-01,3750,39250,243250,33
@@ -249,7 +249,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 139,Peter Wright,2028-10-01,2000,188250,31750,29
 139,Peter Wright,2028-11-01,0,188250,31750,14
 139,Peter Wright,2028-12-01,0,188250,31750,14
-142,Dave Chisnall,2026-12-01,15000,0,280250,33
+142,Dave Chisnall,2026-12-01,0,0,280250,33
 142,Dave Chisnall,2027-01-01,5000,5000,275250,33
 142,Dave Chisnall,2027-02-01,11000,16000,264250,32
 142,Dave Chisnall,2027-03-01,16000,32000,248250,32
@@ -274,7 +274,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 142,Dave Chisnall,2028-10-01,24500,288750,0,103
 142,Dave Chisnall,2028-11-01,4000,292750,0,73
 142,Dave Chisnall,2028-12-01,0,292750,0,73
-146,Mensur Suljovic,2026-12-01,7500,0,151750,53
+146,Mensur Suljovic,2026-12-01,0,0,151750,53
 146,Mensur Suljovic,2027-01-01,0,0,151750,52
 146,Mensur Suljovic,2027-02-01,2500,2500,149250,52
 146,Mensur Suljovic,2027-03-01,8500,11000,140750,54
@@ -1199,7 +1199,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 11120,Jani Haavisto,2028-10-01,2000,4000,0,103
 11120,Jani Haavisto,2028-11-01,0,4000,0,73
 11120,Jani Haavisto,2028-12-01,0,4000,0,73
-11156,Gabriel Clemens,2026-12-01,0,0,192000,43
+11156,Gabriel Clemens,2026-12-01,15000,0,192000,43
 11156,Gabriel Clemens,2027-01-01,0,0,192000,43
 11156,Gabriel Clemens,2027-02-01,3500,3500,188500,42
 11156,Gabriel Clemens,2027-03-01,4000,7500,184500,39
@@ -1299,7 +1299,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 11411,Christopher Wickenden,2028-10-01,0,6250,0,103
 11411,Christopher Wickenden,2028-11-01,0,6250,0,73
 11411,Christopher Wickenden,2028-12-01,0,6250,0,73
-11788,Gerwyn Price,2026-12-01,0,0,1034500,3
+11788,Gerwyn Price,2026-12-01,50000,0,1034500,3
 11788,Gerwyn Price,2027-01-01,10000,10000,1024500,3
 11788,Gerwyn Price,2027-02-01,27500,37500,997000,3
 11788,Gerwyn Price,2027-03-01,14500,52000,982500,3
@@ -1674,7 +1674,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 31027,Richard Veenstra,2028-10-01,5250,126250,15000,56
 31027,Richard Veenstra,2028-11-01,5250,131500,9750,36
 31027,Richard Veenstra,2028-12-01,0,131500,9750,36
-31028,Ritchie Edhouse,2026-12-01,15000,0,138000,58
+31028,Ritchie Edhouse,2026-12-01,0,0,138000,58
 31028,Ritchie Edhouse,2027-01-01,0,0,138000,58
 31028,Ritchie Edhouse,2027-02-01,7000,7000,131000,59
 31028,Ritchie Edhouse,2027-03-01,10500,17500,120500,60
@@ -1724,7 +1724,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 31030,Ted Evetts,2028-10-01,0,28750,0,103
 31030,Ted Evetts,2028-11-01,0,28750,0,73
 31030,Ted Evetts,2028-12-01,0,28750,0,73
-31031,Jeffrey De Graaf,2026-12-01,0,0,197000,40
+31031,Jeffrey De Graaf,2026-12-01,35000,0,197000,40
 31031,Jeffrey De Graaf,2027-01-01,0,0,197000,40
 31031,Jeffrey De Graaf,2027-02-01,1000,1000,196000,39
 31031,Jeffrey De Graaf,2027-03-01,13000,14000,183000,42
@@ -2174,7 +2174,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 32079,Callan Rydz,2028-10-01,2000,139250,56000,13
 32079,Callan Rydz,2028-11-01,6000,145250,50000,5
 32079,Callan Rydz,2028-12-01,0,145250,50000,5
-32081,Connor Scutt,2026-12-01,0,0,145750,55
+32081,Connor Scutt,2026-12-01,15000,0,145750,55
 32081,Connor Scutt,2027-01-01,0,0,145750,55
 32081,Connor Scutt,2027-02-01,3000,3000,142750,55
 32081,Connor Scutt,2027-03-01,6250,9250,136500,55
@@ -2924,7 +2924,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 33091,Gian van Veen,2028-10-01,77000,1028250,103000,7
 33091,Gian van Veen,2028-11-01,104000,1132250,0,73
 33091,Gian van Veen,2028-12-01,0,1132250,0,73
-33144,Keane Barry,2026-12-01,15000,0,147000,54
+33144,Keane Barry,2026-12-01,0,0,147000,54
 33144,Keane Barry,2027-01-01,0,0,147000,54
 33144,Keane Barry,2027-02-01,3500,3500,143500,54
 33144,Keane Barry,2027-03-01,1500,5000,142000,53
@@ -3099,7 +3099,7 @@ participant_id,name,month,dropping,dropped_cum,money_if_no_new_prizes,projected_
 33640,Alex Fehlmann,2028-10-01,2000,2000,0,103
 33640,Alex Fehlmann,2028-11-01,0,2000,0,73
 33640,Alex Fehlmann,2028-12-01,0,2000,0,73
-33672,Ricardo Pietreczko,2026-12-01,35000,0,227250,34
+33672,Ricardo Pietreczko,2026-12-01,0,0,227250,34
 33672,Ricardo Pietreczko,2027-01-01,0,0,227250,34
 33672,Ricardo Pietreczko,2027-02-01,7000,7000,220250,34
 33672,Ricardo Pietreczko,2027-03-01,8500,15500,211750,34

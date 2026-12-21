@@ -3,7 +3,7 @@
 
 Weekly PDC darts hold and break, doubles by target, checkout odds, Order of Merit and win model data. Updated every week from the live data on [dartsnightly.com](https://dartsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-17** · 29 tables · License: **CC BY 4.0**
+Last update: **2026-12-21** · 29 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -36,56 +36,56 @@ ds = load_dataset("nightlydata/darts-analytics-open-data", "players")
 ### players
 Player directory: participant_id (the key used in every other table), name, nickname, nationality (ISO code, GB-ENG style for the home nations), whether he or she holds a PDC Tour Card, and the Darts Nightly page. Covers every player who appears in the other tables. Plain identifiers, no biographies or photos.
 
-- `data/players.csv` (4767 rows, 6 columns)
+- `data/players.csv` (5090 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=players
 
 ### player-seasons
 Our leg- and dart-level metrics per player per PDC season (season = the year the season starts; 0 = career since our leg data begins) and scope (all events, tv = televised, floor = non-televised): legs won on and against the throw (hold %, break %), deciding legs, darts per leg won, legs won in 12/15/18 darts, comeback wins, the distribution of visits by scoring band, our dart-level double hit rate (any double attempted) and the clutch double rate in deciding legs. Raw match statistics (averages, 180s, checkout % as published by the PDC) are not included.
 
-- `data/player-seasons.csv` (23667 rows, 37 columns)
+- `data/player-seasons.csv` (26602 rows, 37 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-seasons
 
 ### player-splits
 The same derived metrics split by tournament series, by stage (tv / floor) and by match format (legs / sets), for the current season and the career, for every player with at least 20 legs tracked in the split.
 
-- `data/player-splits.csv` (19533 rows, 38 columns)
+- `data/player-splits.csv` (20790 rows, 38 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-splits
 
 ### player-doubles
 Every player's doubles, dart by dart: attempts, hits and hit % on each double (D1 to D20 and the bull, DB) per season, with the rank of the double by attempts (1 = favourite double) and by hits. Computed by us from the throw-by-throw data since 2024.
 
-- `data/player-doubles.csv` (15232 rows, 9 columns)
+- `data/player-doubles.csv` (16259 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-doubles
 
 ### player-throw-splits
 Legs played and won on the throw and against the throw per player and season, with leg win % and darts per leg won in each case.
 
-- `data/player-throw-splits.csv` (22860 rows, 8 columns)
+- `data/player-throw-splits.csv` (25786 rows, 8 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-throw-splits
 
 ### percentiles
 Percentile (0-100, 100 = best) of every qualified player in each of our derived metrics, per season (0 = career) and scope, with the value, the sample and the population of qualified players. Minimum samples as on the site: 100 legs for hold and break %, 15 deciding legs, 50 legs won for darts per leg and 15-dart legs, 100 double attempts, 20 clutch attempts.
 
-- `data/percentiles.csv` (31999 rows, 9 columns)
+- `data/percentiles.csv` (35575 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=percentiles
 
 ### leaderboards
 Top 25 per derived metric for the current season and the career, all events and televised events, qualified players only.
 
-- `data/leaderboards.csv` (652 rows, 8 columns)
+- `data/leaderboards.csv` (657 rows, 8 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=leaderboards
 
 ### league-doubles
 Every double across the whole PDC circuit per season: darts thrown at it, hits, hit % and its share of all double attempts. Which doubles the professionals go for and which they actually hit.
 
-- `data/league-doubles.csv` (63 rows, 6 columns)
+- `data/league-doubles.csv` (84 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=league-doubles
 
@@ -99,7 +99,7 @@ Live JSON: https://dartsnightly.com/api/open?part=throw-advantage
 ### leg-lengths
 How long legs are: the number of legs won with each dart count (9 = a nine-darter) per season, televised vs floor, from our leg data since 2024.
 
-- `data/leg-lengths.csv` (211 rows, 4 columns)
+- `data/leg-lengths.csv` (212 rows, 4 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=leg-lengths
 
@@ -148,7 +148,7 @@ Live JSON: https://dartsnightly.com/api/open?part=age-records
 ### set-comebacks
 Every set-format match won from two or more sets down in our leg data (2024 onward plus the live season), with the sequence of set winners.
 
-- `data/set-comebacks.csv` (16 rows, 13 columns)
+- `data/set-comebacks.csv` (19 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=set-comebacks
 
@@ -162,7 +162,7 @@ Live JSON: https://dartsnightly.com/api/open?part=head-to-head
 ### milestones-next
 The next career milestone for every player active in the last 365 days on each counter (180s, matches, wins, legs won, titles, televised titles, nine-darters, 170 checkouts): current total, next milestone and how many to go.
 
-- `data/milestones-next.csv` (8684 rows, 6 columns)
+- `data/milestones-next.csv` (8724 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=milestones-next
 
@@ -176,7 +176,7 @@ Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-history
 ### order-of-merit-peaks
 Every player's best position in our reconstructed Order of Merit, when he first reached it, how many months he spent there and months at No. 1.
 
-- `data/order-of-merit-peaks.csv` (3750 rows, 6 columns)
+- `data/order-of-merit-peaks.csv` (3755 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-peaks
 
@@ -197,7 +197,7 @@ Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-accuracy
 ### predictions
 Every pre-match win probability our model has published, frozen at first sight (never edited afterwards), with the result and the Brier score once the match is played. Probability is for player 1.
 
-- `data/predictions.csv` (44 rows, 14 columns)
+- `data/predictions.csv` (66 rows, 14 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=predictions
 
@@ -225,14 +225,14 @@ Live JSON: https://dartsnightly.com/api/open?part=upsets
 ### tournament-odds
 Our tournament simulations (10,000 runs) for televised events in progress: each player's probability of reaching each stage and of winning.
 
-- `data/tournament-odds.csv` (696 rows, 9 columns)
+- `data/tournament-odds.csv` (524 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=tournament-odds
 
 ### order-of-merit-projection
 The Order of Merit projected to the end of the event in progress from the same simulations: money now and expected, rank now and expected, and the chance of finishing No. 1, top 16, top 32 and top 64.
 
-- `data/order-of-merit-projection.csv` (162 rows, 13 columns)
+- `data/order-of-merit-projection.csv` (155 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-projection
 
@@ -261,6 +261,6 @@ Full terms: https://dartsnightly.com/data-license
 
 - Metrics are computed by Darts Nightly from public game data; definitions and methods are on https://dartsnightly.com/methodology.
 - Nested values are flattened to `parent.child` columns; lists are stored as JSON strings.
-- Only numbers computed by Darts Nightly: leg-level and dart-level aggregates, tournament and series aggregates, our reconstruction of the two-year Order of Merit, our win-probability model and simulations. Raw match statistics, visit-by-visit and dart-by-dart records from the PDC, Sofascore or Wikipedia are not redistributed.
+- Only numbers computed by Darts Nightly: leg-level and dart-level aggregates, tournament and series aggregates, our reconstruction of the two-year Order of Merit, our win-probability model and simulations. Raw match statistics, visit-by-visit and dart-by-dart records from third parties are not redistributed.
 - Coverage: results since 1992; leg, visit and dart data since 2024 (all PDC events); averages before 2023 only for the majors with published draw averages.
 - Player and tournament names identify the players and events only; this dataset is independent and not affiliated with the Professional Darts Corporation (PDC), the WDF or any organiser.

@@ -78,7 +78,7 @@ oldest,match_win,all-tv,16,332,Phil Taylor,57.38,2017-12-30,8786
 oldest,match_win,all-tv,17,76,Ian White,56.323,2026-12-13,10873
 oldest,match_win,all-tv,18,42635,Michael Taylor,56.162,2024-03-01,10258
 oldest,match_win,all-tv,19,141,Richie Burnett,56.068,2023-03-04,10120
-oldest,match_win,all-tv,20,231,Andrew Gilding,56.016,2026-12-13,10873
+oldest,match_win,all-tv,20,231,Andrew Gilding,56.036,2026-12-20,10873
 youngest,appearance,all-tv,1,2089,David Johnson,10.431,2008-06-05,415
 youngest,appearance,all-tv,2,2088,Danny Harris,11.841,2008-06-05,415
 youngest,appearance,all-tv,3,10924,Paul Walker,12.159,1994-11-15,8302
@@ -169,20 +169,20 @@ youngest,finalist,australia-pdc-sanctioned,1,9,Simon Whitlock,35.51,2004-09-05,8
 youngest,match_win,australia-pdc-sanctioned,1,9,Simon Whitlock,35.51,2004-09-05,8545
 oldest,appearance,challenge-tour,1,32820,Zac Sanders,117.53,2018-03-25,8980
 oldest,appearance,challenge-tour,2,34208,John Lieber,71.409,2019-01-27,9023
-oldest,appearance,challenge-tour,3,1403,Steven Harbert,70.62,2026-09-27,10678
+oldest,appearance,challenge-tour,3,1403,Steven Harbert,70.62,2026-09-27,10677
 oldest,appearance,challenge-tour,4,41908,Miloslav Navratil,66.056,2024-03-17,10289
 oldest,appearance,challenge-tour,5,793,Jim Walker,65.941,2025-01-19,10451
 oldest,appearance,challenge-tour,6,40557,Alfie Smith,64.865,2025-01-19,10451
 oldest,appearance,challenge-tour,7,1519,Peter van den Broek,64.285,2024-03-17,10289
 oldest,appearance,challenge-tour,8,47583,Keith Davies,64.268,2026-03-29,10662
 oldest,appearance,challenge-tour,9,33945,Petros Christodoulou,64.101,2026-08-16,10674
-oldest,appearance,challenge-tour,10,111,Paul Rowley,63.318,2026-09-27,10677
+oldest,appearance,challenge-tour,10,111,Paul Rowley,63.318,2026-09-27,10678
 oldest,appearance,challenge-tour,11,11342,Ian Jones,63.129,2024-08-18,10315
 oldest,appearance,challenge-tour,12,47756,Roberto Wentz,63.094,2026-01-18,10656
-oldest,appearance,challenge-tour,13,341,Ian Lever,62.568,2025-10-26,10474
+oldest,appearance,challenge-tour,13,341,Ian Lever,62.568,2025-10-26,10475
 oldest,appearance,challenge-tour,14,20,Steve Beaton,62.478,2026-09-27,10678
 oldest,appearance,challenge-tour,15,11817,John Crossley,62.374,2022-01-23,9739
-oldest,appearance,challenge-tour,16,765,Stephen McNally,62.363,2025-10-26,10474
+oldest,appearance,challenge-tour,16,765,Stephen McNally,62.363,2025-10-26,10475
 oldest,appearance,challenge-tour,17,258,Deta Hedman,62.193,2022-01-23,9739
 oldest,appearance,challenge-tour,18,31669,Luc Snels,61.684,2024-03-17,10289
 oldest,appearance,challenge-tour,19,31506,Ross Montgomery,61.643,2024-06-07,10295
@@ -235,9 +235,9 @@ oldest,match_win,challenge-tour,5,40557,Alfie Smith,64.86,2025-01-17,10448
 oldest,match_win,challenge-tour,6,33945,Petros Christodoulou,64.099,2026-08-15,10671
 oldest,match_win,challenge-tour,7,111,Paul Rowley,63.318,2026-09-27,10678
 oldest,match_win,challenge-tour,8,11342,Ian Jones,63.129,2024-08-18,10315
-oldest,match_win,challenge-tour,9,341,Ian Lever,62.568,2025-10-26,10475
+oldest,match_win,challenge-tour,9,341,Ian Lever,62.568,2025-10-26,10474
 oldest,match_win,challenge-tour,10,20,Steve Beaton,62.478,2026-09-27,10678
-oldest,match_win,challenge-tour,11,11817,John Crossley,62.371,2022-01-22,9738
+oldest,match_win,challenge-tour,11,11817,John Crossley,62.371,2022-01-22,9737
 oldest,match_win,challenge-tour,12,258,Deta Hedman,61.81,2021-09-05,9662
 oldest,match_win,challenge-tour,13,31669,Luc Snels,61.684,2024-03-17,10289
 oldest,match_win,challenge-tour,14,31506,Ross Montgomery,61.643,2024-06-07,10295
@@ -248,25 +248,25 @@ oldest,match_win,challenge-tour,18,33810,Dave Bayton,60.794,2026-03-28,10660
 oldest,match_win,challenge-tour,19,32703,Leighton Jones,60.747,2019-08-11,9192
 oldest,match_win,challenge-tour,20,36204,Bent Lambertsen,60.613,2026-05-02,10665
 youngest,appearance,challenge-tour,1,32675,Konnor Jones,12.249,2013-04-20,8894
-youngest,appearance,challenge-tour,2,32603,Daniel Green,12.318,2013-03-23,8892
-youngest,appearance,challenge-tour,3,32584,Oisin Furlong,13.67,2013-03-23,8892
+youngest,appearance,challenge-tour,2,32603,Daniel Green,12.318,2013-03-23,8891
+youngest,appearance,challenge-tour,3,32584,Oisin Furlong,13.67,2013-03-23,8891
 youngest,appearance,challenge-tour,4,33548,Jesse Sherred,14.042,2013-09-28,9101
-youngest,appearance,challenge-tour,5,32077,Billy Holmes,14.103,2013-07-13,8901
+youngest,appearance,challenge-tour,5,32077,Billy Holmes,14.103,2013-07-13,8900
 youngest,appearance,challenge-tour,6,731,Nathan Richards,14.344,2013-03-23,8891
 youngest,appearance,challenge-tour,7,31029,Ben Davies,14.346,2014-04-06,8909
-youngest,appearance,challenge-tour,8,32671,Kallum Graham,14.437,2013-04-20,8895
-youngest,appearance,challenge-tour,9,32715,Russell Pope,14.519,2013-09-07,8904
+youngest,appearance,challenge-tour,8,32671,Kallum Graham,14.437,2013-04-20,8894
+youngest,appearance,challenge-tour,9,32715,Russell Pope,14.519,2013-09-07,8903
 youngest,appearance,challenge-tour,10,34198,Paul Smith,15.316,2016-03-19,8939
 youngest,appearance,challenge-tour,11,32651,Dean Finn Forde,15.329,2013-03-23,8891
-youngest,appearance,challenge-tour,12,32520,Joe Singleton,15.439,2013-03-23,8891
-youngest,appearance,challenge-tour,13,656,Jack Hill,15.455,2013-03-23,8891
-youngest,appearance,challenge-tour,14,33202,Daniel Moore,15.48,2016-03-19,8939
-youngest,appearance,challenge-tour,15,32052,Joshua Richardson,15.488,2013-07-13,8901
-youngest,appearance,challenge-tour,16,32582,Bradley Coltman,15.513,2013-03-23,8891
+youngest,appearance,challenge-tour,12,32520,Joe Singleton,15.439,2013-03-23,8892
+youngest,appearance,challenge-tour,13,656,Jack Hill,15.455,2013-03-23,8892
+youngest,appearance,challenge-tour,14,33202,Daniel Moore,15.48,2016-03-19,8938
+youngest,appearance,challenge-tour,15,32052,Joshua Richardson,15.488,2013-07-13,8900
+youngest,appearance,challenge-tour,16,32582,Bradley Coltman,15.513,2013-03-23,8892
 youngest,appearance,challenge-tour,17,32753,Isaac Birkett,15.655,2015-03-21,8923
-youngest,appearance,challenge-tour,18,11830,Shaun Lovett,15.688,2013-03-23,8891
-youngest,appearance,challenge-tour,19,32574,Andrew Clark,15.94,2013-03-23,8891
-youngest,appearance,challenge-tour,20,32089,Joe Davis,16.008,2013-03-23,8891
+youngest,appearance,challenge-tour,18,11830,Shaun Lovett,15.688,2013-03-23,8892
+youngest,appearance,challenge-tour,19,32574,Andrew Clark,15.94,2013-03-23,8892
+youngest,appearance,challenge-tour,20,32089,Joe Davis,16.008,2013-03-23,8892
 youngest,champion,challenge-tour,1,47320,Archie Self,16.742,2026-08-15,10671
 youngest,champion,challenge-tour,2,36287,Sebastian Bialecki,17.747,2021-09-04,9666
 youngest,champion,challenge-tour,3,33144,Keane Barry,18.292,2020-10-09,9349
@@ -297,7 +297,7 @@ youngest,finalist,challenge-tour,7,31640,Nathan Girvan,18.754,2021-08-08,9643
 youngest,finalist,challenge-tour,8,40322,Jenson Walker,18.793,2025-08-16,10467
 youngest,finalist,challenge-tour,9,41784,Florian Preis,18.82,2026-03-28,10660
 youngest,finalist,challenge-tour,10,39687,Henry Coates,18.831,2025-05-02,10457
-youngest,finalist,challenge-tour,11,10978,Rowby-John Rodriguez,18.99,2013-03-23,8891
+youngest,finalist,challenge-tour,11,10978,Rowby-John Rodriguez,18.99,2013-03-23,8892
 youngest,finalist,challenge-tour,12,32097,Nathan Rafferty,19.025,2019-01-26,9022
 youngest,finalist,challenge-tour,13,32956,Wessel Nijman,19.121,2019-08-10,9189
 youngest,finalist,challenge-tour,14,34245,Dimitri Van den Bergh,19.225,2013-09-28,9100
@@ -316,16 +316,16 @@ youngest,match_win,challenge-tour,6,32671,Kallum Graham,14.437,2013-04-20,8895
 youngest,match_win,challenge-tour,7,32715,Russell Pope,14.576,2013-09-28,9100
 youngest,match_win,challenge-tour,8,731,Nathan Richards,15.285,2014-03-02,8907
 youngest,match_win,challenge-tour,9,34198,Paul Smith,15.316,2016-03-19,8939
-youngest,match_win,challenge-tour,10,32651,Dean Finn Forde,15.329,2013-03-23,8892
+youngest,match_win,challenge-tour,10,32651,Dean Finn Forde,15.329,2013-03-23,8891
 youngest,match_win,challenge-tour,11,32520,Joe Singleton,15.439,2013-03-23,8891
 youngest,match_win,challenge-tour,12,656,Jack Hill,15.458,2013-03-24,8893
 youngest,match_win,challenge-tour,13,32052,Joshua Richardson,15.488,2013-07-13,8900
-youngest,match_win,challenge-tour,14,32582,Bradley Coltman,15.513,2013-03-23,8891
+youngest,match_win,challenge-tour,14,32582,Bradley Coltman,15.513,2013-03-23,8892
 youngest,match_win,challenge-tour,15,32753,Isaac Birkett,15.655,2015-03-21,8923
-youngest,match_win,challenge-tour,16,11830,Shaun Lovett,15.688,2013-03-23,8892
+youngest,match_win,challenge-tour,16,11830,Shaun Lovett,15.688,2013-03-23,8891
 youngest,match_win,challenge-tour,17,32574,Andrew Clark,15.94,2013-03-23,8892
 youngest,match_win,challenge-tour,18,36640,Beau Greaves,16.044,2020-01-25,9346
-youngest,match_win,challenge-tour,19,38823,Leighton Bennett,16.057,2022-01-21,9735
+youngest,match_win,challenge-tour,19,38823,Leighton Bennett,16.057,2022-01-21,9736
 youngest,match_win,challenge-tour,20,47320,Archie Self,16.164,2026-01-16,10652
 oldest,appearance,champions-league,1,332,Phil Taylor,57.095,2017-09-17,8764
 oldest,appearance,champions-league,2,317,Raymond van Barneveld,50.412,2017-09-17,8764
@@ -670,15 +670,15 @@ oldest,appearance,development-tour,12,32355,Daniel Cooper,31.428,2012-11-03,9118
 oldest,appearance,development-tour,13,35837,Eddie White,30.973,2011-10-15,9430
 oldest,appearance,development-tour,14,33452,Ricardo Queck,27.959,2016-05-15,9076
 oldest,appearance,development-tour,15,35571,Yannik Spreen,26.705,2021-11-07,9679
-oldest,appearance,development-tour,16,30866,Ryan Hogarth,25.645,2017-09-17,9058
+oldest,appearance,development-tour,16,30866,Ryan Hogarth,25.645,2017-09-17,9059
 oldest,appearance,development-tour,17,32598,Ryan Jones,25.024,2018-11-04,9013
 oldest,appearance,development-tour,18,32473,Christian Bunse,24.838,2019-11-03,9222
 oldest,appearance,development-tour,19,36801,Tobias Scheifl,24.83,2021-11-07,9679
-oldest,appearance,development-tour,20,32923,Scott Hope,24.821,2021-10-31,9674
 oldest,appearance,development-tour,20,32860,Carl Batchelor,24.821,2019-11-03,9223
+oldest,appearance,development-tour,20,32923,Scott Hope,24.821,2021-10-31,9673
 oldest,champion,development-tour,1,32563,Nico Kurz,24.767,2021-11-07,9680
-oldest,champion,development-tour,2,32102,Luke Humphries,24.726,2019-11-03,9223
 oldest,champion,development-tour,2,32052,Joshua Richardson,24.726,2022-10-08,9879
+oldest,champion,development-tour,2,32102,Luke Humphries,24.726,2019-11-03,9223
 oldest,champion,development-tour,4,32097,Nathan Rafferty,24.43,2024-06-22,10303
 oldest,champion,development-tour,5,34245,Dimitri Van den Bergh,24.326,2018-11-04,9012
 oldest,champion,development-tour,6,35168,Adam Gawlas,24.298,2026-06-07,10689
@@ -699,7 +699,7 @@ oldest,champion,development-tour,20,241,Jamie Lewis,23.844,2015-09-12,9092
 oldest,finalist,development-tour,1,32508,Lewis Pride,24.813,2021-10-30,9672
 oldest,finalist,development-tour,2,32563,Nico Kurz,24.767,2021-11-07,9680
 oldest,finalist,development-tour,3,32087,Greg Ritchie,24.761,2019-11-02,9221
-oldest,finalist,development-tour,4,32097,Nathan Rafferty,24.736,2024-10-12,10316
+oldest,finalist,development-tour,4,32097,Nathan Rafferty,24.736,2024-10-12,10317
 oldest,finalist,development-tour,5,32052,Joshua Richardson,24.726,2022-10-08,9879
 oldest,finalist,development-tour,5,32102,Luke Humphries,24.726,2019-11-03,9223
 oldest,finalist,development-tour,7,302,Aden Kirk,24.507,2016-09-04,9080
@@ -723,18 +723,18 @@ oldest,match_win,development-tour,4,33517,Robert Thomson,54.749,2015-10-18,9098
 oldest,match_win,development-tour,5,32683,James Smith(Canada),47.934,2018-04-14,8995
 oldest,match_win,development-tour,6,1305,Michael Meaney,38.617,2011-10-15,9430
 oldest,match_win,development-tour,7,38827,Peter Burgoyne,37.021,2017-11-05,9062
-oldest,match_win,development-tour,8,10855,Matthew Joseph Smith,34.839,2018-11-04,9012
+oldest,match_win,development-tour,8,10855,Matthew Joseph Smith,34.839,2018-11-04,9013
 oldest,match_win,development-tour,9,32571,Jamie Barrowman,32.876,2015-06-28,9090
 oldest,match_win,development-tour,10,32355,Daniel Cooper,30.968,2012-05-19,9107
 oldest,match_win,development-tour,11,35571,Yannik Spreen,26.705,2021-11-07,9679
 oldest,match_win,development-tour,12,30866,Ryan Hogarth,25.645,2017-09-17,9058
 oldest,match_win,development-tour,13,32598,Ryan Jones,24.909,2018-09-23,9008
-oldest,match_win,development-tour,14,32473,Christian Bunse,24.838,2019-11-03,9223
+oldest,match_win,development-tour,14,32473,Christian Bunse,24.838,2019-11-03,9222
 oldest,match_win,development-tour,15,36801,Tobias Scheifl,24.83,2021-11-07,9679
 oldest,match_win,development-tour,16,32860,Carl Batchelor,24.821,2019-11-03,9223
 oldest,match_win,development-tour,16,32923,Scott Hope,24.821,2021-10-31,9674
 oldest,match_win,development-tour,18,32508,Lewis Pride,24.816,2021-10-31,9674
-oldest,match_win,development-tour,19,33086,Jack Garwood,24.794,2019-11-03,9222
+oldest,match_win,development-tour,19,33086,Jack Garwood,24.794,2019-11-03,9223
 oldest,match_win,development-tour,20,33701,Daniel Maystone,24.789,2021-10-30,9671
 youngest,appearance,development-tour,1,2401,Adam Major,10.116,2011-03-12,9419
 youngest,appearance,development-tour,2,32675,Konnor Jones,10.275,2011-04-30,9422
@@ -746,14 +746,14 @@ youngest,appearance,development-tour,7,682,Fredi Gsellmann,13.61,2011-05-14,9423
 youngest,appearance,development-tour,8,35768,Lewis Molyneux,14.004,2011-03-12,9419
 youngest,appearance,development-tour,9,683,Leon Crump,14.007,2011-05-14,9423
 youngest,appearance,development-tour,10,32089,Joe Davis,14.015,2011-03-26,9420
-youngest,appearance,development-tour,11,32052,Joshua Richardson,14.261,2012-04-21,9104
-youngest,appearance,development-tour,12,32603,Daniel Green,14.407,2015-04-25,9084
+youngest,appearance,development-tour,11,32052,Joshua Richardson,14.261,2012-04-21,9103
+youngest,appearance,development-tour,12,32603,Daniel Green,14.407,2015-04-25,9085
 youngest,appearance,development-tour,13,32090,Josh McCarthy,14.437,2011-02-19,9418
-youngest,appearance,development-tour,14,32482,George Gardner,14.554,2012-04-21,9104
+youngest,appearance,development-tour,14,32482,George Gardner,14.554,2012-04-21,9103
 youngest,appearance,development-tour,15,35821,Sharon Lenssen - Jansen,14.563,2011-06-18,9426
 youngest,appearance,development-tour,16,33057,Marc Legant,14.716,2012-06-02,9109
 youngest,appearance,development-tour,17,33361,Taylor Riley,14.815,2016-03-26,9066
-youngest,appearance,development-tour,18,32582,Bradley Coltman,14.88,2012-08-04,9121
+youngest,appearance,development-tour,18,32582,Bradley Coltman,14.88,2012-08-04,9120
 youngest,appearance,development-tour,19,667,George Killington,14.935,2011-04-30,9422
 youngest,appearance,development-tour,20,31100,Patrik Kovacs,14.943,2011-05-14,9423
 youngest,champion,development-tour,1,38354,Fabian Schmutzler,16.049,2021-11-06,9678
@@ -811,7 +811,7 @@ youngest,match_win,development-tour,12,33361,Taylor Riley,14.815,2016-03-26,9066
 youngest,match_win,development-tour,13,32582,Bradley Coltman,14.88,2012-08-04,9120
 youngest,match_win,development-tour,14,31100,Patrik Kovacs,14.943,2011-05-14,9423
 youngest,match_win,development-tour,15,667,George Killington,14.992,2011-05-21,9424
-youngest,match_win,development-tour,16,32574,Andrew Clark,15.097,2012-05-19,9107
+youngest,match_win,development-tour,16,32574,Andrew Clark,15.097,2012-05-19,9106
 youngest,match_win,development-tour,17,33586,Jamie Ogley,15.107,2012-07-15,9114
 youngest,match_win,development-tour,18,585,Max Hopp,15.17,2011-10-22,9431
 youngest,match_win,development-tour,19,663,Hugh Thompson,15.187,2011-04-16,9421
@@ -1037,8 +1037,8 @@ oldest,match_win,european-tour,20,146,Mensur Suljovic,54.601,2026-10-11,10823
 youngest,appearance,european-tour,1,585,Max Hopp,16.183,2012-10-26,942
 youngest,appearance,european-tour,2,42161,Born Van Put,16.301,2024-03-08,10235
 youngest,appearance,european-tour,3,31029,Ben Davies,16.318,2016-03-26,8295
-youngest,appearance,european-tour,4,32471,Nico Blum,16.353,2017-04-21,8702
 youngest,appearance,european-tour,4,38354,Fabian Schmutzler,16.353,2022-02-25,9820
+youngest,appearance,european-tour,4,32471,Nico Blum,16.353,2017-04-21,8702
 youngest,appearance,european-tour,6,32107,Rusty-Jake Rodriguez,16.496,2017-06-23,8755
 youngest,appearance,european-tour,7,39583,Andras Borbely,17.005,2022-09-02,9910
 youngest,appearance,european-tour,8,40676,Luke Littler,17.128,2024-03-08,10235
@@ -2542,8 +2542,8 @@ youngest,match_win,players-championship,9,391,Gilbert van der Meijden,17.101,201
 youngest,match_win,players-championship,10,211,Benito van de Pas,17.128,2010-03-06,190
 youngest,match_win,players-championship,11,585,Max Hopp,17.205,2013-11-03,1301
 youngest,match_win,players-championship,12,470,Jimmy Hendriks,17.248,2011-06-18,179
-youngest,match_win,players-championship,13,1544,Marcel Hausotter,17.251,2009-03-01,451
 youngest,match_win,players-championship,13,46,Adam Smith-Neale,17.251,2011-01-29,159
+youngest,match_win,players-championship,13,1544,Marcel Hausotter,17.251,2009-03-01,451
 youngest,match_win,players-championship,15,36287,Sebastian Bialecki,17.383,2021-04-24,9597
 youngest,match_win,players-championship,16,104,Michael Smith,17.489,2008-03-15,405
 youngest,match_win,players-championship,17,45,Adam Hunt,17.498,2011-02-19,161
@@ -2612,8 +2612,8 @@ oldest,match_win,players-championship-finals,9,76,Ian White,54.267,2024-11-22,10
 oldest,match_win,players-championship-finals,10,162,Mickey Mansell,53.243,2026-11-28,10872
 oldest,match_win,players-championship-finals,11,30859,Jonny Clayton,52.151,2026-11-28,10872
 oldest,match_win,players-championship-finals,12,9,Simon Whitlock,51.737,2020-11-27,9394
-oldest,match_win,players-championship-finals,13,31213,Mario Vandenbogaerde,51.477,2024-11-22,10266
 oldest,match_win,players-championship-finals,13,31015,Scott Mitchell,51.477,2021-11-26,9620
+oldest,match_win,players-championship-finals,13,31213,Mario Vandenbogaerde,51.477,2024-11-22,10266
 oldest,match_win,players-championship-finals,15,220,Darren Webster,50.453,2018-11-23,8854
 oldest,match_win,players-championship-finals,16,13,Robert Thornton,50.363,2017-11-24,8774
 oldest,match_win,players-championship-finals,17,31502,Darius Labanauskas,50.338,2026-11-27,10872
@@ -3025,11 +3025,11 @@ youngest,appearance,qualifiers,12,46860,Vitek Vasa,16.011,2025-11-16,10645
 youngest,appearance,qualifiers,13,36640,Beau Greaves,16.019,2020-01-16,9313
 youngest,appearance,qualifiers,14,38823,Leighton Bennett,16.025,2022-01-09,9723
 youngest,appearance,qualifiers,15,46438,Martin Vanek,16.066,2025-09-04,10592
-youngest,appearance,qualifiers,16,39318,Kovacs Almos,16.096,2022-04-23,9915
+youngest,appearance,qualifiers,16,39318,Kovacs Almos,16.096,2022-04-23,9914
 youngest,appearance,qualifiers,17,45771,Matteo Gesquiere,16.101,2025-03-06,10581
 youngest,appearance,qualifiers,18,43423,Samuel Nesta Schmutz,16.107,2024-09-26,10252
 youngest,appearance,qualifiers,19,36287,Sebastian Bialecki,16.112,2020-01-16,9324
-youngest,appearance,qualifiers,20,45911,Marc Langner,16.123,2025-05-17,10582
+youngest,appearance,qualifiers,20,45911,Marc Langner,16.123,2025-05-17,10583
 youngest,champion,qualifiers,1,49046,Kaya Baysal,16.408,2026-11-28,10876
 youngest,champion,qualifiers,2,42904,Yorick Hofkens,17.911,2025-05-17,10583
 youngest,champion,qualifiers,3,38823,Leighton Bennett,18.034,2024-01-13,10354
@@ -3061,7 +3061,7 @@ youngest,finalist,qualifiers,8,38823,Leighton Bennett,18.034,2024-01-13,10354
 youngest,finalist,qualifiers,9,36287,Sebastian Bialecki,18.379,2022-04-23,9914
 youngest,finalist,qualifiers,10,42772,Finn Behrens,18.634,2025-02-09,10573
 youngest,finalist,qualifiers,11,43214,Florian Drews,18.669,2026-03-01,10833
-youngest,finalist,qualifiers,12,41784,Florian Preis,18.743,2026-02-28,10831
+youngest,finalist,qualifiers,12,41784,Florian Preis,18.743,2026-02-28,10830
 youngest,finalist,qualifiers,13,32107,Rusty-Jake Rodriguez,18.875,2019-11-09,9321
 youngest,finalist,qualifiers,14,43066,Milan Lovei,19.343,2026-07-25,10850
 youngest,finalist,qualifiers,15,39583,Andras Borbely,19.425,2025-02-02,10570
@@ -3082,8 +3082,8 @@ youngest,match_win,qualifiers,9,39318,Kovacs Almos,16.096,2022-04-23,9914
 youngest,match_win,qualifiers,10,43423,Samuel Nesta Schmutz,16.107,2024-09-26,10252
 youngest,match_win,qualifiers,11,36287,Sebastian Bialecki,16.112,2020-01-16,9324
 youngest,match_win,qualifiers,12,45911,Marc Langner,16.123,2025-05-17,10583
-youngest,match_win,qualifiers,13,47320,Archie Self,16.137,2026-01-06,10797
 youngest,match_win,qualifiers,13,42161,Born Van Put,16.137,2024-01-08,10356
+youngest,match_win,qualifiers,13,47320,Archie Self,16.137,2026-01-06,10797
 youngest,match_win,qualifiers,15,38360,David Schlichting,16.156,2019-01-03,9135
 youngest,match_win,qualifiers,16,49006,Balazs Szotak,16.17,2026-07-25,10850
 youngest,match_win,qualifiers,17,31029,Ben Davies,16.181,2016-02-05,8725
@@ -3594,22 +3594,22 @@ oldest,appearance,womens-series,1,45639,Vivian Cullimore,73.484,2026-08-23,10737
 oldest,appearance,womens-series,2,41628,Denise Croft,73.002,2023-10-14,10077
 oldest,appearance,womens-series,3,39818,Hilary Kirkbride,71.086,2026-10-11,10742
 oldest,appearance,womens-series,4,41720,Isobel Niklas,69.046,2024-09-08,10344
-oldest,appearance,womens-series,5,40681,Linda Porter,68.846,2024-04-21,10332
+oldest,appearance,womens-series,5,40681,Linda Porter,68.846,2024-04-21,10331
 oldest,appearance,womens-series,6,40607,Paula Jacklin,68.416,2025-08-23,10528
 oldest,appearance,womens-series,7,35302,Sandra Page,68.099,2026-08-23,10737
 oldest,appearance,womens-series,8,48884,Helen Kenny,67.932,2026-06-21,10733
 oldest,appearance,womens-series,9,37040,Crissy Manley,67.704,2026-10-11,10741
-oldest,appearance,womens-series,10,37182,Margaret Sutton,67.644,2023-02-26,9962
+oldest,appearance,womens-series,10,37182,Margaret Sutton,67.644,2023-02-26,9961
 oldest,appearance,womens-series,11,37063,Marlene Badger,67.121,2026-05-17,10730
 oldest,appearance,womens-series,12,39726,Ann Chilton,66.845,2026-10-11,10742
 oldest,appearance,womens-series,13,258,Deta Hedman,66.773,2026-08-23,10738
 oldest,appearance,womens-series,14,38280,Geraldine Johnson,66.344,2023-07-30,10062
-oldest,appearance,womens-series,15,39211,Pamela Hind,66.275,2022-05-01,9806
-oldest,appearance,womens-series,16,45148,Margaret Kelly,65.498,2025-02-16,10515
+oldest,appearance,womens-series,15,39211,Pamela Hind,66.275,2022-05-01,9807
+oldest,appearance,womens-series,16,45148,Margaret Kelly,65.498,2025-02-16,10514
 oldest,appearance,womens-series,17,37066,Jane Shearing,64.559,2025-08-24,10531
 oldest,appearance,womens-series,18,37112,Christine Readhead,64.416,2024-09-08,10344
 oldest,appearance,womens-series,19,40311,Marian Conway,63.524,2025-03-09,10518
-oldest,appearance,womens-series,20,2267,Chris Savvery,63.51,2026-08-23,10737
+oldest,appearance,womens-series,20,2267,Chris Savvery,63.51,2026-08-23,10738
 oldest,champion,womens-series,1,258,Deta Hedman,66.505,2026-05-17,10729
 oldest,champion,womens-series,2,31491,Lisa Ashton,55.986,2026-08-22,10735
 oldest,champion,womens-series,3,40679,Kirsi Viinikainen,52.6,2025-03-08,10516
@@ -3623,9 +3623,9 @@ oldest,champion,womens-series,10,36004,Natalie Gilbert,40.279,2023-10-15,10080
 oldest,champion,womens-series,11,35626,Aileen de Graaf,34.294,2024-08-10,10338
 oldest,champion,womens-series,12,31493,Fallon Sherrock,32.14,2026-08-22,10736
 oldest,champion,womens-series,13,42633,Gemma Hayter,31.184,2024-09-08,10343
-oldest,champion,womens-series,14,39296,Noa-Lynn van Leuven,28.539,2025-04-12,10521
+oldest,champion,womens-series,14,39296,Noa-Lynn van Leuven,28.539,2025-04-12,10520
 oldest,champion,womens-series,15,37070,Robyn Byrne,27.296,2024-09-08,10344
-oldest,champion,womens-series,16,36640,Beau Greaves,22.754,2026-10-11,10742
+oldest,champion,womens-series,16,36640,Beau Greaves,22.754,2026-10-11,10741
 oldest,champion,womens-series,17,37016,Eleanor Cairns,22.182,2026-06-21,10734
 oldest,finalist,womens-series,1,258,Deta Hedman,66.505,2026-05-17,10729
 oldest,finalist,womens-series,2,31025,Trina Gulliver,56.457,2026-05-16,10727
@@ -3647,15 +3647,15 @@ oldest,finalist,womens-series,17,38165,Kim Holden,37.413,2023-02-25,9960
 oldest,finalist,womens-series,18,35626,Aileen de Graaf,36.329,2026-08-23,10738
 oldest,finalist,womens-series,19,387,Stefanie Lueck,35.077,2025-04-12,10520
 oldest,finalist,womens-series,20,42633,Gemma Hayter,33.27,2026-10-10,10740
-oldest,match_win,womens-series,1,39818,Hilary Kirkbride,69.492,2025-03-08,10516
+oldest,match_win,womens-series,1,39818,Hilary Kirkbride,69.492,2025-03-08,10517
 oldest,match_win,womens-series,2,40681,Linda Porter,68.846,2024-04-21,10331
-oldest,match_win,womens-series,3,40607,Paula Jacklin,68.416,2025-08-23,10528
+oldest,match_win,womens-series,3,40607,Paula Jacklin,68.416,2025-08-23,10529
 oldest,match_win,womens-series,4,35302,Sandra Page,67.926,2026-06-21,10733
 oldest,match_win,womens-series,5,37182,Margaret Sutton,67.644,2023-02-26,9961
 oldest,match_win,womens-series,6,37040,Crissy Manley,67.567,2026-08-22,10736
 oldest,match_win,womens-series,7,37063,Marlene Badger,67.121,2026-05-17,10729
 oldest,match_win,womens-series,8,39726,Ann Chilton,66.845,2026-10-11,10742
-oldest,match_win,womens-series,9,258,Deta Hedman,66.773,2026-08-23,10737
+oldest,match_win,womens-series,9,258,Deta Hedman,66.773,2026-08-23,10738
 oldest,match_win,womens-series,10,38280,Geraldine Johnson,66.344,2023-07-30,10062
 oldest,match_win,womens-series,11,39211,Pamela Hind,66.275,2022-05-01,9807
 oldest,match_win,womens-series,12,45148,Margaret Kelly,65.498,2025-02-16,10515
@@ -3667,27 +3667,27 @@ oldest,match_win,womens-series,17,39085,Rose Mort,62.732,2026-10-11,10741
 oldest,match_win,womens-series,18,38316,Jan Robbins,62.368,2026-05-17,10730
 oldest,match_win,womens-series,19,41571,Grace Crane,61.689,2024-03-23,10324
 oldest,match_win,womens-series,20,38224,Jane Biggs,61.673,2026-10-11,10741
-youngest,appearance,womens-series,1,48685,Lily Blanthorn,16,2026-06-20,10731
+youngest,appearance,womens-series,1,48685,Lily Blanthorn,16,2026-06-20,10732
 youngest,appearance,womens-series,2,42906,Paige Pauling,16.099,2024-04-20,10330
-youngest,appearance,womens-series,3,46711,Macy Gibbons,16.126,2025-10-18,10534
-youngest,appearance,womens-series,4,39126,Aurora Fochesato,16.326,2022-04-30,9804
+youngest,appearance,womens-series,3,46711,Macy Gibbons,16.126,2025-10-18,10535
+youngest,appearance,womens-series,4,39126,Aurora Fochesato,16.326,2022-04-30,9805
 youngest,appearance,womens-series,5,45181,Kacie O'Connor,16.342,2025-02-15,10511
 youngest,appearance,womens-series,6,40747,Amy Evans,16.345,2023-02-25,9959
-youngest,appearance,womens-series,7,40417,Hannah Meek,16.375,2023-05-14,10044
+youngest,appearance,womens-series,7,40417,Hannah Meek,16.375,2023-05-14,10045
 youngest,appearance,womens-series,8,45952,Rebecca Allen,16.435,2025-08-23,10528
-youngest,appearance,womens-series,9,37016,Eleanor Cairns,16.507,2020-10-17,9545
+youngest,appearance,womens-series,9,37016,Eleanor Cairns,16.507,2020-10-17,9546
 youngest,appearance,womens-series,10,36640,Beau Greaves,16.769,2020-10-16,9544
 youngest,appearance,womens-series,11,31569,Katie Sheldon,16.816,2020-10-16,9544
 youngest,appearance,womens-series,12,37110,Holly Meadwell,16.821,2020-10-16,9544
 youngest,appearance,womens-series,13,45479,Lia-Marie Woodcock,16.857,2025-03-08,10516
-youngest,appearance,womens-series,14,40940,Megan Humphreys,16.882,2023-05-13,10042
+youngest,appearance,womens-series,14,40940,Megan Humphreys,16.882,2023-05-13,10043
 youngest,appearance,womens-series,15,49149,Olivia Goddard,16.983,2026-08-22,10736
-youngest,appearance,womens-series,16,41250,Chantal Tessin,16.999,2023-06-25,10054
+youngest,appearance,womens-series,16,41250,Chantal Tessin,16.999,2023-06-25,10053
 youngest,appearance,womens-series,17,46644,Lauren Stokoe,17.207,2026-03-21,10724
 youngest,appearance,womens-series,18,37104,Chloe O’Brien,17.47,2020-10-16,9544
 youngest,appearance,womens-series,19,48171,Ruby Grey,17.648,2026-03-21,10723
-youngest,appearance,womens-series,20,39619,Roos (Rose) van der Velde,17.919,2022-08-27,9813
-youngest,champion,womens-series,1,36640,Beau Greaves,18.631,2022-08-27,9812
+youngest,appearance,womens-series,20,39619,Roos (Rose) van der Velde,17.919,2022-08-27,9812
+youngest,champion,womens-series,1,36640,Beau Greaves,18.631,2022-08-27,9813
 youngest,champion,womens-series,2,37016,Eleanor Cairns,22.182,2026-06-21,10734
 youngest,champion,womens-series,3,31493,Fallon Sherrock,25.399,2019-11-25,9310
 youngest,champion,womens-series,4,37070,Robyn Byrne,25.974,2023-05-14,10044
@@ -3705,7 +3705,7 @@ youngest,champion,womens-series,15,31025,Trina Gulliver,52.413,2022-04-30,9804
 youngest,champion,womens-series,16,40679,Kirsi Viinikainen,52.6,2025-03-08,10516
 youngest,champion,womens-series,17,258,Deta Hedman,60.925,2020-10-17,9546
 youngest,finalist,womens-series,1,31569,Katie Sheldon,18.355,2022-05-01,9807
-youngest,finalist,womens-series,2,36640,Beau Greaves,18.631,2022-08-27,9812
+youngest,finalist,womens-series,2,36640,Beau Greaves,18.631,2022-08-27,9813
 youngest,finalist,womens-series,3,39126,Aurora Fochesato,20.775,2026-10-11,10742
 youngest,finalist,womens-series,4,39912,Aoife McCormack,21.793,2023-10-14,10078
 youngest,finalist,womens-series,5,37016,Eleanor Cairns,22.182,2026-06-21,10734
@@ -3722,17 +3722,17 @@ youngest,finalist,womens-series,15,36004,Natalie Gilbert,36.392,2019-11-25,9310
 youngest,finalist,womens-series,16,191,Anastasia Dobromyslova,37.076,2021-10-24,9702
 youngest,finalist,womens-series,17,38165,Kim Holden,37.413,2023-02-25,9960
 youngest,finalist,womens-series,18,35257,Mikuru Suzuki,37.777,2019-11-16,9309
-youngest,finalist,womens-series,19,35670,Laura Turner,38.538,2022-04-30,9804
+youngest,finalist,womens-series,19,35670,Laura Turner,38.538,2022-04-30,9805
 youngest,finalist,womens-series,20,35156,Karolina Ratajska,39.299,2026-05-16,10728
 youngest,match_win,womens-series,1,42906,Paige Pauling,16.099,2024-04-20,10330
 youngest,match_win,womens-series,2,46711,Macy Gibbons,16.126,2025-10-18,10535
 youngest,match_win,womens-series,3,48685,Lily Blanthorn,16.175,2026-08-23,10738
 youngest,match_win,womens-series,4,39126,Aurora Fochesato,16.326,2022-04-30,9804
 youngest,match_win,womens-series,5,45181,Kacie O'Connor,16.342,2025-02-15,10511
-youngest,match_win,womens-series,6,40417,Hannah Meek,16.375,2023-05-14,10045
+youngest,match_win,womens-series,6,40417,Hannah Meek,16.375,2023-05-14,10044
 youngest,match_win,womens-series,7,45952,Rebecca Allen,16.438,2025-08-24,10532
-youngest,match_win,womens-series,8,37016,Eleanor Cairns,16.507,2020-10-17,9546
-youngest,match_win,womens-series,9,40747,Amy Evans,16.556,2023-05-13,10042
+youngest,match_win,womens-series,8,37016,Eleanor Cairns,16.507,2020-10-17,9545
+youngest,match_win,womens-series,9,40747,Amy Evans,16.556,2023-05-13,10043
 youngest,match_win,womens-series,10,36640,Beau Greaves,16.769,2020-10-16,9544
 youngest,match_win,womens-series,11,31569,Katie Sheldon,16.816,2020-10-16,9544
 youngest,match_win,womens-series,12,37110,Holly Meadwell,16.821,2020-10-16,9544
@@ -3821,19 +3821,19 @@ oldest,appearance,world-championship,4,34,Mervyn King,59.745,2025-12-12,10639
 oldest,appearance,world-championship,5,20,Steve Beaton,59.715,2023-12-23,10119
 oldest,appearance,world-championship,6,317,Raymond van Barneveld,59.658,2026-12-16,10873
 oldest,appearance,world-championship,7,178,Norman Madhoo,59.283,2023-12-17,10119
-oldest,appearance,world-championship,8,33908,Derek Coulson,58.491,2026-12-14,10873
-oldest,appearance,world-championship,9,332,Phil Taylor,57.385,2018-01-01,8786
-oldest,appearance,world-championship,10,380,David Cameron,57.251,2026-12-16,10873
-oldest,appearance,world-championship,11,9,Simon Whitlock,56.786,2025-12-15,10639
-oldest,appearance,world-championship,12,358,Jim Long,56.556,2024-12-17,10268
-oldest,appearance,world-championship,13,76,Ian White,56.323,2026-12-13,10873
-oldest,appearance,world-championship,14,41722,Simon Adams,56.112,2023-12-17,10119
-oldest,appearance,world-championship,15,231,Andrew Gilding,56.016,2026-12-13,10873
-oldest,appearance,world-championship,16,4,Gary Anderson,55.975,2026-12-13,10873
-oldest,appearance,world-championship,17,141,Richie Burnett,55.858,2022-12-17,9934
-oldest,appearance,world-championship,18,139,Peter Wright,55.789,2025-12-23,10639
-oldest,appearance,world-championship,19,28,Wayne Jones,55.663,2020-12-22,9395
-oldest,appearance,world-championship,20,220,Darren Webster,55.518,2023-12-17,10119
+oldest,appearance,world-championship,8,358,Jim Long,58.56,2026-12-19,10873
+oldest,appearance,world-championship,9,33908,Derek Coulson,58.491,2026-12-14,10873
+oldest,appearance,world-championship,10,332,Phil Taylor,57.385,2018-01-01,8786
+oldest,appearance,world-championship,11,380,David Cameron,57.251,2026-12-16,10873
+oldest,appearance,world-championship,12,9,Simon Whitlock,56.786,2025-12-15,10639
+oldest,appearance,world-championship,13,139,Peter Wright,56.775,2026-12-18,10873
+oldest,appearance,world-championship,14,76,Ian White,56.342,2026-12-20,10873
+oldest,appearance,world-championship,15,31491,Lisa Ashton,56.312,2026-12-19,10873
+oldest,appearance,world-championship,16,41722,Simon Adams,56.112,2023-12-17,10119
+oldest,appearance,world-championship,17,231,Andrew Gilding,56.036,2026-12-20,10873
+oldest,appearance,world-championship,18,4,Gary Anderson,55.975,2026-12-13,10873
+oldest,appearance,world-championship,19,141,Richie Burnett,55.858,2022-12-17,9934
+oldest,appearance,world-championship,20,28,Wayne Jones,55.663,2020-12-22,9395
 oldest,champion,world-championship,1,332,Phil Taylor,52.348,2012-12-18,1043
 oldest,champion,world-championship,2,139,Peter Wright,51.819,2022-01-03,9716
 oldest,champion,world-championship,3,4,Gary Anderson,44.986,2015-12-17,8121
@@ -3870,14 +3870,14 @@ oldest,match_win,world-championship,3,317,Raymond van Barneveld,59.658,2026-12-1
 oldest,match_win,world-championship,4,332,Phil Taylor,57.38,2017-12-30,8786
 oldest,match_win,world-championship,5,34,Mervyn King,56.769,2022-12-21,9934
 oldest,match_win,world-championship,6,76,Ian White,56.323,2026-12-13,10873
-oldest,match_win,world-championship,7,231,Andrew Gilding,56.016,2026-12-13,10873
+oldest,match_win,world-championship,7,231,Andrew Gilding,56.036,2026-12-20,10873
 oldest,match_win,world-championship,8,4,Gary Anderson,55.975,2026-12-13,10873
 oldest,match_win,world-championship,9,139,Peter Wright,55.767,2025-12-15,10639
 oldest,match_win,world-championship,10,28,Wayne Jones,55.652,2020-12-18,9395
 oldest,match_win,world-championship,11,34363,Leonard Gates,55.064,2025-12-19,10639
+oldest,match_win,world-championship,12,146,Mensur Suljovic,54.784,2026-12-17,10873
 oldest,match_win,world-championship,12,9,Simon Whitlock,54.784,2023-12-15,10119
-oldest,match_win,world-championship,13,2021,Bernie Smith,53.886,2017-12-20,8786
-oldest,match_win,world-championship,14,146,Mensur Suljovic,53.796,2025-12-21,10639
+oldest,match_win,world-championship,14,2021,Bernie Smith,53.886,2017-12-20,8786
 oldest,match_win,world-championship,15,380,David Cameron,53.259,2022-12-19,9934
 oldest,match_win,world-championship,16,11300,Kevin Burness,53.073,2018-12-14,8879
 oldest,match_win,world-championship,17,136,Brendan Dolan,52.37,2025-12-15,10639
@@ -3899,11 +3899,11 @@ youngest,appearance,world-championship,12,668,Jeffrey De Zwaan,19.726,2015-12-17
 youngest,appearance,world-championship,13,33013,Lewy Williams,19.923,2021-12-21,9716
 youngest,appearance,world-championship,14,32505,Geert Nentjes,20.29,2018-12-19,8879
 youngest,appearance,world-championship,15,45904,Jack Drayton,20.32,2026-12-12,10873
-youngest,appearance,world-championship,16,31030,Ted Evetts,20.364,2017-12-14,8786
 youngest,appearance,world-championship,16,38279,Charlie Manby,20.364,2025-12-15,10639
+youngest,appearance,world-championship,16,31030,Ted Evetts,20.364,2017-12-14,8786
 youngest,appearance,world-championship,18,172,James Hubbard,20.402,2012-12-18,1043
-youngest,appearance,world-championship,19,31016,Sven Groen,20.55,2015-12-17,8121
-youngest,appearance,world-championship,20,35330,Danny Jansen,20.597,2022-12-19,9934
+youngest,appearance,world-championship,19,39687,Henry Coates,20.46,2026-12-18,10873
+youngest,appearance,world-championship,20,31016,Sven Groen,20.55,2015-12-17,8121
 youngest,champion,world-championship,1,40676,Luke Littler,17.952,2025-01-03,10268
 youngest,champion,world-championship,2,19,Michael van Gerwen,24.652,2013-12-19,1377
 youngest,champion,world-championship,3,133,Adrian Lewis,25.9,2010-12-16,36
@@ -3942,18 +3942,18 @@ youngest,match_win,world-championship,5,19,Michael van Gerwen,19.696,2009-01-04,
 youngest,match_win,world-championship,6,33013,Lewy Williams,19.923,2021-12-21,9716
 youngest,match_win,world-championship,7,45904,Jack Drayton,20.32,2026-12-12,10873
 youngest,match_win,world-championship,8,38279,Charlie Manby,20.364,2025-12-15,10639
-youngest,match_win,world-championship,9,35330,Danny Jansen,20.597,2022-12-19,9934
-youngest,match_win,world-championship,10,33369,Ciaran Teehan,20.753,2019-12-15,9248
-youngest,match_win,world-championship,11,35168,Adam Gawlas,20.827,2022-12-17,9934
-youngest,match_win,world-championship,12,133,Adrian Lewis,20.909,2005-12-19,1085
-youngest,match_win,world-championship,13,32107,Rusty-Jake Rodriguez,20.988,2021-12-20,9716
-youngest,match_win,world-championship,14,12,Kirk Shepherd,21.24,2008-01-01,398
-youngest,match_win,world-championship,15,31030,Ted Evetts,21.363,2018-12-14,8879
-youngest,match_win,world-championship,16,34245,Dimitri Van den Bergh,21.443,2015-12-17,8121
-youngest,match_win,world-championship,17,32079,Callan Rydz,21.454,2019-12-16,9248
-youngest,match_win,world-championship,18,38552,Josh Rock,21.678,2022-12-17,9934
-youngest,match_win,world-championship,19,31162,Corey Cadby,21.747,2016-12-15,8263
-youngest,match_win,world-championship,20,211,Benito van de Pas,21.914,2014-12-18,1537
+youngest,match_win,world-championship,9,39687,Henry Coates,20.46,2026-12-18,10873
+youngest,match_win,world-championship,10,35330,Danny Jansen,20.597,2022-12-19,9934
+youngest,match_win,world-championship,11,33369,Ciaran Teehan,20.753,2019-12-15,9248
+youngest,match_win,world-championship,12,35168,Adam Gawlas,20.827,2022-12-17,9934
+youngest,match_win,world-championship,13,133,Adrian Lewis,20.909,2005-12-19,1085
+youngest,match_win,world-championship,14,32107,Rusty-Jake Rodriguez,20.988,2021-12-20,9716
+youngest,match_win,world-championship,15,12,Kirk Shepherd,21.24,2008-01-01,398
+youngest,match_win,world-championship,16,31030,Ted Evetts,21.363,2018-12-14,8879
+youngest,match_win,world-championship,17,34245,Dimitri Van den Bergh,21.443,2015-12-17,8121
+youngest,match_win,world-championship,18,32079,Callan Rydz,21.454,2019-12-16,9248
+youngest,match_win,world-championship,19,38552,Josh Rock,21.678,2022-12-17,9934
+youngest,match_win,world-championship,20,31162,Corey Cadby,21.747,2016-12-15,8263
 oldest,appearance,world-cup,1,225,Paul Lim,67.628,2021-09-11,9619
 oldest,appearance,world-cup,2,237,Larry Butler,59.863,2017-06-01,8705
 oldest,appearance,world-cup,3,171,Warren Parry,58.439,2022-06-18,9921
@@ -4320,8 +4320,8 @@ youngest,finalist,world-grand-prix,11,142,Dave Chisnall,33.068,2013-10-07,1360
 youngest,finalist,world-grand-prix,12,863,Shayne Burgess,35.384,1999-10-20,1197
 youngest,finalist,world-grand-prix,13,11788,Gerwyn Price,35.6,2020-10-12,9390
 youngest,finalist,world-grand-prix,14,36,John Part,36.315,2002-10-22,1172
-youngest,finalist,world-grand-prix,15,332,Phil Taylor,38.168,1998-10-14,1199
 youngest,finalist,world-grand-prix,15,136,Brendan Dolan,38.168,2011-10-03,819
+youngest,finalist,world-grand-prix,15,332,Phil Taylor,38.168,1998-10-14,1199
 youngest,finalist,world-grand-prix,17,317,Raymond van Barneveld,41.465,2008-10-06,434
 youngest,finalist,world-grand-prix,18,4,Gary Anderson,45.78,2016-10-02,8258
 youngest,finalist,world-grand-prix,19,34,Mervyn King,46.568,2012-10-08,936
@@ -4779,11 +4779,11 @@ oldest,appearance,world-youth-championship,10,32087,Greg Ritchie,24.767,2019-11-
 oldest,appearance,world-youth-championship,11,33107,Llew Bevan,24.75,2024-10-14,10267
 oldest,appearance,world-youth-championship,12,32822,Jaikob Selby-Rivas,24.747,2023-11-26,10167
 oldest,appearance,world-youth-championship,13,32097,Nathan Rafferty,24.742,2024-10-14,10267
-oldest,appearance,world-youth-championship,14,302,Aden Kirk,24.736,2016-11-27,8430
 oldest,appearance,world-youth-championship,14,46556,Dylan Oaff,24.736,2025-10-13,10650
+oldest,appearance,world-youth-championship,14,302,Aden Kirk,24.736,2016-11-27,8430
 oldest,appearance,world-youth-championship,16,33849,Roman Benecky,24.734,2024-10-14,10267
-oldest,appearance,world-youth-championship,17,32929,Alex Jacques,24.731,2022-10-09,9880
 oldest,appearance,world-youth-championship,17,42829,Desiree Geel,24.731,2024-10-14,10267
+oldest,appearance,world-youth-championship,17,32929,Alex Jacques,24.731,2022-10-09,9880
 oldest,appearance,world-youth-championship,19,32052,Joshua Richardson,24.728,2022-10-09,9880
 oldest,appearance,world-youth-championship,20,34738,Callum Wildridge,24.726,2020-09-28,9518
 oldest,champion,world-youth-championship,1,32102,Luke Humphries,24.783,2019-11-24,9319
@@ -4910,5 +4910,5 @@ youngest,match_win,world-youth-championship,15,42593,Daniel Stephenson,16.701,20
 youngest,match_win,world-youth-championship,16,36287,Sebastian Bialecki,16.813,2020-09-28,9518
 youngest,match_win,world-youth-championship,17,40676,Luke Littler,16.846,2023-11-26,10167
 youngest,match_win,world-youth-championship,18,37085,Nathan Potter,16.876,2020-09-28,9518
-youngest,match_win,world-youth-championship,19,48054,Kyle Gilding,16.882,2026-10-05,10699
 youngest,match_win,world-youth-championship,19,47320,Archie Self,16.882,2026-10-05,10699
+youngest,match_win,world-youth-championship,19,48054,Kyle Gilding,16.882,2026-10-05,10699

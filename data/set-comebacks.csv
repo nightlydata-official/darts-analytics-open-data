@@ -1,8 +1,11 @@
 fixture_id,date,tournament_id,series,televised,winner_id,winner_name,loser_id,loser_name,score_for,score_against,sets_seq,max_set_deficit
+518580,2026-12-20,10873,world-championship,true,36640,Beau Greaves,11156,Gabriel Clemens,3,2,22111,2
+518570,2026-12-18,10873,world-championship,true,31501,Ryan Joyce,41742,Leon Weber,3,2,22111,2
+518529,2026-12-17,10873,world-championship,true,32078,Bradley Brooks,41158,Paul Krohne,3,2,22111,2
 513095,2026-10-04,10869,world-grand-prix,true,32102,Luke Humphries,11788,Gerwyn Price,6,4,1112222122,3
 513090,2026-10-02,10869,world-grand-prix,true,11788,Gerwyn Price,30859,Jonny Clayton,3,2,22111,2
-488480,2026-01-31,10701,masters,true,22,James Wade,4,Gary Anderson,4,3,1122212,2
 488476,2026-01-31,10701,masters,true,11788,Gerwyn Price,30859,Jonny Clayton,4,3,1122212,2
+488480,2026-01-31,10701,masters,true,22,James Wade,4,Gary Anderson,4,3,1122212,2
 488415,2026-01-28,10700,qualifiers,false,32068,Martin Lukeman,38279,Charlie Manby,3,2,22111,2
 481695,2025-12-27,10639,world-championship,true,224,Krzysztof Ratajski,33876,Wesley Plaisier,4,3,1211222,2
 481689,2025-12-23,10639,world-championship,true,31034,Ryan Meikle,41321,Jonny Tata,3,2,11222,2
