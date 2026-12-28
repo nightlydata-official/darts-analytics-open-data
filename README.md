@@ -3,7 +3,7 @@
 
 Weekly PDC darts hold and break, doubles by target, checkout odds, Order of Merit and win model data. Updated every week from the live data on [dartsnightly.com](https://dartsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-21** · 29 tables · License: **CC BY 4.0**
+Last update: **2026-12-28** · 29 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -50,7 +50,7 @@ Live JSON: https://dartsnightly.com/api/open?part=player-seasons
 ### player-splits
 The same derived metrics split by tournament series, by stage (tv / floor) and by match format (legs / sets), for the current season and the career, for every player with at least 20 legs tracked in the split.
 
-- `data/player-splits.csv` (20790 rows, 38 columns)
+- `data/player-splits.csv` (20844 rows, 38 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-splits
 
@@ -71,14 +71,14 @@ Live JSON: https://dartsnightly.com/api/open?part=player-throw-splits
 ### percentiles
 Percentile (0-100, 100 = best) of every qualified player in each of our derived metrics, per season (0 = career) and scope, with the value, the sample and the population of qualified players. Minimum samples as on the site: 100 legs for hold and break %, 15 deciding legs, 50 legs won for darts per leg and 15-dart legs, 100 double attempts, 20 clutch attempts.
 
-- `data/percentiles.csv` (35575 rows, 9 columns)
+- `data/percentiles.csv` (35611 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=percentiles
 
 ### leaderboards
 Top 25 per derived metric for the current season and the career, all events and televised events, qualified players only.
 
-- `data/leaderboards.csv` (657 rows, 8 columns)
+- `data/leaderboards.csv` (668 rows, 8 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=leaderboards
 
@@ -148,7 +148,7 @@ Live JSON: https://dartsnightly.com/api/open?part=age-records
 ### set-comebacks
 Every set-format match won from two or more sets down in our leg data (2024 onward plus the live season), with the sequence of set winners.
 
-- `data/set-comebacks.csv` (19 rows, 13 columns)
+- `data/set-comebacks.csv` (20 rows, 15 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=set-comebacks
 
@@ -197,14 +197,14 @@ Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-accuracy
 ### predictions
 Every pre-match win probability our model has published, frozen at first sight (never edited afterwards), with the result and the Brier score once the match is played. Probability is for player 1.
 
-- `data/predictions.csv` (66 rows, 14 columns)
+- `data/predictions.csv` (81 rows, 16 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=predictions
 
 ### predictions-backtest
 Walk-forward backtest of the win-probability model on every televised PDC match since 2015 (each probability uses only matches played before it), with the result and the Brier score.
 
-- `data/predictions-backtest.csv` (8841 rows, 8 columns)
+- `data/predictions-backtest.csv` (8958 rows, 10 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=predictions-backtest
 
@@ -218,24 +218,37 @@ Live JSON: https://dartsnightly.com/api/open?part=model-calibration
 ### upsets
 Every match won by the player our model gave less than a 30% chance (walk-forward probabilities), with the winner's probability and its rank among the upsets of that event.
 
-- `data/upsets.csv` (18396 rows, 11 columns)
+- `data/upsets.csv` (17135 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=upsets
 
 ### tournament-odds
 Our tournament simulations (10,000 runs) for televised events in progress: each player's probability of reaching each stage and of winning.
 
-- `data/tournament-odds.csv` (524 rows, 9 columns)
+- `data/tournament-odds.csv` (354 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=tournament-odds
 
 ### order-of-merit-projection
 The Order of Merit projected to the end of the event in progress from the same simulations: money now and expected, rank now and expected, and the chance of finishing No. 1, top 16, top 32 and top 64.
 
-- `data/order-of-merit-projection.csv` (155 rows, 13 columns)
+- `data/order-of-merit-projection.csv` (151 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-projection
 
+
+## Point-in-time and versions
+
+- Data as of: **2026-12-28T06:17:38Z** (time of this export, UTC). Each table reflects Darts Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-28T06:15:58.774Z (per table: `datapackage.json`, field `data_as_of`).
+- Model version: `win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 61bc70ea` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
+- This GitHub / Hugging Face / Kaggle copy is **overwritten every week** and current-season tables are recomputed, so figures can change between weeks (late corrections, model retraining). For point-in-time research (backtests, reproducible papers) use the **monthly Zenodo versions**: each one is frozen, never edited, and has its own DOI (all versions: https://doi.org/10.5281/zenodo.25319077).
+- Game, match and fight times: `start_utc` and `end_utc` are ISO 8601 UTC. `end_utc` is filled only from a recorded time (never estimated) and is empty when unknown or when the game has not finished.
+  - start_utc: Match start in UTC to the second: the start time on the official match record when present, otherwise the time of the first visit recorded by our live match centre (from 2025-10-29), otherwise the scheduled start (to the minute); null when no time is known, as for most matches before 2025.
+  - end_utc: Time of the last visit (the match-winning checkout) recorded by our live match centre, to the second, for finished matches it tracked from 2025-10-29 onward; null for earlier or untracked matches and for matches not finished.
+  - `set-comebacks`: end_utc filled in 12 of 20 rows (earliest 2025-12-18)
+  - `predictions`: end_utc filled in 69 of 81 rows (earliest 2026-12-16)
+  - `predictions-backtest`: end_utc filled in 903 of 8958 rows (earliest 2025-11-21)
+  - `upsets`: end_utc filled in 2220 of 17135 rows (earliest 2025-10-29)
 
 ## How to cite
 DOI: [10.5281/zenodo.25319077](https://doi.org/10.5281/zenodo.25319077) (Zenodo, always resolves to the latest version)

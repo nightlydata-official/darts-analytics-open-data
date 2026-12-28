@@ -1,46 +1,46 @@
 participant_id,name,reconstructed_money,events_counting,abs_error_pct
-40676,Luke Littler,2969000,38,0.73
-33091,Gian van Veen,1162250,95,2.74
+40676,Luke Littler,2979000,38,1.07
+33091,Gian van Veen,1172250,95,3.62
 11788,Gerwyn Price,1004500,63,2.9
-32102,Luke Humphries,987000,55,1.81
+32102,Luke Humphries,997000,55,2.84
 30859,Jonny Clayton,748750,81,0.27
-19,Michael van Gerwen,723500,71,5.7
-754,Ross Smith,713000,105,4.55
+19,Michael van Gerwen,733500,71,7.16
+754,Ross Smith,723000,105,6.01
 22,James Wade,704000,86,3.83
-11821,Nathan Aspinall,654000,68,4.81
-876,Stephen Bunting,666250,81,6.99
-32956,Wessel Nijman,625250,111,4.34
-11902,Martin Schindler,642000,109,7.36
+11821,Nathan Aspinall,614000,67,1.6
+876,Stephen Bunting,676250,81,8.59
+32956,Wessel Nijman,620250,110,3.5
+11902,Martin Schindler,662000,109,10.7
 38552,Josh Rock,605000,81,1.81
-32037,Ryan Searle,638250,89,7.99
-31356,Danny Noppert,624500,106,8.23
+32037,Ryan Searle,623250,88,5.46
+31356,Danny Noppert,619500,105,7.37
 11843,Chris Dobey,523500,100,8.96
-32895,Kevin Doets,552750,96,4.94
-4,Gary Anderson,550000,62,5.87
-11804,Luke Woodhouse,550000,108,6.18
-30844,Jermaine Wattimena,559750,113,9.54
-224,Krzysztof Ratajski,514250,105,2.29
-36314,Damon Heta,473750,109,11.8
-246,Dirk van Duijvenbode,435000,108,7.74
-31041,Rob Cross,429250,83,8.88
+32895,Kevin Doets,527750,95,0.19
+4,Gary Anderson,560000,62,7.8
+11804,Luke Woodhouse,525000,107,1.35
+30844,Jermaine Wattimena,569750,113,11.5
+224,Krzysztof Ratajski,509250,104,1.29
+36314,Damon Heta,458750,108,8.26
+246,Dirk van Duijvenbode,430000,107,6.5
+31041,Rob Cross,449250,83,13.95
 2040,Cameron Menzies,405750,100,6.08
-33014,Niels Zonneveld,383250,99,4.64
-31501,Ryan Joyce,384500,95,5.27
+33014,Niels Zonneveld,393250,99,7.37
+31501,Ryan Joyce,394500,95,8.01
 231,Andrew Gilding,396250,103,10.22
-153,William O'Connor,311750,103,6.95
-34874,Niko Springer,322250,99,10.83
-2554,Daryl Gurney,323750,99,13.8
+153,William O'Connor,314250,102,7.8
+34874,Niko Springer,332250,99,14.27
+2554,Daryl Gurney,333750,99,17.31
 81,Joe Cullen,298500,98,5.66
-142,Dave Chisnall,322750,108,15.17
-33672,Ricardo Pietreczko,244000,93,7.37
+142,Dave Chisnall,332750,108,18.73
+33672,Ricardo Pietreczko,219000,92,3.63
 30829,Mike De Decker,261000,96,16.39
 139,Peter Wright,203250,87,7.61
-104,Michael Smith,237000,86,10.1
-2771,Karel Sedlacek,231750,96,12.77
-36303,Justin Hood,219500,76,6.81
+104,Michael Smith,232000,85,7.78
+2771,Karel Sedlacek,234250,95,13.99
+36303,Justin Hood,229500,76,11.68
 31031,Jeffrey De Graaf,187500,80,4.82
 36287,Sebastian Bialecki,205000,85,4.46
-32079,Callan Rydz,210250,83,7.68
+32079,Callan Rydz,180250,82,7.68
 11156,Gabriel Clemens,197000,79,2.6
 156,Kim Huybrechts,195000,90,3.17
 36373,James Hurrell,181500,78,0
@@ -48,42 +48,42 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 136,Brendan Dolan,161750,77,6.64
 162,Mickey Mansell,168750,85,1.46
 32094,Madars Razma,162000,83,4
-317,Raymond van Barneveld,193750,96,16.37
-36712,Scott Williams,183500,74,13.45
-32078,Bradley Brooks,162000,80,4.35
-146,Mensur Suljovic,165250,75,8.9
-33144,Keane Barry,160000,82,8.84
+317,Raymond van Barneveld,203750,96,22.37
+36712,Scott Williams,168500,73,4.17
+32078,Bradley Brooks,172000,80,10.79
+146,Mensur Suljovic,167750,74,10.54
+33144,Keane Barry,155000,81,5.44
 32081,Connor Scutt,155750,82,6.86
-37349,Alan Soutar,148000,81,2.78
+37349,Alan Soutar,158000,81,9.72
 31027,Richard Veenstra,146500,82,3.72
-31028,Ritchie Edhouse,155250,88,12.5
+31028,Ritchie Edhouse,165250,88,19.75
 76,Ian White,135750,80,1.09
-11795,Rob Owen,149500,79,10.54
+11795,Rob Owen,124500,78,7.95
 33630,Maik Kuivenhoven,133750,80,5.94
 30843,Cristo Reyes,151250,51,24.74
-585,Max Hopp,134500,77,11.85
+585,Max Hopp,144500,77,20.17
 34245,Dimitri Van den Bergh,99250,64,17.46
-33009,Lukas Wenig,130250,83,9
+33009,Lukas Wenig,140250,83,17.36
 570,Nick Kenny,87750,75,24.35
-38159,Cam Crabtree,124250,79,10.2
+38159,Cam Crabtree,134250,79,19.07
 32068,Martin Lukeman,93000,76,15.45
 38498,Tommy Morris,118250,37,7.74
 31034,Ryan Meikle,93250,75,14.65
 31213,Mario Vandenbogaerde,121500,80,13.02
 33876,Wesley Plaisier,102750,73,0.72
-36640,Beau Greaves,153750,49,51.11
+36640,Beau Greaves,163750,49,60.93
 32627,Tom Sykes,121750,49,20.25
 33793,Thibault Tricole,76250,76,17.12
 43829,Tom Bissell,102500,77,16.15
 32704,Adam Lipscombe,80500,73,0.92
-38279,Charlie Manby,155000,45,98.08
+38279,Charlie Manby,165000,45,110.86
 33598,Darryl Pilgrim,91000,75,19.74
-31054,Cor Dekker,93000,73,35.27
+31054,Cor Dekker,103000,73,49.82
 11109,Christian Kist,82750,74,23.51
 33043,Dominik Gruellich,64500,73,1.15
 199,Andy Boulton,56500,71,1.31
-33558,Joe Hunt,80500,46,41.23
-39687,Henry Coates,66750,27,17.62
+33558,Joe Hunt,90500,46,58.77
+39687,Henry Coates,76750,27,35.24
 358,Jim Long,71500,74,26.55
 31502,Darius Labanauskas,112500,77,111.27
 35887,Oskar Lukasiak,49000,58,1.51
@@ -96,7 +96,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 33070,Marvin van Velzen,38250,70,1.92
 38149,Owen Bates,94000,76,150.67
 36998,Tavis Dudeney,37250,71,0
-35168,Adam Gawlas,68250,42,84.46
+35168,Adam Gawlas,88250,42,138.51
 34625,Jurjen van der Velde,82250,42,135
 32087,Greg Ritchie,49750,67,43.17
 668,Jeffrey De Zwaan,49250,40,44.85
@@ -136,7 +136,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 34958,Daniel Klose,33250,18,150.94
 47533,Jack Aldridge,13000,12,0
 32461,Daniel Ayres,12750,13,0
-32736,Paolo Nebrida,60000,4,380
+32736,Paolo Nebrida,45000,3,260
 42904,Yorick Hofkens,13750,30,10
 32508,Lewis Pride,12250,12,0
 39727,Pascal Rupprecht,11500,17,6.12
@@ -149,7 +149,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 33673,Michael Unterbuchner,15750,8,110
 31100,Patrik Kovacs,22000,3,214.29
 409,Pero Ljubic,5750,52,11.54
-47320,Archie Self,21250,7,240
+47320,Archie Self,31250,7,400
 11411,Christopher Wickenden,6250,17,0
 33639,Johan Engstrom,11000,7,83.33
 38346,Patrik Williams,4500,6,18.18
@@ -158,7 +158,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 1544,Marcel Hausotter,5500,2,0
 43097,Adam Sevada,55000,3,1000
 31491,Lisa Ashton,40000,4,700
-31498,Raymond Smith,20000,2,300
+31498,Raymond Smith,30000,2,500
 43490,Oliver Mitchell,4250,4,0
 195,Krzysztof Kciuk,19000,3,375
 39534,Gyorgy Jehirszki,5250,3,31.25

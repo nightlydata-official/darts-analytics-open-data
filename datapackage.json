@@ -2,8 +2,52 @@
  "name": "darts-analytics-open-data",
  "title": "Darts Analytics Open Data (Darts Nightly)",
  "description": "Weekly PDC darts hold and break, doubles by target, checkout odds, Order of Merit and win model data. Updated weekly from https://dartsnightly.com.",
- "version": "2026.12.21",
- "created": "2026-12-21T06:17:50.969Z",
+ "version": "2026.12.28",
+ "created": "2026-12-28T06:17:48.536Z",
+ "as_of": "2026-12-28T06:17:38Z",
+ "model_version": "win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 61bc70ea",
+ "code_version": "61bc70ea",
+ "point_in_time": {
+  "as_of_utc": "2026-12-28T06:17:38Z",
+  "data_as_of_utc": "2026-12-28T06:15:58.774Z",
+  "code_version": "61bc70ea",
+  "model_versions": {
+   "win-prob": "nightly-v2",
+   "backtest": "2026-12-23",
+   "sims": "10000 runs"
+  },
+  "end_utc_coverage": {
+   "rule": "Time of the last visit (the match-winning checkout) recorded by our live match centre, to the second, for finished matches it tracked from 2025-10-29 onward; null for earlier or untracked matches and for matches not finished.",
+   "start_utc_rule": "Match start in UTC to the second: the start time on the official match record when present, otherwise the time of the first visit recorded by our live match centre (from 2025-10-29), otherwise the scheduled start (to the minute); null when no time is known, as for most matches before 2025.",
+   "tables": {
+    "set-comebacks": {
+     "rows": 20,
+     "with_end_utc": 12,
+     "earliest_end_utc": "2025-12-18T16:23:46Z"
+    },
+    "predictions": {
+     "rows": 81,
+     "with_end_utc": 69,
+     "earliest_end_utc": "2026-12-16T14:20:51Z"
+    },
+    "predictions-backtest": {
+     "rows": 8958,
+     "with_end_utc": 903,
+     "earliest_end_utc": "2025-11-21T14:19:30Z"
+    },
+    "upsets": {
+     "rows": 17135,
+     "with_end_utc": 2220,
+     "earliest_end_utc": "2025-10-29T13:25:19Z"
+    }
+   }
+  },
+  "note": "This copy is overwritten weekly. Frozen monthly versions with a DOI are on Zenodo (https://doi.org/10.5281/zenodo.25319077): use them for point-in-time research."
+ },
+ "time_coverage": {
+  "start_utc": "Match start in UTC to the second: the start time on the official match record when present, otherwise the time of the first visit recorded by our live match centre (from 2025-10-29), otherwise the scheduled start (to the minute); null when no time is known, as for most matches before 2025.",
+  "end_utc": "Time of the last visit (the match-winning checkout) recorded by our live match centre, to the second, for finished matches it tracked from 2025-10-29 onward; null for earlier or untracked matches and for matches not finished."
+ },
  "homepage": "https://dartsnightly.com/data-license",
  "licenses": [
   {
@@ -40,6 +84,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Player directory: participant_id (the key used in every other table), name, nickname, nationality (ISO code, GB-ENG style for the home nations), whether he or she holds a PDC Tour Card, and the Darts Nightly page. Covers every player who appears in the other tables. Plain identifiers, no biographies or photos.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -82,6 +127,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Our leg- and dart-level metrics per player per PDC season (season = the year the season starts; 0 = career since our leg data begins) and scope (all events, tv = televised, floor = non-televised): legs won on and against the throw (hold %, break %), deciding legs, darts per leg won, legs won in 12/15/18 darts, comeback wins, the distribution of visits by scoring band, our dart-level double hit rate (any double attempted) and the clutch double rate in deciding legs. Raw match statistics (averages, 180s, checkout % as published by the PDC) are not included.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -279,6 +325,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The same derived metrics split by tournament series, by stage (tv / floor) and by match format (legs / sets), for the current season and the career, for every player with at least 20 legs tracked in the split.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -481,6 +528,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every player's doubles, dart by dart: attempts, hits and hit % on each double (D1 to D20 and the bull, DB) per season, with the rank of the double by attempts (1 = favourite double) and by hits. Computed by us from the throw-by-throw data since 2024.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -538,6 +586,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Legs played and won on the throw and against the throw per player and season, with leg win % and darts per leg won in each case.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -590,6 +639,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Percentile (0-100, 100 = best) of every qualified player in each of our derived metrics, per season (0 = career) and scope, with the value, the sample and the population of qualified players. Minimum samples as on the site: 100 legs for hold and break %, 15 deciding legs, 50 legs won for darts per leg and 15-dart legs, 100 double attempts, 20 clutch attempts.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -647,6 +697,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Top 25 per derived metric for the current season and the career, all events and televised events, qualified players only.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -699,6 +750,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every double across the whole PDC circuit per season: darts thrown at it, hits, hit % and its share of all double attempts. Which doubles the professionals go for and which they actually hit.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -741,6 +793,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The value of throwing first, per season, televised vs floor and legs vs sets format: legs, the leg win % of the player on the throw (hold %), the same in deciding legs, average darts in legs won and the share of legs won in 15 darts or fewer.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -798,6 +851,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "How long legs are: the number of legs won with each dart count (9 = a nine-darter) per season, televised vs floor, from our leg data since 2024.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -830,6 +884,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "For every score left from 2 to 170 at the start of a visit: how many visits started there in professional play, how often the player checked out in that visit, how often he bust, the fewest darts needed and the standard route. From the throw-by-throw data since 2024 (all PDC events).",
+   "data_as_of": "2026-12-28T06:15:51.407Z",
    "schema": {
     "fields": [
      {
@@ -887,6 +942,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every PDC tournament edition since 1992 with our aggregates: winner and runner-up, matches, players, the match average across all matches with an average, total 180s, nine-darters, 170 checkouts, 100+ checkouts, whitewashes, one-point (deciding-leg or set) wins, the longest match in legs, debutants and nationalities. Averages before 2023 cover only the majors with published draw averages.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1034,6 +1090,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "All-time records of every tournament series (World Championship, World Matchplay, Premier League, European Tour, Players Championship and the rest): editions, first and last season, match average, 180s, nine-darters, 170 checkouts, the best match average and the best final average.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1106,6 +1163,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every winner of every series edition: winner, runner-up, final score, the winner's age on the day and his title number in that series.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1183,6 +1241,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Our classification of PDC titles (the rule used on every Darts Nightly page): one row per final won that counts, with kind = major (World Championship, Masters 2013+, Premier League, UK Open, World Matchplay, World Grand Prix, European Championship, Grand Slam, Players Championship Finals) or tour (European Tour, Players Championship, World Series). Development and Challenge Tour, Women's Series, youth, team events and Premier League nights are excluded.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1230,6 +1289,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Youngest and oldest champions, finalists, players and match winners, overall on television and per series (top 20 each), with the age in years on the day.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1287,6 +1347,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every set-format match won from two or more sets down in our leg data (2024 onward plus the live season), with the sequence of set winners.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 12,
+    "rows": 20,
+    "earliest_end_utc": "2025-12-18T16:23:46Z"
+   },
    "schema": {
     "fields": [
      {
@@ -1353,6 +1419,18 @@
       "name": "max_set_deficit",
       "description": "Biggest deficit in sets overcome",
       "type": "integer"
+     },
+     {
+      "name": "start_utc",
+      "description": "Match start, ISO 8601 UTC (to the second; scheduled start to the minute when no recorded start exists); empty when unknown",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time of the match-winning visit recorded by our live match centre, ISO 8601 UTC to the second; empty when not tracked (before 2025-10-29) or not finished",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -1364,6 +1442,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Head-to-head record of every pair of players who have met at least five times in PDC events since 1992: matches, wins, legs, finals and televised meetings, and the date of the latest meeting (player_a has the lower id).",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1436,6 +1515,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The next career milestone for every player active in the last 365 days on each counter (180s, matches, wins, legs won, titles, televised titles, nine-darters, 170 checkouts): current total, next milestone and how many to go.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1478,6 +1558,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Our month-by-month reconstruction of the PDC two-year Order of Merit since 1995 (top 64 each month): ranking money and position, rebuilt from the prize for each stage reached and the drop-off rules. It is an estimate: see order-of-merit-accuracy.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1515,6 +1596,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every player's best position in our reconstructed Order of Merit, when he first reached it, how many months he spent there and months at No. 1.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1557,6 +1639,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Money dropping off: for each ranked player and each of the next 24 months, the ranking money leaving his total that month, the cumulative amount, the money he would keep with no new prizes and the rank that would give him.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1604,6 +1687,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "How close our reconstruction is to the official two-year Order of Merit today, per ranked player: our reconstructed money, the number of events counting and the absolute error in %.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
    "schema": {
     "fields": [
      {
@@ -1641,6 +1725,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every pre-match win probability our model has published, frozen at first sight (never edited afterwards), with the result and the Brier score once the match is played. Probability is for player 1.",
+   "data_as_of": "2026-12-28T06:15:58.774Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 69,
+    "rows": 81,
+    "earliest_end_utc": "2026-12-16T14:20:51Z"
+   },
    "schema": {
     "fields": [
      {
@@ -1712,6 +1802,18 @@
       "name": "brier",
       "description": "Brier score of the prediction (lower is better)",
       "type": "number"
+     },
+     {
+      "name": "start_utc",
+      "description": "Match start, ISO 8601 UTC (to the second; scheduled start to the minute when no recorded start exists); empty when unknown",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time of the match-winning visit recorded by our live match centre, ISO 8601 UTC to the second; empty when not tracked (before 2025-10-29) or not finished",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -1723,6 +1825,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Walk-forward backtest of the win-probability model on every televised PDC match since 2015 (each probability uses only matches played before it), with the result and the Brier score.",
+   "data_as_of": "2026-12-23T17:03:03.206Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 903,
+    "rows": 8958,
+    "earliest_end_utc": "2025-11-21T14:19:30Z"
+   },
    "schema": {
     "fields": [
      {
@@ -1764,6 +1872,18 @@
       "name": "brier",
       "description": "Brier score of the prediction (lower is better)",
       "type": "number"
+     },
+     {
+      "name": "start_utc",
+      "description": "Match start, ISO 8601 UTC (to the second; scheduled start to the minute when no recorded start exists); empty when unknown",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time of the match-winning visit recorded by our live match centre, ISO 8601 UTC to the second; empty when not tracked (before 2025-10-29) or not finished",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -1775,6 +1895,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Calibration of the win-probability model (walk-forward, 2017 onward) in 5-point bins of the favourite's probability, for all, televised and floor matches: matches, mean predicted and observed win rate.",
+   "data_as_of": "2026-12-23T17:03:03.206Z",
    "schema": {
     "fields": [
      {
@@ -1812,6 +1933,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every match won by the player our model gave less than a 30% chance (walk-forward probabilities), with the winner's probability and its rank among the upsets of that event.",
+   "data_as_of": "2026-12-28T05:44:57.468Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 2220,
+    "rows": 17135,
+    "earliest_end_utc": "2025-10-29T13:25:19Z"
+   },
    "schema": {
     "fields": [
      {
@@ -1868,6 +1995,18 @@
       "name": "rank_in_event",
       "description": "Rank among the upsets of the event (1 = biggest)",
       "type": "integer"
+     },
+     {
+      "name": "start_utc",
+      "description": "Match start, ISO 8601 UTC (to the second; scheduled start to the minute when no recorded start exists); empty when unknown",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time of the match-winning visit recorded by our live match centre, ISO 8601 UTC to the second; empty when not tracked (before 2025-10-29) or not finished",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -1879,6 +2018,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Our tournament simulations (10,000 runs) for televised events in progress: each player's probability of reaching each stage and of winning.",
+   "data_as_of": "2026-12-28T05:45:25.084Z",
    "schema": {
     "fields": [
      {
@@ -1936,6 +2076,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The Order of Merit projected to the end of the event in progress from the same simulations: money now and expected, rank now and expected, and the chance of finishing No. 1, top 16, top 32 and top 64.",
+   "data_as_of": "2026-12-28T05:45:25.084Z",
    "schema": {
     "fields": [
      {

@@ -1,20 +1,21 @@
-fixture_id,date,tournament_id,series,televised,winner_id,winner_name,loser_id,loser_name,score_for,score_against,sets_seq,max_set_deficit
-518580,2026-12-20,10873,world-championship,true,36640,Beau Greaves,11156,Gabriel Clemens,3,2,22111,2
-518570,2026-12-18,10873,world-championship,true,31501,Ryan Joyce,41742,Leon Weber,3,2,22111,2
-518529,2026-12-17,10873,world-championship,true,32078,Bradley Brooks,41158,Paul Krohne,3,2,22111,2
-513095,2026-10-04,10869,world-grand-prix,true,32102,Luke Humphries,11788,Gerwyn Price,6,4,1112222122,3
-513090,2026-10-02,10869,world-grand-prix,true,11788,Gerwyn Price,30859,Jonny Clayton,3,2,22111,2
-488476,2026-01-31,10701,masters,true,11788,Gerwyn Price,30859,Jonny Clayton,4,3,1122212,2
-488480,2026-01-31,10701,masters,true,22,James Wade,4,Gary Anderson,4,3,1122212,2
-488415,2026-01-28,10700,qualifiers,false,32068,Martin Lukeman,38279,Charlie Manby,3,2,22111,2
-481695,2025-12-27,10639,world-championship,true,224,Krzysztof Ratajski,33876,Wesley Plaisier,4,3,1211222,2
-481689,2025-12-23,10639,world-championship,true,31034,Ryan Meikle,41321,Jonny Tata,3,2,11222,2
-481634,2025-12-18,10639,world-championship,true,46707,David Munyua,30829,Mike De Decker,3,2,11222,2
-475710,2025-10-10,10634,world-grand-prix,true,40676,Luke Littler,11788,Gerwyn Price,3,2,22111,2
-444481,2025-02-02,10412,masters,true,32102,Luke Humphries,31356,Danny Noppert,5,2,2211111,2
-444474,2025-02-01,10412,masters,true,30859,Jonny Clayton,32037,Ryan Searle,4,3,1222111,2
-444459,2025-01-30,10412,masters,true,876,Stephen Bunting,32865,William Borland,3,2,22111,2
-427604,2025-01-01,10268,world-championship,true,11843,Chris Dobey,11788,Gerwyn Price,5,3,22111121,2
-427601,2024-12-30,10268,world-championship,true,32079,Callan Rydz,11795,Rob Owen,4,3,1122212,2
-427586,2024-12-29,10268,world-championship,true,32895,Kevin Doets,224,Krzysztof Ratajski,4,3,2211211,2
-427581,2024-12-27,10268,world-championship,true,11804,Luke Woodhouse,36314,Damon Heta,4,3,2111222,2
+fixture_id,date,tournament_id,series,televised,winner_id,winner_name,loser_id,loser_name,score_for,score_against,sets_seq,max_set_deficit,start_utc,end_utc
+518593,2026-12-22,10873,world-championship,true,2554,Daryl Gurney,146,Mensur Suljovic,3,2,22111,2,2026-12-22T12:51:09Z,2026-12-22T13:58:34Z
+518580,2026-12-20,10873,world-championship,true,36640,Beau Greaves,11156,Gabriel Clemens,3,2,22111,2,2026-12-20T20:16:29Z,2026-12-20T20:59:06Z
+518570,2026-12-18,10873,world-championship,true,31501,Ryan Joyce,41742,Leon Weber,3,2,22111,2,2026-12-18T14:33:41Z,2026-12-18T15:28:39Z
+518529,2026-12-17,10873,world-championship,true,32078,Bradley Brooks,41158,Paul Krohne,3,2,22111,2,2026-12-17T19:19:16Z,2026-12-17T20:11:27Z
+513095,2026-10-04,10869,world-grand-prix,true,32102,Luke Humphries,11788,Gerwyn Price,6,4,1112222122,3,2026-10-04T19:20:58Z,2026-10-04T20:55:03Z
+513090,2026-10-02,10869,world-grand-prix,true,11788,Gerwyn Price,30859,Jonny Clayton,3,2,22111,2,2026-10-02T19:13:00Z,2026-10-02T20:02:37Z
+488476,2026-01-31,10701,masters,true,11788,Gerwyn Price,30859,Jonny Clayton,4,3,1122212,2,2026-01-31T16:03:48Z,2026-01-31T16:43:53Z
+488480,2026-01-31,10701,masters,true,22,James Wade,4,Gary Anderson,4,3,1122212,2,2026-01-31T14:11:18Z,2026-01-31T14:58:41Z
+488415,2026-01-28,10700,qualifiers,false,32068,Martin Lukeman,38279,Charlie Manby,3,2,22111,2,2026-01-28T15:02:15Z,2026-01-28T15:26:58Z
+481695,2025-12-27,10639,world-championship,true,224,Krzysztof Ratajski,33876,Wesley Plaisier,4,3,1211222,2,2025-12-27T12:49:21Z,2025-12-27T14:06:43Z
+481689,2025-12-23,10639,world-championship,true,31034,Ryan Meikle,41321,Jonny Tata,3,2,11222,2,2025-12-23T12:49:27Z,2025-12-23T13:53:19Z
+481634,2025-12-18,10639,world-championship,true,46707,David Munyua,30829,Mike De Decker,3,2,11222,2,2025-12-18T15:17:00Z,2025-12-18T16:23:46Z
+475710,2025-10-10,10634,world-grand-prix,true,40676,Luke Littler,11788,Gerwyn Price,3,2,22111,2,2025-10-10T20:05:00Z,
+444481,2025-02-02,10412,masters,true,32102,Luke Humphries,31356,Danny Noppert,5,2,2211111,2,2025-02-02T19:10:00Z,
+444474,2025-02-01,10412,masters,true,30859,Jonny Clayton,32037,Ryan Searle,4,3,1222111,2,2025-02-01T19:10:00Z,
+444459,2025-01-30,10412,masters,true,876,Stephen Bunting,32865,William Borland,3,2,22111,2,2025-01-30T22:10:00Z,
+427604,2025-01-01,10268,world-championship,true,11843,Chris Dobey,11788,Gerwyn Price,5,3,22111121,2,2025-01-01T12:45:00Z,
+427601,2024-12-30,10268,world-championship,true,32079,Callan Rydz,11795,Rob Owen,4,3,1122212,2,2024-12-30T14:00:00Z,
+427586,2024-12-29,10268,world-championship,true,32895,Kevin Doets,224,Krzysztof Ratajski,4,3,2211211,2,2024-12-29T14:00:00Z,
+427581,2024-12-27,10268,world-championship,true,11804,Luke Woodhouse,36314,Damon Heta,4,3,2111222,2,2024-12-27T12:45:00Z,

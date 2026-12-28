@@ -6,8 +6,8 @@ abstract: "Weekly PDC darts hold and break, doubles by target, checkout odds, Or
 authors:
   - name: "Darts Nightly"
     website: "https://dartsnightly.com"
-version: "2026.12.21"
-date-released: "2026-12-21"
+version: "2026.12.28"
+date-released: "2026-12-28"
 doi: "10.5281/zenodo.25319077"
 license: CC-BY-4.0
 url: "https://dartsnightly.com/data-license"

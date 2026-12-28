@@ -1,67 +1,82 @@
-fixture_id,date,tournament,round,p1_id,p1_name,p2_id,p2_name,p1_win_prob,format,model,created_at,result_p1_won,brier
-518608,2026-12-27,2026/27 World Championship,Last 32,40676,Luke Littler,36712,Scott Williams,0.7967,sets 7 x legs 5,nightly-v2,2026-12-20T22:01:52.990Z,,
-518610,2026-12-27,2026/27 World Championship,Last 32,36640,Beau Greaves,45904,Jack Drayton,0.6648,sets 7 x legs 5,nightly-v2,2026-12-20T21:01:39.823Z,,
-518609,2026-12-27,2026/27 World Championship,Last 32,31054,Cor Dekker,32895,Kevin Doets,0.22,sets 7 x legs 5,nightly-v2,2026-12-20T20:07:31.795Z,,
-518603,2026-12-23,2026/27 World Championship,Last 64,11804,Luke Woodhouse,35633,Man Lok Leung,0.6661,sets 5 x legs 5,nightly-v2,2026-12-19T23:52:46.159Z,,
-518582,2026-12-21,2026/27 World Championship,Last 64,11821,Nathan Aspinall,32079,Callan Rydz,0.6644,sets 5 x legs 5,nightly-v2,2026-12-19T22:52:38.457Z,,
-518583,2026-12-21,2026/27 World Championship,Last 64,31041,Rob Cross,33672,Ricardo Pietreczko,0.6861,sets 5 x legs 5,nightly-v2,2026-12-19T21:51:38.311Z,,
-518605,2026-12-23,2026/27 World Championship,Last 64,31501,Ryan Joyce,11870,Nitin Kumar,0.8594,sets 5 x legs 5,nightly-v2,2026-12-19T20:51:30.543Z,,
-518594,2026-12-22,2026/27 World Championship,Last 64,31356,Danny Noppert,36303,Justin Hood,0.5644,sets 5 x legs 5,nightly-v2,2026-12-19T16:39:32.981Z,,
-518591,2026-12-21,2026/27 World Championship,Last 64,224,Krzysztof Ratajski,183,Christian Perez,0.7467,sets 5 x legs 5,nightly-v2,2026-12-19T15:12:59.508Z,,
-518607,2026-12-23,2026/27 World Championship,Last 64,36314,Damon Heta,142,Dave Chisnall,0.6167,sets 5 x legs 5,nightly-v2,2026-12-19T14:25:47.967Z,,
-518585,2026-12-21,2026/27 World Championship,Last 64,153,William O'Connor,31028,Ritchie Edhouse,0.652,sets 5 x legs 5,nightly-v2,2026-12-18T23:21:39.978Z,,
-518604,2026-12-23,2026/27 World Championship,Last 64,19,Michael van Gerwen,33144,Keane Barry,0.6591,sets 5 x legs 5,nightly-v2,2026-12-18T22:02:03.102Z,,
-518602,2026-12-23,2026/27 World Championship,Last 64,32037,Ryan Searle,38159,Cam Crabtree,0.6528,sets 5 x legs 5,nightly-v2,2026-12-18T20:25:17.217Z,,
-518590,2026-12-21,2026/27 World Championship,Last 64,11902,Martin Schindler,2771,Karel Sedlacek,0.4949,sets 5 x legs 5,nightly-v2,2026-12-18T17:50:28.886Z,,
-518592,2026-12-22,2026/27 World Championship,Last 64,33091,Gian van Veen,39687,Henry Coates,0.7386,sets 5 x legs 5,nightly-v2,2026-12-18T16:30:23.780Z,,
-518601,2026-12-23,2026/27 World Championship,Last 64,34874,Niko Springer,42063,Ryuta Arihara,0.8235,sets 5 x legs 5,nightly-v2,2026-12-18T14:43:34.027Z,,
-518587,2026-12-20,2026/27 World Championship,Last 64,30844,Jermaine Wattimena,271,Ricky Evans,0.5932,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,true,0.1655
-518584,2026-12-21,2026/27 World Championship,Last 64,32102,Luke Humphries,32078,Bradley Brooks,0.7524,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,,
-518600,2026-12-23,2026/27 World Championship,Last 64,31498,Raymond Smith,37349,Alan Soutar,0.5354,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,,
-518598,2026-12-22,2026/27 World Championship,Last 64,876,Stephen Bunting,33009,Lukas Wenig,0.6993,sets 5 x legs 5,nightly-v2,2026-12-17T17:00:07.257Z,,
-518599,2026-12-22,2026/27 World Championship,Last 64,246,Dirk van Duijvenbode,317,Raymond van Barneveld,0.63,sets 5 x legs 5,nightly-v2,2026-12-17T15:42:16.034Z,,
-518593,2026-12-22,2026/27 World Championship,Last 64,2554,Daryl Gurney,146,Mensur Suljovic,0.4793,sets 5 x legs 5,nightly-v2,2026-12-17T13:48:18.343Z,,
-518586,2026-12-21,2026/27 World Championship,Last 64,35168,Adam Gawlas,38279,Charlie Manby,0.4038,sets 5 x legs 5,nightly-v2,2026-12-16T16:39:28.741Z,,
-518579,2026-12-20,2026/27 World Championship,Last 64,32895,Kevin Doets,32081,Connor Scutt,0.7784,sets 5 x legs 5,nightly-v1,2026-12-16T15:37:01.970Z,true,0.0491
-518596,2026-12-22,2026/27 World Championship,Last 64,754,Ross Smith,11795,Rob Owen,0.7695,sets 5 x legs 5,nightly-v1,2026-12-16T14:36:54.585Z,,
-518535,2026-12-17,2026/27 World Championship,Last 128,271,Ricky Evans,33598,Darryl Pilgrim,0.5413,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.2104
-518563,2026-12-18,2026/27 World Championship,Last 128,136,Brendan Dolan,42063,Ryuta Arihara,0.857,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.7344
-518570,2026-12-18,2026/27 World Championship,Last 128,31501,Ryan Joyce,41742,Leon Weber,0.7856,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.046
-518531,2026-12-17,2026/27 World Championship,Last 128,31028,Ritchie Edhouse,31502,Darius Labanauskas,0.4266,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.3288
-518545,2026-12-18,2026/27 World Championship,Last 128,139,Peter Wright,39687,Henry Coates,0.3962,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.157
-518547,2026-12-17,2026/27 World Championship,Last 128,146,Mensur Suljovic,44684,Stef Kosters,0.7028,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0883
-518540,2026-12-18,2026/27 World Championship,Last 128,11902,Martin Schindler,31213,Mario Vandenbogaerde,0.7926,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.043
-518565,2026-12-18,2026/27 World Championship,Last 128,162,Mickey Mansell,38159,Cam Crabtree,0.6182,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.3822
-518569,2026-12-18,2026/27 World Championship,Last 128,33144,Keane Barry,31493,Fallon Sherrock,0.2998,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.4903
-518562,2026-12-16,2026/27 World Championship,Last 128,34874,Niko Springer,43829,Tom Bissell,0.5837,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1733
-518568,2026-12-18,2026/27 World Championship,Last 128,19,Michael van Gerwen,37400,Jose Marques,0.979,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0004
-518528,2026-12-16,2026/27 World Championship,Last 128,32102,Luke Humphries,38149,Owen Bates,0.8329,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0279
-518530,2026-12-18,2026/27 World Championship,Last 128,153,William O'Connor,31157,Lihao Wen,0.9694,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0009
-518567,2026-12-19,2026/27 World Championship,Last 128,31027,Richard Veenstra,35633,Man Lok Leung,0.7762,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.6025
-518559,2026-12-16,2026/27 World Championship,Last 128,317,Raymond van Barneveld,42633,Gemma Hayter,0.3537,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.4177
-518556,2026-12-17,2026/27 World Championship,Last 128,876,Stephen Bunting,47144,Motomu Sakai,0.9303,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0049
-518541,2026-12-16,2026/27 World Championship,Last 128,2771,Karel Sedlacek,46707,David Munyua,0.9666,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0011
-518542,2026-12-19,2026/27 World Championship,Last 128,224,Krzysztof Ratajski,358,Jim Long,0.7645,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0555
-518532,2026-12-16,2026/27 World Championship,Last 128,38552,Josh Rock,35168,Adam Gawlas,0.6121,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.3747
-518548,2026-12-19,2026/27 World Championship,Last 128,31356,Danny Noppert,41371,Brayden Hall,0.973,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0007
-518571,2026-12-19,2026/27 World Championship,Last 128,30829,Mike De Decker,11870,Nitin Kumar,0.9426,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.8885
-518518,2026-12-16,2026/27 World Championship,Last 128,32895,Kevin Doets,40395,Dawid Herberg,0.9756,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0006
-518527,2026-12-19,2026/27 World Championship,Last 128,33672,Ricardo Pietreczko,34958,Daniel Klose,0.5218,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.2287
-518553,2026-12-16,2026/27 World Championship,Last 128,11795,Rob Owen,380,David Cameron,0.7736,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0513
-518524,2026-12-19,2026/27 World Championship,Last 128,11821,Nathan Aspinall,2713,Jimmy van Schie,0.7691,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0533
-518566,2026-12-19,2026/27 World Championship,Last 128,11804,Luke Woodhouse,33666,Ben Robb,0.8871,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0127
-518578,2026-12-20,2026/27 World Championship,Last 64,31054,Cor Dekker,76,Ian White,0.6329,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1348
-518589,2026-12-20,2026/27 World Championship,Last 64,231,Andrew Gilding,176,Haruki Muramatsu,0.8809,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0142
-518581,2026-12-20,2026/27 World Championship,Last 64,45904,Jack Drayton,31031,Jeffrey De Graaf,0.398,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.3624
-518577,2026-12-20,2026/27 World Championship,Last 64,81,Joe Cullen,36712,Scott Williams,0.3995,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.1596
-518595,2026-12-22,2026/27 World Championship,Last 64,4,Gary Anderson,104,Michael Smith,0.6739,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,,
-518606,2026-12-23,2026/27 World Championship,Last 64,32956,Wessel Nijman,585,Max Hopp,0.6896,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,,
-518580,2026-12-20,2026/27 World Championship,Last 64,36640,Beau Greaves,11156,Gabriel Clemens,0.7798,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0485
-518597,2026-12-22,2026/27 World Championship,Last 64,33014,Niels Zonneveld,32736,Paolo Nebrida,0.9372,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,,
-518558,2026-12-17,2026/27 World Championship,Last 128,246,Dirk van Duijvenbode,49727,Rudie van Staden,0.9724,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0008
-518575,2026-12-19,2026/27 World Championship,Last 128,142,Dave Chisnall,31491,Lisa Ashton,0.2005,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.6392
-518576,2026-12-20,2026/27 World Championship,Last 64,40676,Luke Littler,43097,Adam Sevada,0.9516,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0023
-518588,2026-12-21,2026/27 World Championship,Last 64,33558,Joe Hunt,47320,Archie Self,0.4422,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,,
-518560,2026-12-17,2026/27 World Championship,Last 128,11788,Gerwyn Price,31498,Raymond Smith,0.966,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.9332
-518529,2026-12-17,2026/27 World Championship,Last 128,32078,Bradley Brooks,41158,Paul Krohne,0.6629,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1136
-518534,2026-12-17,2026/27 World Championship,Last 128,30844,Jermaine Wattimena,46095,Jesus Salate,0.9292,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.005
+fixture_id,date,tournament,round,p1_id,p1_name,p2_id,p2_name,p1_win_prob,format,model,created_at,result_p1_won,brier,start_utc,end_utc
+518624,2026-12-29,2026/27 World Championship,Last 16,40676,Luke Littler,31054,Cor Dekker,0.858,sets 7 x legs 5,nightly-v2,2026-12-27T23:29:23.469Z,,,2026-12-29T22:15:00Z,
+518625,2026-12-29,2026/27 World Championship,Last 16,36640,Beau Greaves,31041,Rob Cross,0.4243,sets 7 x legs 5,nightly-v2,2026-12-27T22:06:59.353Z,,,2026-12-29T20:45:00Z,
+518623,2026-12-29,2026/27 World Championship,Last 32,585,Max Hopp,142,Dave Chisnall,0.5463,sets 7 x legs 5,nightly-v2,2026-12-23T23:11:27.179Z,,,2026-12-29T14:15:00Z,
+518622,2026-12-29,2026/27 World Championship,Last 32,19,Michael van Gerwen,31501,Ryan Joyce,0.6836,sets 7 x legs 5,nightly-v2,2026-12-23T21:49:47.542Z,,,2026-12-29T19:15:00Z,
+518621,2026-12-29,2026/27 World Championship,Last 32,38159,Cam Crabtree,35633,Man Lok Leung,0.4803,sets 7 x legs 5,nightly-v2,2026-12-23T20:57:15.542Z,,,2026-12-29T12:45:00Z,
+518620,2026-12-28,2026/27 World Championship,Last 32,37349,Alan Soutar,34874,Niko Springer,0.3319,sets 7 x legs 5,nightly-v2,2026-12-23T16:03:01.077Z,,,2026-12-28T12:45:00Z,
+518618,2026-12-28,2026/27 World Championship,Last 32,754,Ross Smith,33014,Niels Zonneveld,0.6266,sets 7 x legs 5,nightly-v2,2026-12-22T23:18:38.081Z,,,2026-12-28T19:15:00Z,
+518616,2026-12-28,2026/27 World Championship,Last 32,33091,Gian van Veen,2554,Daryl Gurney,0.738,sets 7 x legs 5,nightly-v2,2026-12-22T21:53:55.872Z,,,2026-12-28T22:15:00Z,
+518617,2026-12-28,2026/27 World Championship,Last 32,36303,Justin Hood,4,Gary Anderson,0.3676,sets 7 x legs 5,nightly-v2,2026-12-22T21:06:50.126Z,,,2026-12-28T15:45:00Z,
+518619,2026-12-29,2026/27 World Championship,Last 32,876,Stephen Bunting,317,Raymond van Barneveld,0.7167,sets 7 x legs 5,nightly-v2,2026-12-22T20:19:59.753Z,,,2026-12-29T15:45:00Z,
+518611,2026-12-27,2026/27 World Championship,Last 32,32079,Callan Rydz,31041,Rob Cross,0.3518,sets 7 x legs 5,nightly-v2,2026-12-21T22:55:31.538Z,false,0.1238,2026-12-27T15:40:14Z,2026-12-27T16:19:23Z
+518612,2026-12-28,2026/27 World Championship,Last 32,32102,Luke Humphries,31028,Ritchie Edhouse,0.8635,sets 7 x legs 5,nightly-v2,2026-12-21T22:09:17.653Z,,,2026-12-28T20:45:00Z,
+518614,2026-12-28,2026/27 World Championship,Last 32,47320,Archie Self,231,Andrew Gilding,0.5744,sets 7 x legs 5,nightly-v2,2026-12-21T21:35:17.459Z,,,2026-12-28T14:15:00Z,
+518615,2026-12-27,2026/27 World Championship,Last 32,11902,Martin Schindler,224,Krzysztof Ratajski,0.4924,sets 7 x legs 5,nightly-v2,2026-12-21T20:24:09.306Z,true,0.2577,2026-12-27T19:20:16Z,2026-12-27T20:34:14Z
+518613,2026-12-27,2026/27 World Championship,Last 32,35168,Adam Gawlas,30844,Jermaine Wattimena,0.3449,sets 7 x legs 5,nightly-v2,2026-12-21T16:24:33.734Z,false,0.119,2026-12-27T12:50:28Z,2026-12-27T14:05:05Z
+518608,2026-12-27,2026/27 World Championship,Last 32,40676,Luke Littler,36712,Scott Williams,0.7967,sets 7 x legs 5,nightly-v2,2026-12-20T22:01:52.990Z,true,0.0413,2026-12-27T22:17:48Z,2026-12-27T23:11:53Z
+518610,2026-12-27,2026/27 World Championship,Last 32,36640,Beau Greaves,45904,Jack Drayton,0.6648,sets 7 x legs 5,nightly-v2,2026-12-20T21:01:39.823Z,true,0.1124,2026-12-27T20:58:12Z,2026-12-27T21:57:26Z
+518609,2026-12-27,2026/27 World Championship,Last 32,31054,Cor Dekker,32895,Kevin Doets,0.22,sets 7 x legs 5,nightly-v2,2026-12-20T20:07:31.795Z,true,0.6084,2026-12-27T14:22:28Z,2026-12-27T15:23:23Z
+518603,2026-12-23,2026/27 World Championship,Last 64,11804,Luke Woodhouse,35633,Man Lok Leung,0.6661,sets 5 x legs 5,nightly-v2,2026-12-19T23:52:46.159Z,false,0.4437,2026-12-23T15:59:37Z,2026-12-23T16:54:00Z
+518582,2026-12-21,2026/27 World Championship,Last 64,11821,Nathan Aspinall,32079,Callan Rydz,0.6644,sets 5 x legs 5,nightly-v2,2026-12-19T22:52:38.457Z,false,0.4414,2026-12-21T22:10:17Z,2026-12-21T22:52:00Z
+518583,2026-12-21,2026/27 World Championship,Last 64,31041,Rob Cross,33672,Ricardo Pietreczko,0.6861,sets 5 x legs 5,nightly-v2,2026-12-19T21:51:38.311Z,true,0.0985,2026-12-21T16:04:38Z,2026-12-21T16:50:36Z
+518605,2026-12-23,2026/27 World Championship,Last 64,31501,Ryan Joyce,11870,Nitin Kumar,0.8594,sets 5 x legs 5,nightly-v2,2026-12-19T20:51:30.543Z,true,0.0198,2026-12-23T13:53:19Z,2026-12-23T14:30:54Z
+518594,2026-12-22,2026/27 World Championship,Last 64,31356,Danny Noppert,36303,Justin Hood,0.5644,sets 5 x legs 5,nightly-v2,2026-12-19T16:39:32.981Z,false,0.3185,2026-12-22T15:31:44Z,2026-12-22T16:29:33Z
+518591,2026-12-21,2026/27 World Championship,Last 64,224,Krzysztof Ratajski,183,Christian Perez,0.7467,sets 5 x legs 5,nightly-v2,2026-12-19T15:12:59.508Z,true,0.0642,2026-12-21T13:54:25Z,2026-12-21T14:52:07Z
+518607,2026-12-23,2026/27 World Championship,Last 64,36314,Damon Heta,142,Dave Chisnall,0.6167,sets 5 x legs 5,nightly-v2,2026-12-19T14:25:47.967Z,false,0.3803,2026-12-23T21:55:50Z,2026-12-23T22:47:09Z
+518585,2026-12-21,2026/27 World Championship,Last 64,153,William O'Connor,31028,Ritchie Edhouse,0.652,sets 5 x legs 5,nightly-v2,2026-12-18T23:21:39.978Z,false,0.4251,2026-12-21T12:49:44Z,2026-12-21T13:43:18Z
+518604,2026-12-23,2026/27 World Championship,Last 64,19,Michael van Gerwen,33144,Keane Barry,0.6591,sets 5 x legs 5,nightly-v2,2026-12-18T22:02:03.102Z,true,0.1162,2026-12-23T21:03:34Z,2026-12-23T21:38:12Z
+518602,2026-12-23,2026/27 World Championship,Last 64,32037,Ryan Searle,38159,Cam Crabtree,0.6528,sets 5 x legs 5,nightly-v2,2026-12-18T20:25:17.217Z,false,0.4261,2026-12-23T20:12:22Z,2026-12-23T20:48:09Z
+518590,2026-12-21,2026/27 World Championship,Last 64,11902,Martin Schindler,2771,Karel Sedlacek,0.4949,sets 5 x legs 5,nightly-v2,2026-12-18T17:50:28.886Z,true,0.2551,2026-12-21T19:22:24Z,2026-12-21T20:03:15Z
+518592,2026-12-22,2026/27 World Championship,Last 64,33091,Gian van Veen,39687,Henry Coates,0.7386,sets 5 x legs 5,nightly-v2,2026-12-18T16:30:23.780Z,true,0.0683,2026-12-22T21:10:52Z,2026-12-22T21:46:06Z
+518601,2026-12-23,2026/27 World Championship,Last 64,34874,Niko Springer,42063,Ryuta Arihara,0.8235,sets 5 x legs 5,nightly-v2,2026-12-18T14:43:34.027Z,true,0.0312,2026-12-23T12:49:56Z,2026-12-23T13:36:39Z
+518584,2026-12-21,2026/27 World Championship,Last 64,32102,Luke Humphries,32078,Bradley Brooks,0.7524,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,true,0.0613,2026-12-21T21:25:16Z,2026-12-21T21:53:12Z
+518600,2026-12-23,2026/27 World Championship,Last 64,31498,Raymond Smith,37349,Alan Soutar,0.5354,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,false,0.2867,2026-12-23T14:44:00Z,2026-12-23T15:48:49Z
+518587,2026-12-20,2026/27 World Championship,Last 64,30844,Jermaine Wattimena,271,Ricky Evans,0.5932,sets 5 x legs 5,nightly-v2,2026-12-18T05:58:22.288Z,true,0.1655,2026-12-20T22:06:01Z,2026-12-20T22:38:21Z
+518598,2026-12-22,2026/27 World Championship,Last 64,876,Stephen Bunting,33009,Lukas Wenig,0.6993,sets 5 x legs 5,nightly-v2,2026-12-17T17:00:07.257Z,true,0.0904,2026-12-22T16:41:14Z,2026-12-22T17:15:48Z
+518599,2026-12-22,2026/27 World Championship,Last 64,246,Dirk van Duijvenbode,317,Raymond van Barneveld,0.63,sets 5 x legs 5,nightly-v2,2026-12-17T15:42:16.034Z,false,0.3969,2026-12-22T19:20:54Z,2026-12-22T20:05:12Z
+518593,2026-12-22,2026/27 World Championship,Last 64,2554,Daryl Gurney,146,Mensur Suljovic,0.4793,sets 5 x legs 5,nightly-v2,2026-12-17T13:48:18.343Z,true,0.2711,2026-12-22T12:51:09Z,2026-12-22T13:58:34Z
+518586,2026-12-21,2026/27 World Championship,Last 64,35168,Adam Gawlas,38279,Charlie Manby,0.4038,sets 5 x legs 5,nightly-v2,2026-12-16T16:39:28.741Z,true,0.3555,2026-12-21T15:03:10Z,2026-12-21T15:52:39Z
+518579,2026-12-20,2026/27 World Championship,Last 64,32895,Kevin Doets,32081,Connor Scutt,0.7784,sets 5 x legs 5,nightly-v1,2026-12-16T15:37:01.970Z,true,0.0491,2026-12-20T19:18:39Z,2026-12-20T19:59:36Z
+518596,2026-12-22,2026/27 World Championship,Last 64,754,Ross Smith,11795,Rob Owen,0.7695,sets 5 x legs 5,nightly-v1,2026-12-16T14:36:54.585Z,true,0.0531,2026-12-22T22:05:02Z,2026-12-22T22:52:30Z
+518588,2026-12-21,2026/27 World Championship,Last 64,33558,Joe Hunt,47320,Archie Self,0.4422,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.1955,2026-12-21T20:21:19Z,2026-12-21T21:06:54Z
+518568,2026-12-18,2026/27 World Championship,Last 128,19,Michael van Gerwen,37400,Jose Marques,0.979,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0004,2026-12-18T21:14:40Z,2026-12-18T21:47:39Z
+518569,2026-12-18,2026/27 World Championship,Last 128,33144,Keane Barry,31493,Fallon Sherrock,0.2998,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.4903,2026-12-18T20:21:51Z,2026-12-18T20:59:22Z
+518597,2026-12-22,2026/27 World Championship,Last 64,33014,Niels Zonneveld,32736,Paolo Nebrida,0.9372,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0039,2026-12-22T14:10:59Z,2026-12-22T15:18:51Z
+518565,2026-12-18,2026/27 World Championship,Last 128,162,Mickey Mansell,38159,Cam Crabtree,0.6182,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.3822,2026-12-18T19:20:21Z,2026-12-18T20:03:51Z
+518595,2026-12-22,2026/27 World Championship,Last 64,4,Gary Anderson,104,Michael Smith,0.6739,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1063,2026-12-22T20:25:13Z,2026-12-22T20:50:51Z
+518540,2026-12-18,2026/27 World Championship,Last 128,11902,Martin Schindler,31213,Mario Vandenbogaerde,0.7926,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.043,2026-12-18T16:29:26Z,2026-12-18T17:21:43Z
+518545,2026-12-18,2026/27 World Championship,Last 128,139,Peter Wright,39687,Henry Coates,0.3962,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.157,2026-12-18T15:40:12Z,2026-12-18T16:17:30Z
+518606,2026-12-23,2026/27 World Championship,Last 64,32956,Wessel Nijman,585,Max Hopp,0.6896,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.4755,2026-12-23T19:19:24Z,2026-12-23T19:54:45Z
+518570,2026-12-18,2026/27 World Championship,Last 128,31501,Ryan Joyce,41742,Leon Weber,0.7856,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.046,2026-12-18T14:33:41Z,2026-12-18T15:28:39Z
+518563,2026-12-18,2026/27 World Championship,Last 128,136,Brendan Dolan,42063,Ryuta Arihara,0.857,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.7344,2026-12-18T12:50:07Z,2026-12-18T14:22:39Z
+518535,2026-12-17,2026/27 World Championship,Last 128,271,Ricky Evans,33598,Darryl Pilgrim,0.5413,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.2104,2026-12-17T22:30:40Z,2026-12-17T23:09:21Z
+518534,2026-12-17,2026/27 World Championship,Last 128,30844,Jermaine Wattimena,46095,Jesus Salate,0.9292,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.005,2026-12-17T20:24:25Z,2026-12-17T21:00:06Z
+518529,2026-12-17,2026/27 World Championship,Last 128,32078,Bradley Brooks,41158,Paul Krohne,0.6629,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1136,2026-12-17T19:19:16Z,2026-12-17T20:11:27Z
+518560,2026-12-17,2026/27 World Championship,Last 128,11788,Gerwyn Price,31498,Raymond Smith,0.966,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.9332,2026-12-17T21:15:24Z,2026-12-17T22:11:48Z
+518556,2026-12-17,2026/27 World Championship,Last 128,876,Stephen Bunting,47144,Motomu Sakai,0.9303,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0049,2026-12-17T15:47:43Z,2026-12-17T16:28:49Z
+518558,2026-12-17,2026/27 World Championship,Last 128,246,Dirk van Duijvenbode,49727,Rudie van Staden,0.9724,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0008,2026-12-17T14:43:09Z,2026-12-17T15:28:42Z
+518531,2026-12-17,2026/27 World Championship,Last 128,31028,Ritchie Edhouse,31502,Darius Labanauskas,0.4266,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.3288,2026-12-17T13:44:34Z,2026-12-17T14:29:34Z
+518547,2026-12-17,2026/27 World Championship,Last 128,146,Mensur Suljovic,44684,Stef Kosters,0.7028,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0883,2026-12-17T12:50:59Z,2026-12-17T13:33:33Z
+518562,2026-12-16,2026/27 World Championship,Last 128,34874,Niko Springer,43829,Tom Bissell,0.5837,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1733,2026-12-16T21:52:16Z,2026-12-16T22:50:00Z
+518528,2026-12-16,2026/27 World Championship,Last 128,32102,Luke Humphries,38149,Owen Bates,0.8329,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0279,2026-12-16T21:08:46Z,2026-12-16T21:35:10Z
+518559,2026-12-16,2026/27 World Championship,Last 128,317,Raymond van Barneveld,42633,Gemma Hayter,0.3537,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.4177,2026-12-16T20:12:02Z,2026-12-16T20:52:12Z
+518541,2026-12-16,2026/27 World Championship,Last 128,2771,Karel Sedlacek,46707,David Munyua,0.9666,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0011,2026-12-16T19:22:00Z,2026-12-16T19:57:57Z
+518532,2026-12-16,2026/27 World Championship,Last 128,38552,Josh Rock,35168,Adam Gawlas,0.6121,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.3747,2026-12-16T15:32:13Z,2026-12-16T16:19:30Z
+518575,2026-12-19,2026/27 World Championship,Last 128,142,Dave Chisnall,31491,Lisa Ashton,0.2005,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.6392,2026-12-19T13:34:43Z,2026-12-19T14:10:34Z
+518518,2026-12-16,2026/27 World Championship,Last 128,32895,Kevin Doets,40395,Dawid Herberg,0.9756,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0006,2026-12-16T14:38:41Z,2026-12-16T15:15:33Z
+518542,2026-12-19,2026/27 World Championship,Last 128,224,Krzysztof Ratajski,358,Jim Long,0.7645,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0555,2026-12-19T14:28:48Z,2026-12-19T15:07:31Z
+518548,2026-12-19,2026/27 World Championship,Last 128,31356,Danny Noppert,41371,Brayden Hall,0.973,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0007,2026-12-19T15:22:47Z,2026-12-19T16:14:52Z
+518571,2026-12-19,2026/27 World Championship,Last 128,30829,Mike De Decker,11870,Nitin Kumar,0.9426,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.8885,2026-12-19T19:20:39Z,2026-12-19T20:18:49Z
+518527,2026-12-19,2026/27 World Championship,Last 128,33672,Ricardo Pietreczko,34958,Daniel Klose,0.5218,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.2287,2026-12-19T20:33:01Z,2026-12-19T21:21:34Z
+518524,2026-12-19,2026/27 World Championship,Last 128,11821,Nathan Aspinall,2713,Jimmy van Schie,0.7691,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0533,2026-12-19T21:35:23Z,2026-12-19T22:20:49Z
+518566,2026-12-19,2026/27 World Championship,Last 128,11804,Luke Woodhouse,33666,Ben Robb,0.8871,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0127,2026-12-19T22:34:49Z,2026-12-19T23:28:09Z
+518578,2026-12-20,2026/27 World Championship,Last 64,31054,Cor Dekker,76,Ian White,0.6329,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.1348,2026-12-20T12:49:14Z,2026-12-20T14:03:37Z
+518589,2026-12-20,2026/27 World Championship,Last 64,231,Andrew Gilding,176,Haruki Muramatsu,0.8809,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0142,2026-12-20T13:56:34Z,2026-12-20T14:47:15Z
+518581,2026-12-20,2026/27 World Championship,Last 64,45904,Jack Drayton,31031,Jeffrey De Graaf,0.398,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.3624,2026-12-20T14:57:41Z,2026-12-20T15:48:21Z
+518577,2026-12-20,2026/27 World Championship,Last 64,81,Joe Cullen,36712,Scott Williams,0.3995,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.1596,2026-12-20T16:02:38Z,2026-12-20T16:33:12Z
+518580,2026-12-20,2026/27 World Championship,Last 64,36640,Beau Greaves,11156,Gabriel Clemens,0.7798,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0485,2026-12-20T20:16:29Z,2026-12-20T20:59:06Z
+518576,2026-12-20,2026/27 World Championship,Last 64,40676,Luke Littler,43097,Adam Sevada,0.9516,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0023,2026-12-20T21:19:11Z,2026-12-20T21:49:08Z
+518553,2026-12-16,2026/27 World Championship,Last 128,11795,Rob Owen,380,David Cameron,0.7736,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0513,2026-12-16T13:48:30Z,2026-12-16T14:20:51Z
+518567,2026-12-19,2026/27 World Championship,Last 128,31027,Richard Veenstra,35633,Man Lok Leung,0.7762,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,false,0.6025,2026-12-19T12:49:58Z,2026-12-19T13:23:00Z
+518530,2026-12-18,2026/27 World Championship,Last 128,153,William O'Connor,31157,Lihao Wen,0.9694,sets 5 x legs 5,nightly-v1,2026-12-16T14:06:32.952Z,true,0.0009,2026-12-18T22:06:02Z,2026-12-18T22:49:39Z
