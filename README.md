@@ -3,7 +3,7 @@
 
 Weekly PDC darts hold and break, doubles by target, checkout odds, Order of Merit and win model data. Updated every week from the live data on [dartsnightly.com](https://dartsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-28** · 29 tables · License: **CC BY 4.0**
+Last update: **2026-12-29** · 29 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -36,7 +36,7 @@ ds = load_dataset("nightlydata/darts-analytics-open-data", "players")
 ### players
 Player directory: participant_id (the key used in every other table), name, nickname, nationality (ISO code, GB-ENG style for the home nations), whether he or she holds a PDC Tour Card, and the Darts Nightly page. Covers every player who appears in the other tables. Plain identifiers, no biographies or photos.
 
-- `data/players.csv` (5090 rows, 6 columns)
+- `data/players.csv` (5104 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=players
 
@@ -50,7 +50,7 @@ Live JSON: https://dartsnightly.com/api/open?part=player-seasons
 ### player-splits
 The same derived metrics split by tournament series, by stage (tv / floor) and by match format (legs / sets), for the current season and the career, for every player with at least 20 legs tracked in the split.
 
-- `data/player-splits.csv` (20844 rows, 38 columns)
+- `data/player-splits.csv` (20845 rows, 38 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=player-splits
 
@@ -71,14 +71,14 @@ Live JSON: https://dartsnightly.com/api/open?part=player-throw-splits
 ### percentiles
 Percentile (0-100, 100 = best) of every qualified player in each of our derived metrics, per season (0 = career) and scope, with the value, the sample and the population of qualified players. Minimum samples as on the site: 100 legs for hold and break %, 15 deciding legs, 50 legs won for darts per leg and 15-dart legs, 100 double attempts, 20 clutch attempts.
 
-- `data/percentiles.csv` (35611 rows, 9 columns)
+- `data/percentiles.csv` (35618 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=percentiles
 
 ### leaderboards
 Top 25 per derived metric for the current season and the career, all events and televised events, qualified players only.
 
-- `data/leaderboards.csv` (668 rows, 8 columns)
+- `data/leaderboards.csv` (667 rows, 8 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=leaderboards
 
@@ -113,7 +113,7 @@ Live JSON: https://dartsnightly.com/api/open?part=checkout-by-score
 ### tournament-editions
 Every PDC tournament edition since 1992 with our aggregates: winner and runner-up, matches, players, the match average across all matches with an average, total 180s, nine-darters, 170 checkouts, 100+ checkouts, whitewashes, one-point (deciding-leg or set) wins, the longest match in legs, debutants and nationalities. Averages before 2023 cover only the majors with published draw averages.
 
-- `data/tournament-editions.csv` (3025 rows, 27 columns)
+- `data/tournament-editions.csv` (3059 rows, 27 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=tournament-editions
 
@@ -127,35 +127,35 @@ Live JSON: https://dartsnightly.com/api/open?part=series-records
 ### roll-of-honour
 Every winner of every series edition: winner, runner-up, final score, the winner's age on the day and his title number in that series.
 
-- `data/roll-of-honour.csv` (2474 rows, 13 columns)
+- `data/roll-of-honour.csv` (2508 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=roll-of-honour
 
 ### titles
 Our classification of PDC titles (the rule used on every Darts Nightly page): one row per final won that counts, with kind = major (World Championship, Masters 2013+, Premier League, UK Open, World Matchplay, World Grand Prix, European Championship, Grand Slam, Players Championship Finals) or tour (European Tour, Players Championship, World Series). Development and Challenge Tour, Women's Series, youth, team events and Premier League nights are excluded.
 
-- `data/titles.csv` (969 rows, 7 columns)
+- `data/titles.csv` (1002 rows, 7 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=titles
 
 ### age-records
 Youngest and oldest champions, finalists, players and match winners, overall on television and per series (top 20 each), with the age in years on the day.
 
-- `data/age-records.csv` (4913 rows, 9 columns)
+- `data/age-records.csv` (4829 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=age-records
 
 ### set-comebacks
 Every set-format match won from two or more sets down in our leg data (2024 onward plus the live season), with the sequence of set winners.
 
-- `data/set-comebacks.csv` (20 rows, 15 columns)
+- `data/set-comebacks.csv` (21 rows, 15 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=set-comebacks
 
 ### head-to-head
 Head-to-head record of every pair of players who have met at least five times in PDC events since 1992: matches, wins, legs, finals and televised meetings, and the date of the latest meeting (player_a has the lower id).
 
-- `data/head-to-head.csv` (6665 rows, 12 columns)
+- `data/head-to-head.csv` (6739 rows, 12 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=head-to-head
 
@@ -176,7 +176,7 @@ Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-history
 ### order-of-merit-peaks
 Every player's best position in our reconstructed Order of Merit, when he first reached it, how many months he spent there and months at No. 1.
 
-- `data/order-of-merit-peaks.csv` (3755 rows, 6 columns)
+- `data/order-of-merit-peaks.csv` (3695 rows, 6 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-peaks
 
@@ -197,7 +197,7 @@ Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-accuracy
 ### predictions
 Every pre-match win probability our model has published, frozen at first sight (never edited afterwards), with the result and the Brier score once the match is played. Probability is for player 1.
 
-- `data/predictions.csv` (81 rows, 16 columns)
+- `data/predictions.csv` (86 rows, 16 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=predictions
 
@@ -225,28 +225,28 @@ Live JSON: https://dartsnightly.com/api/open?part=upsets
 ### tournament-odds
 Our tournament simulations (10,000 runs) for televised events in progress: each player's probability of reaching each stage and of winning.
 
-- `data/tournament-odds.csv` (354 rows, 9 columns)
+- `data/tournament-odds.csv` (309 rows, 9 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=tournament-odds
 
 ### order-of-merit-projection
 The Order of Merit projected to the end of the event in progress from the same simulations: money now and expected, rank now and expected, and the chance of finishing No. 1, top 16, top 32 and top 64.
 
-- `data/order-of-merit-projection.csv` (151 rows, 13 columns)
+- `data/order-of-merit-projection.csv` (150 rows, 13 columns)
 
 Live JSON: https://dartsnightly.com/api/open?part=order-of-merit-projection
 
 
 ## Point-in-time and versions
 
-- Data as of: **2026-12-28T06:17:38Z** (time of this export, UTC). Each table reflects Darts Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-28T06:15:58.774Z (per table: `datapackage.json`, field `data_as_of`).
-- Model version: `win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 61bc70ea` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
+- Data as of: **2026-12-29T17:50:50Z** (time of this export, UTC). Each table reflects Darts Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-29T17:49:44.117Z (per table: `datapackage.json`, field `data_as_of`).
+- Model version: `win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 70ab03d5` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
 - This GitHub / Hugging Face / Kaggle copy is **overwritten every week** and current-season tables are recomputed, so figures can change between weeks (late corrections, model retraining). For point-in-time research (backtests, reproducible papers) use the **monthly Zenodo versions**: each one is frozen, never edited, and has its own DOI (all versions: https://doi.org/10.5281/zenodo.25319077).
 - Game, match and fight times: `start_utc` and `end_utc` are ISO 8601 UTC. `end_utc` is filled only from a recorded time (never estimated) and is empty when unknown or when the game has not finished.
   - start_utc: Match start in UTC to the second: the start time on the official match record when present, otherwise the time of the first visit recorded by our live match centre (from 2025-10-29), otherwise the scheduled start (to the minute); null when no time is known, as for most matches before 2025.
   - end_utc: Time of the last visit (the match-winning checkout) recorded by our live match centre, to the second, for finished matches it tracked from 2025-10-29 onward; null for earlier or untracked matches and for matches not finished.
-  - `set-comebacks`: end_utc filled in 12 of 20 rows (earliest 2025-12-18)
-  - `predictions`: end_utc filled in 69 of 81 rows (earliest 2026-12-16)
+  - `set-comebacks`: end_utc filled in 13 of 21 rows (earliest 2025-12-18)
+  - `predictions`: end_utc filled in 78 of 86 rows (earliest 2026-12-16)
   - `predictions-backtest`: end_utc filled in 903 of 8958 rows (earliest 2025-11-21)
   - `upsets`: end_utc filled in 2220 of 17135 rows (earliest 2025-10-29)
 

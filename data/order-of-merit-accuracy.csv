@@ -1,14 +1,14 @@
 participant_id,name,reconstructed_money,events_counting,abs_error_pct
 40676,Luke Littler,2979000,38,1.07
-33091,Gian van Veen,1172250,95,3.62
+33091,Gian van Veen,1167250,94,3.18
 11788,Gerwyn Price,1004500,63,2.9
-32102,Luke Humphries,997000,55,2.84
+32102,Luke Humphries,1007000,55,3.87
 30859,Jonny Clayton,748750,81,0.27
 19,Michael van Gerwen,733500,71,7.16
-754,Ross Smith,723000,105,6.01
+754,Ross Smith,733000,105,7.48
 22,James Wade,704000,86,3.83
 11821,Nathan Aspinall,614000,67,1.6
-876,Stephen Bunting,676250,81,8.59
+876,Stephen Bunting,686250,81,10.2
 32956,Wessel Nijman,620250,110,3.5
 11902,Martin Schindler,662000,109,10.7
 38552,Josh Rock,605000,81,1.81
@@ -16,7 +16,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 31356,Danny Noppert,619500,105,7.37
 11843,Chris Dobey,523500,100,8.96
 32895,Kevin Doets,527750,95,0.19
-4,Gary Anderson,560000,62,7.8
+4,Gary Anderson,570000,62,9.72
 11804,Luke Woodhouse,525000,107,1.35
 30844,Jermaine Wattimena,569750,113,11.5
 224,Krzysztof Ratajski,509250,104,1.29
@@ -24,20 +24,20 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 246,Dirk van Duijvenbode,430000,107,6.5
 31041,Rob Cross,449250,83,13.95
 2040,Cameron Menzies,405750,100,6.08
-33014,Niels Zonneveld,393250,99,7.37
+33014,Niels Zonneveld,395750,98,8.05
 31501,Ryan Joyce,394500,95,8.01
-231,Andrew Gilding,396250,103,10.22
+231,Andrew Gilding,406250,103,13
 153,William O'Connor,314250,102,7.8
-34874,Niko Springer,332250,99,14.27
-2554,Daryl Gurney,333750,99,17.31
+34874,Niko Springer,334750,98,15.13
+2554,Daryl Gurney,343750,99,20.83
 81,Joe Cullen,298500,98,5.66
-142,Dave Chisnall,332750,108,18.73
+142,Dave Chisnall,342750,108,22.3
 33672,Ricardo Pietreczko,219000,92,3.63
 30829,Mike De Decker,261000,96,16.39
 139,Peter Wright,203250,87,7.61
 104,Michael Smith,232000,85,7.78
 2771,Karel Sedlacek,234250,95,13.99
-36303,Justin Hood,229500,76,11.68
+36303,Justin Hood,239500,76,16.55
 31031,Jeffrey De Graaf,187500,80,4.82
 36287,Sebastian Bialecki,205000,85,4.46
 32079,Callan Rydz,180250,82,7.68
@@ -48,24 +48,24 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 136,Brendan Dolan,161750,77,6.64
 162,Mickey Mansell,168750,85,1.46
 32094,Madars Razma,162000,83,4
-317,Raymond van Barneveld,203750,96,22.37
+317,Raymond van Barneveld,198750,95,19.37
 36712,Scott Williams,168500,73,4.17
 32078,Bradley Brooks,172000,80,10.79
 146,Mensur Suljovic,167750,74,10.54
 33144,Keane Barry,155000,81,5.44
 32081,Connor Scutt,155750,82,6.86
-37349,Alan Soutar,158000,81,9.72
+37349,Alan Soutar,168000,81,16.67
 31027,Richard Veenstra,146500,82,3.72
-31028,Ritchie Edhouse,165250,88,19.75
+31028,Ritchie Edhouse,160250,87,16.12
 76,Ian White,135750,80,1.09
 11795,Rob Owen,124500,78,7.95
 33630,Maik Kuivenhoven,133750,80,5.94
 30843,Cristo Reyes,151250,51,24.74
-585,Max Hopp,144500,77,20.17
+585,Max Hopp,154500,77,28.48
 34245,Dimitri Van den Bergh,99250,64,17.46
 33009,Lukas Wenig,140250,83,17.36
 570,Nick Kenny,87750,75,24.35
-38159,Cam Crabtree,134250,79,19.07
+38159,Cam Crabtree,144250,79,27.94
 32068,Martin Lukeman,93000,76,15.45
 38498,Tommy Morris,118250,37,7.74
 31034,Ryan Meikle,93250,75,14.65
@@ -112,14 +112,14 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 39109,Adam Warner,28750,70,0
 40691,Tyler Thorpe,28250,37,0
 33998,Jeffrey Sparidaans,33250,46,17.7
-32612,Tommy Lishman,143500,38,431.48
+32612,Tommy Lishman,33500,37,24.07
 44506,Sietse Lap,26000,39,6.12
 33908,Derek Coulson,39000,26,62.5
 32526,Niall Culleton,24000,35,0
 32107,Rusty-Jake Rodriguez,30000,58,33.33
 33796,Stefan Bellmont,65500,74,191.11
 47162,Adam Leek,22500,36,0
-135,Scott Waites,25000,26,11.11
+135,Scott Waites,25000,25,11.11
 1282,Steve Lennon,68250,62,210.23
 40143,Carl Sneyd,34250,62,57.47
 581,Jack Tweddell,24750,42,13.79
@@ -128,7 +128,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 32976,Stephen Rosney,19500,35,0
 11829,Rhys Griffin,33750,71,75.32
 33950,Stefaan Henderyck,18000,66,0
-37085,Nathan Potter,17000,25,0
+37085,Nathan Potter,17000,24,0
 35046,Anton Ostlund,24000,4,45.45
 31014,Harry Ward,16250,15,0
 30992,Tytus Kanik,15000,71,0
@@ -138,7 +138,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 32461,Daniel Ayres,12750,13,0
 32736,Paolo Nebrida,45000,3,260
 42904,Yorick Hofkens,13750,30,10
-32508,Lewis Pride,12250,12,0
+32508,Lewis Pride,12250,11,0
 39727,Pascal Rupprecht,11500,17,6.12
 40703,Jan Schmidt,12000,3,0
 34743,Marvin Kraft,11500,36,0
@@ -149,10 +149,10 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 33673,Michael Unterbuchner,15750,8,110
 31100,Patrik Kovacs,22000,3,214.29
 409,Pero Ljubic,5750,52,11.54
-47320,Archie Self,31250,7,400
-11411,Christopher Wickenden,6250,17,0
+47320,Archie Self,41250,7,560
+11411,Christopher Wickenden,6250,16,0
 33639,Johan Engstrom,11000,7,83.33
-38346,Patrik Williams,4500,6,18.18
+38346,Patrik Williams,4500,5,18.18
 36675,Nandor Major,6750,3,22.73
 11168,Dragutin Horvat,9250,9,68.18
 1544,Marcel Hausotter,5500,2,0
@@ -164,7 +164,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 39534,Gyorgy Jehirszki,5250,3,31.25
 11120,Jani Haavisto,4000,2,0
 42772,Finn Behrens,5250,3,31.25
-32485,Callum Goffin,4000,5,0
+32485,Callum Goffin,4000,4,0
 31030,Ted Evetts,28750,40,666.67
 302,Aden Kirk,6750,14,80
 44403,Filip Bereza,3750,35,0
@@ -218,7 +218,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 33948,Andreas Harrysson,79000,14,3850
 48172,Dawid Robak,2000,1,0
 33039,Levy Frauenfelder,1250,9,0
-11300,Kevin Burness,10750,21,760
+11300,Kevin Burness,10750,20,760
 40077,Danny Trueman,1250,2,0
 41808,Matthias Ehlers,1250,19,0
 35030,Oliver King,1250,1,0
@@ -227,7 +227,7 @@ participant_id,name,reconstructed_money,events_counting,abs_error_pct
 47645,Samuel Whittaker,1250,1,0
 32047,Jack Todd,1250,1,0
 46095,Jesus Salate,30000,2,3900
-33002,Danny van Trijp,10000,16,1233.33
+33002,Danny van Trijp,10000,15,1233.33
 33270,Dan Hands,0,3,
 44684,Stef Kosters,15000,5,
 34837,James Beeton,0,5,

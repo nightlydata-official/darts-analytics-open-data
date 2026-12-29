@@ -10,8 +10,8 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "2026.12.28",
- "notes": "Data as of 2026-12-28T06:17:38Z (UTC). Model version: win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 61bc70ea. This Zenodo version is frozen: use it for point-in-time research.",
+ "version": "2026.12.29",
+ "notes": "Data as of 2026-12-29T17:50:50Z (UTC). Model version: win-prob:nightly-v2; backtest:2026-12-23; sims:10000 runs; code 70ab03d5. This Zenodo version is frozen: use it for point-in-time research.",
  "keywords": [
   "darts",
   "sports",

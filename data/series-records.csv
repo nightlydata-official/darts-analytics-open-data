@@ -1,44 +1,44 @@
 series,editions,first_season,last_season,match_average,s180,nine_darters,co_170,best_avg,best_avg_player_id,best_avg_player_name,best_final_avg
-qualifiers,620,2004,2026,80.89,52527,27,250,115.62,246,Dirk van Duijvenbode,107.2
-players-championship,542,2003,2026,91.93,64141,83,320,123.83,4,Gary Anderson,110.73
-premier-league,342,2005,2026,96.64,2687,8,21,118.43,32102,Luke Humphries,114.96
+qualifiers,622,2004,2026,80.85,52714,27,252,115.62,246,Dirk van Duijvenbode,107.2
+players-championship,554,2003,2026,91.93,64141,83,320,123.83,4,Gary Anderson,110.73
+premier-league,343,2005,2026,96.96,2687,8,21,123.4,19,Michael van Gerwen,114.96
 development-tour,285,2011,2026,73.57,28382,9,136,130.7,38279,Charlie Manby,113.03
-challenge-tour,279,2013,2026,81.86,41449,16,184,119.29,32951,Shane McGuirk,107.24
+challenge-tour,280,2013,2026,81.86,41449,16,184,119.29,32951,Shane McGuirk,107.24
 european-tour,154,2007,2026,93.49,12297,10,78,120.24,33091,Gian van Veen,112.66
 womens-series,136,2010,2026,65.29,5603,0,18,109.64,39296,Noa-Lynn van Leuven,109.64
-open-tournament,114,1993,2007,,,,,,11038,Stuart Everson,
+open-tournament,114,1993,2007,,,,,,16,Peter Manley,
 world-series,69,2006,2026,93.33,1917,1,15,115.31,11788,Gerwyn Price,115.02
-uk-open,66,2002,2026,92.93,3747,1,16,115.92,34874,Niko Springer,109.13
-championship-league,40,2008,2013,,,,,,17,Barrie Bates,
-invitational-masters,34,1992,2012,,,,,,430,Wayne Weening,
-world-matchplay,33,1994,2026,92.64,1417,3,6,114.99,332,Phil Taylor,111.53
-world-championship,33,1993,2026,90.45,3724,3,28,114.05,19,Michael van Gerwen,110.94
-world-grand-prix,28,1998,2026,85.55,806,0,4,106.47,33091,Gian van Veen,97.67
-unclassified-pdc-event,22,1997,2010,,,,,,76,Ian White,
-players-championship-finals,19,2009,2026,93.95,1425,0,7,118.52,19,Michael van Gerwen,108.34
-grand-slam,19,2007,2026,95.63,1512,4,13,114.71,33091,Gian van Veen,109.04
-european-championship,18,2008,2026,95.22,826,1,2,114.47,40676,Luke Littler,111.62
+uk-open,65,2002,2026,94.12,3560,1,14,118.66,332,Phil Taylor,109.13
+championship-league,48,2008,2013,,,,,,332,Phil Taylor,
+invitational-masters,36,1992,2012,,,,,,332,Phil Taylor,
+world-championship,34,1993,2026,89.77,3837,3,28,114.05,19,Michael van Gerwen,110.94
+world-matchplay,33,1994,2026,92.21,1417,3,6,114.99,332,Phil Taylor,111.53
+world-grand-prix,29,1998,2026,85.21,806,0,4,106.47,33091,Gian van Veen,100.29
+unclassified-pdc-event,24,1997,2010,,,,,,13,Robert Thornton,
+grand-slam,20,2007,2026,93.62,1512,4,13,115.19,19,Michael van Gerwen,109.04
+players-championship-finals,19,2009,2026,93.63,1425,0,7,118.52,19,Michael van Gerwen,108.34
+european-championship,19,2008,2026,94.72,826,1,2,118.14,332,Phil Taylor,111.62
 north-american-darts-championship,16,1996,2026,85.76,60,0,0,103.98,1724,Matt Campbell,95.43
-pdc-pro-event,16,2000,2006,,,,,,21,Wayne Mardle,
-world-cup,16,2010,2026,84.07,591,0,3,118.1,11257,Kciuk/Ratajski (POL),
+pdc-pro-event,16,2000,2006,,,,,,201,Chris Mason,
+world-cup,16,2010,2026,88.69,591,0,3,121.97,156,Kim Huybrechts,104.77
 world-youth-championship,16,2010,2026,84.25,610,0,1,106.09,32956,Wessel Nijman,102.16
 masters,14,2013,2026,96.47,863,2,1,112.77,30859,Jonny Clayton,112.49
 world-series-finals,12,2015,2026,94.65,805,0,5,115.62,34,Mervyn King,106.6
-pdc-classic-event,12,1993,2006,,,,,,18,Ronnie Baxter,
-irish-matchplay,9,2008,2019,,,,,,11283,Liam Gallagher,
-las-vegas-desert-classic,8,2003,2009,93,,,,108.84,332,Phil Taylor,105.53
-national-pro-league,7,1995,1995,,,,,,11233,Mick Manning,
+pdc-classic-event,12,1993,2006,,,,,,32,Kevin Painter,
+irish-matchplay,10,2008,2019,,,,,,2554,Daryl Gurney,
+las-vegas-desert-classic,8,2003,2009,92.41,,,,108.84,332,Phil Taylor,105.53
+national-pro-league,7,1995,1995,,,,,,11562,John (Jocky) Wilson,
+championship-league-play-offs,6,2008,2013,,,,,,24,Wes Newton,
 womens-world-matchplay,5,2022,2026,79.84,63,0,0,98.75,36640,Beau Greaves,98.75
-united-states-pdc-sanctioned,5,2000,2004,,,,,,332,Phil Taylor,
-championship-league-play-offs,5,2008,2013,,,,,,35,Alan Tabern,
-champions-league,4,2016,2019,,,,,,133,Adrian Lewis,
-uk-matchplay,4,1993,1996,,,,,,332,Phil Taylor,
-online-tournament,4,2020,2020,,,,,,76,Ian White,
-australia-pdc-sanctioned,4,2004,2005,,,,,,32135,Rex Polley,
-pdc-open-event,3,1999,2001,,,,,,10971,Rod Harrington,
-world-team-pairs,3,1995,1997,,,,,,31462,Justice/Burrows,
-us-open,2,2007,2008,,,,,,2198,John Piepora,
-unknown,2,2014,2015,,,,,,473,Connie Finnan,
-world-darts-trophy,2,2006,2007,,,,,,189,Darryl Fitton,
-german-super-league,2,2023,2024,,,,,,11168,Dragutin Horvat,
-pro-tour,1,2005,2005,,,,,,16,Peter Manley,
+united-states-pdc-sanctioned,5,2000,2004,,,,,,1716,Davis Snider,
+uk-matchplay,4,1993,1996,,,,,,68,Dennis Priestley,
+australia-pdc-sanctioned,4,2004,2005,,,,,,345,Barry Jouannet Jnr,
+champions-league,4,2016,2019,97.61,,,,111.23,19,Michael van Gerwen,101.47
+online-tournament,4,2020,2020,,,,,,32078,Bradley Brooks,
+pdc-open-event,3,1999,2001,,,,,,332,Phil Taylor,
+us-open,3,2007,2009,,,,,,16,Peter Manley,
+world-team-pairs,3,1995,1997,,,,,,31438,Deller/Harvey,
+unknown,2,2014,2015,,,,,,34095,Mark Cullen,
+world-darts-trophy,2,2006,2007,,,,,,701,Steve West,
+german-super-league,2,2023,2024,,,,,,34980,Markus Kessler,
+pro-tour,1,2005,2005,,,,,,26,Roland Scholten,

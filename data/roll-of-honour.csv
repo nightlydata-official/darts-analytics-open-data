@@ -68,8 +68,8 @@ challenge-tour,2024,10311,2024 Winmau Challenge Tour 17,2024-08-16,32081,Connor 
 challenge-tour,2024,10297,2024 Winmau Challenge Tour 13,2024-06-08,32081,Connor Scutt,11168,Dragutin Horvat,5,0,28.15,1
 challenge-tour,2024,10286,2024 Winmau Challenge Tour 7,2024-03-15,11785,Rene Eidams,36368,Dennie Olde Kalter,5,4,34.85,1
 challenge-tour,2024,10315,2024 Winmau Challenge Tour 20,2024-08-18,11109,Christian Kist,32081,Connor Scutt,5,2,38.32,5
-challenge-tour,2024,10295,2024 Winmau Challenge Tour 11,2024-06-07,11109,Christian Kist,33673,Michael Unterbuchner,5,4,38.13,4
-challenge-tour,2024,10296,2024 Winmau Challenge Tour 12,2024-06-07,11109,Christian Kist,83,John Henderson,5,3,38.13,3
+challenge-tour,2024,10296,2024 Winmau Challenge Tour 12,2024-06-07,11109,Christian Kist,83,John Henderson,5,3,38.13,4
+challenge-tour,2024,10295,2024 Winmau Challenge Tour 11,2024-06-07,11109,Christian Kist,33673,Michael Unterbuchner,5,4,38.13,3
 challenge-tour,2024,10312,2024 Winmau Challenge Tour 18,2024-08-17,2713,Jimmy van Schie,32461,Daniel Ayres,5,4,30.87,1
 challenge-tour,2024,10279,2024 Winmau Challenge Tour 5,2024-01-21,302,Aden Kirk,35330,Danny Jansen,5,3,31.89,1
 challenge-tour,2024,10288,2024 Winmau Challenge Tour 9,2024-03-16,199,Andy Boulton,230,Jamie Atkins,5,4,51.05,4
@@ -103,8 +103,8 @@ challenge-tour,2022,9737,2022 Challenge Tour 3,2022-01-22,303,Steve Haggerty,336
 challenge-tour,2022,9739,2022 Challenge Tour 5,2022-01-23,37302,Jim McEwan,32040,Stephen Burton,5,0,54.8,2
 challenge-tour,2022,9861,2022 Winmau Challenge Tour 20,2022-09-18,36712,Scott Williams,33793,Thibault Tricole,5,2,32.67,4
 challenge-tour,2022,9834,2022 Winmau Challenge Tour 6,2022-04-01,36712,Scott Williams,33166,Scott Marsh,5,4,32.2,3
-challenge-tour,2022,9735,2022 Challenge Tour 1,2022-01-21,36712,Scott Williams,11795,Rob Owen,5,2,32.01,2
-challenge-tour,2022,9736,2022 Challenge Tour 2,2022-01-21,36712,Scott Williams,30860,Lee Evans,5,2,32.01,1
+challenge-tour,2022,9736,2022 Challenge Tour 2,2022-01-21,36712,Scott Williams,30860,Lee Evans,5,2,32.01,2
+challenge-tour,2022,9735,2022 Challenge Tour 1,2022-01-21,36712,Scott Williams,11795,Rob Owen,5,2,32.01,1
 challenge-tour,2022,9859,2022 Winmau Challenge Tour 18,2022-09-17,34625,Jurjen van der Velde,36182,Patrick Peters,5,4,19.79,2
 challenge-tour,2022,9854,2022 Winmau Challenge Tour 13,2022-07-16,34625,Jurjen van der Velde,11795,Rob Owen,5,3,19.61,1
 challenge-tour,2022,9738,2022 Challenge Tour 4,2022-01-22,33898,Stu Wilson,38827,Peter Burgoyne,5,3,45.05,1
@@ -213,57 +213,58 @@ challenge-tour,2017,8969,2017 Challenge Tour - 16,2017-06-11,102,Matthew Edgar,1
 challenge-tour,2017,8967,2017 Challenge Tour - 14,2017-06-10,89,Kevin McDine,32102,Luke Humphries,5,4,32.05,1
 challenge-tour,2017,8968,2017 Challenge Tour - 15,2017-06-11,39,Mark Dudbridge,8831,Kevin Edwards,5,4,44.41,2
 challenge-tour,2017,8960,2017 Challenge Tour - 7,2017-04-16,39,Mark Dudbridge,35,Alan Tabern,5,2,44.26,1
-challenge-tour,2017,8973,2017 Challenge Tour - 20,2017-09-10,35,Alan Tabern,46,Adam Smith-Neale,5,3,50.96,3
+challenge-tour,2017,8973,2017 Challenge Tour - 20,2017-09-10,35,Alan Tabern,46,Adam Smith-Neale,5,3,50.96,4
 challenge-tour,2017,8972,2017 Challenge Tour - 19,2017-09-10,28,Wayne Jones,724,Stuart Kellett,5,3,52.38,3
 challenge-tour,2017,8961,2017 Challenge Tour - 8,2017-04-16,28,Wayne Jones,1473,Jay Foreman,5,2,51.98,2
 challenge-tour,2017,8959,2017 Challenge Tour - 6,2017-04-15,28,Wayne Jones,879,Jason Wilson,5,1,51.98,1
+challenge-tour,2016,8951,2016 Challenge Tour - 14,2016-09-10,141,Richie Burnett,55,Arron Monk,5,1,49.59,2
+challenge-tour,2016,8948,2016 Challenge Tour - 11,2016-06-26,141,Richie Burnett,32037,Ryan Searle,5,2,49.38,1
+challenge-tour,2016,8945,2016 Challenge Tour - 8,2016-05-29,580,Scott Taylor,11783,Barry Lynn,5,4,24.77,1
 challenge-tour,2016,8942,2016 Challenge Tour - 5,2016-05-28,732,Nick Fullwell,31041,Rob Cross,5,1,46.98,1
 challenge-tour,2016,8939,2016 Challenge Tour - 2,2016-03-19,11783,Barry Lynn,296,Rob Modra,5,4,29,1
 challenge-tour,2016,8940,2016 Challenge Tour - 3,2016-03-20,31028,Ritchie Edhouse,39,Mark Dudbridge,5,0,32.92,1
 challenge-tour,2016,8947,2016 Challenge Tour - 10,2016-06-25,31041,Rob Cross,39,Mark Dudbridge,5,2,25.76,1
 challenge-tour,2016,8950,2016 Challenge Tour - 13,2016-09-10,31041,Rob Cross,103,Michael Barnard,5,1,25.97,2
-challenge-tour,2016,8952,2016 Challenge Tour - 15,2016-09-11,31041,Rob Cross,34123,Martyn Turner,5,0,25.97,3
-challenge-tour,2016,8943,2016 Challenge Tour - 6,2016-05-28,45,Adam Hunt,11782,Jamie Bain,5,3,22.77,2
 challenge-tour,2016,8949,2016 Challenge Tour - 12,2016-06-26,33696,Kelvin Hart,11785,Rene Eidams,5,3,45.77,1
 challenge-tour,2016,8953,2016 Challenge Tour - 16,2016-09-11,32037,Ryan Searle,17,Barrie Bates,5,1,28.89,2
 challenge-tour,2016,8944,2016 Challenge Tour - 7,2016-05-29,32037,Ryan Searle,39,Mark Dudbridge,5,2,28.61,1
 challenge-tour,2016,8938,2016 Challenge Tour - 1,2016-03-19,32033,Chris Quantock,31041,Rob Cross,5,3,24.97,2
-challenge-tour,2016,8951,2016 Challenge Tour - 14,2016-09-10,141,Richie Burnett,55,Arron Monk,5,1,49.59,2
-challenge-tour,2016,8948,2016 Challenge Tour - 11,2016-06-26,141,Richie Burnett,32037,Ryan Searle,5,2,49.38,1
-challenge-tour,2016,8945,2016 Challenge Tour - 8,2016-05-29,580,Scott Taylor,11783,Barry Lynn,5,4,24.77,1
+challenge-tour,2016,8952,2016 Challenge Tour - 15,2016-09-11,31041,Rob Cross,34123,Martyn Turner,5,0,25.97,3
 challenge-tour,2016,8946,2016 Challenge Tour - 9,2016-06-25,101,Matt Padgett,30860,Lee Evans,5,4,34.25,1
 challenge-tour,2016,8941,2016 Challenge Tour - 4,2016-03-20,443,Bryan De Hoog,113,Peter Hudson,5,4,27.56,1
-challenge-tour,2015,8927,2015 Challenge Tour 6,2015-05-30,100,Matt Clark,32036,Richard Corner,5,2,47.15,2
-challenge-tour,2015,8928,2015 Challenge Tour 7,2015-05-31,119,Shaun Griffiths,341,Ian Lever,5,2,23.52,2
-challenge-tour,2015,8926,2015 Challenge Tour 5,2015-05-30,188,Jan Dekker,11801,Kurt Parry,5,0,24.93,2
-challenge-tour,2015,8930,2015 Challenge Tour 9,2015-07-11,188,Jan Dekker,11831,Dean Reynolds,5,1,25.04,3
-challenge-tour,2015,8925,2015 Challenge Tour 4,2015-03-22,32036,Richard Corner,32037,Ryan Searle,5,1,52.92,1
+challenge-tour,2016,8943,2016 Challenge Tour - 6,2016-05-28,45,Adam Hunt,11782,Jamie Bain,5,3,22.77,2
 challenge-tour,2015,8932,2015 Challenge Tour 11,2015-07-12,32036,Richard Corner,11409,Mike Norton,5,4,53.23,2
-challenge-tour,2015,8923,2015 Challenge Tour 1,2015-03-21,12,Kirk Shepherd,581,Jack Tweddell,5,3,28.46,1
 challenge-tour,2015,8931,2015 Challenge Tour 10,2015-07-11,228,Joe Murnan,193,Tony Randell,5,1,31.78,2
-challenge-tour,2015,8929,2015 Challenge Tour 8,2015-05-31,228,Joe Murnan,30867,Scott Dale,5,3,31.67,1
-challenge-tour,2015,8936,2015 Challenge Tour 15,2015-09-20,188,Jan Dekker,825,Jon Jukes,5,2,25.24,4
-challenge-tour,2015,8934,2015 Challenge Tour 13,2015-09-19,32033,Chris Quantock,111,Paul Rowley,5,0,24.47,1
-challenge-tour,2015,8937,2015 Challenge Tour 16,2015-09-20,32068,Martin Lukeman,12,Kirk Shepherd,5,2,30.49,1
-challenge-tour,2015,8922,2015 Challenge Tour 2,2015-03-21,1406,Colin Fowler,125,Steve Maish,5,2,,4
-challenge-tour,2015,8924,2015 Challenge Tour 3,2015-03-22,119,Shaun Griffiths,30867,Scott Dale,5,1,23.32,1
 challenge-tour,2015,8935,2015 Challenge Tour 14,2015-09-19,113,Peter Hudson,11484,Ryan Palmer,5,4,31.41,1
+challenge-tour,2015,8924,2015 Challenge Tour 3,2015-03-22,119,Shaun Griffiths,30867,Scott Dale,5,1,23.32,1
+challenge-tour,2015,8928,2015 Challenge Tour 7,2015-05-31,119,Shaun Griffiths,341,Ian Lever,5,2,23.52,2
 challenge-tour,2015,8933,2015 Challenge Tour 12,2015-07-12,11831,Dean Reynolds,32033,Chris Quantock,5,3,22.97,1
+challenge-tour,2015,8934,2015 Challenge Tour 13,2015-09-19,32033,Chris Quantock,111,Paul Rowley,5,0,24.47,1
+challenge-tour,2015,8925,2015 Challenge Tour 4,2015-03-22,32036,Richard Corner,32037,Ryan Searle,5,1,52.92,1
+challenge-tour,2015,8936,2015 Challenge Tour 15,2015-09-20,188,Jan Dekker,825,Jon Jukes,5,2,25.24,4
+challenge-tour,2015,8930,2015 Challenge Tour 9,2015-07-11,188,Jan Dekker,11831,Dean Reynolds,5,1,25.04,3
+challenge-tour,2015,8926,2015 Challenge Tour 5,2015-05-30,188,Jan Dekker,11801,Kurt Parry,5,0,24.93,2
+challenge-tour,2015,8922,2015 Challenge Tour 2,2015-03-21,1406,Colin Fowler,125,Steve Maish,5,2,,4
+challenge-tour,2015,8937,2015 Challenge Tour 16,2015-09-20,32068,Martin Lukeman,12,Kirk Shepherd,5,2,30.49,1
+challenge-tour,2015,8929,2015 Challenge Tour 8,2015-05-31,228,Joe Murnan,30867,Scott Dale,5,3,31.67,1
+challenge-tour,2015,8927,2015 Challenge Tour 6,2015-05-30,100,Matt Clark,32036,Richard Corner,5,2,47.15,2
+challenge-tour,2015,8923,2015 Challenge Tour 1,2015-03-21,12,Kirk Shepherd,581,Jack Tweddell,5,3,28.46,1
 challenge-tour,2014,8918,2014 Challenge Tour 13,2014-09-28,94,Mark Frost,114,Prakash Jiwa,5,4,42.93,2
 challenge-tour,2014,8917,2014 Challenge Tour 12,2014-07-06,2033,Brett Claydon,302,Aden Kirk,5,4,31.73,1
 challenge-tour,2014,8906,2014 Challenge Tour 2,2014-03-02,1627,Ron Meulenkamp,35,Alan Tabern,5,4,25.32,1
 challenge-tour,2014,8915,2014 Challenge Tour 10,2014-06-01,1473,Jay Foreman,585,Max Hopp,5,4,,1
 challenge-tour,2014,8920,2014 Challenge Tour 15,2014-11-02,1406,Colin Fowler,246,Dirk van Duijvenbode,5,1,,3
-challenge-tour,2014,8911,2014 Challenge Tour 6,2014-04-27,1406,Colin Fowler,100,Matt Clark,5,2,,1
+challenge-tour,2014,8910,2014 Challenge Tour 5,2014-04-27,1406,Colin Fowler,94,Mark Frost,5,2,,2
 challenge-tour,2014,8907,2014 Challenge Tour 1,2014-03-02,857,Jamie Robinson (Colchester),102,Matthew Edgar,5,4,37.57,1
 challenge-tour,2014,8909,2014 Challenge Tour 4,2014-04-06,102,Matthew Edgar,94,Mark Frost,5,4,27.61,1
 challenge-tour,2014,8921,2014 Challenge Tour 16,2014-11-02,100,Matt Clark,8821,Steve Douglas,5,4,46.58,1
 challenge-tour,2014,8919,2014 Challenge Tour 14,2014-09-28,94,Mark Frost,8821,Steve Douglas,5,1,42.93,3
 challenge-tour,2014,8916,2014 Challenge Tour 11,2014-07-06,94,Mark Frost,857,Jamie Robinson (Colchester),5,2,42.7,1
 challenge-tour,2014,8912,2014 Challenge Tour 7,2014-05-18,48,Alex Roy,97,Mark Lawrence,5,4,,1
-challenge-tour,2014,8914,2014 Challenge Tour 9,2014-06-01,35,Alan Tabern,11804,Luke Woodhouse,5,0,47.68,2
-challenge-tour,2014,8913,2014 Challenge Tour 8,2014-05-18,35,Alan Tabern,65,Dave Honey,5,3,47.64,1
-challenge-tour,2014,8910,2014 Challenge Tour 5,2014-04-27,1406,Colin Fowler,94,Mark Frost,5,2,,2
+challenge-tour,2014,8914,2014 Challenge Tour 9,2014-06-01,35,Alan Tabern,11804,Luke Woodhouse,5,0,47.68,3
+challenge-tour,2014,8913,2014 Challenge Tour 8,2014-05-18,35,Alan Tabern,65,Dave Honey,5,3,47.64,2
+challenge-tour,2014,8908,2014 Challenge Tour 3,2014-03-30,35,Alan Tabern,232,Ian Mcfarlane,5,4,47.51,1
+challenge-tour,2014,8911,2014 Challenge Tour 6,2014-04-27,1406,Colin Fowler,100,Matt Clark,5,2,,1
 challenge-tour,2013,8892,2013 Challenge Tour 2 (Age 14 - 25),2013-03-23,39188,Josh Payne,10978,Rowby-John Rodriguez,4,3,19.28,1
 challenge-tour,2013,9100,2013 Challenge Tour 16 (Age 14 - 25),2013-09-28,34245,Dimitri Van den Bergh,115,Reece Robinson,4,0,19.23,1
 challenge-tour,2013,9101,2013 Challenge Tour 17 (Age 14 - 25),2013-09-28,34135,Matthew Dennant,585,Max Hopp,4,1,22.26,1
@@ -286,38 +287,46 @@ champions-league,2019,9217,2019 Paddy Power Champions League of Darts,2019-10-20
 champions-league,2018,8875,2018 Champions League of Darts,2018-09-23,4,Gary Anderson,139,Peter Wright,11,4,47.75,1
 champions-league,2017,8764,2017 Champions League of Darts,2017-09-17,146,Mensur Suljovic,4,Gary Anderson,11,9,45.54,1
 champions-league,2016,8285,2016 Champions League of Darts,2016-09-25,332,Phil Taylor,19,Michael van Gerwen,11,5,56.12,1
-championship-league,2013,1342,2013 Championship League Darts - 6,2013-10-17,76,Ian White,139,Peter Wright,6,4,43.17,1
 championship-league,2013,1321,2013 Championship League Darts - 2,2013-09-25,33,Andy Hamilton,19,Michael van Gerwen,6,5,46.53,2
 championship-league,2013,1340,2013 Championship League Darts - 4,2013-10-15,25,Terry Jenkins,19,Michael van Gerwen,6,5,,1
-championship-league,2013,1341,2013 Championship League Darts - 5,2013-10-16,19,Michael van Gerwen,139,Peter Wright,6,4,24.48,1
 championship-league,2013,1322,2013 Championship League Darts - 3,2013-09-26,24,Wes Newton,142,Dave Chisnall,6,4,36.08,3
-championship-league,2013,1320,2013 Championship League Darts - 1,2013-09-24,332,Phil Taylor,133,Adrian Lewis,6,2,53.11,5
-championship-league,2013,1344,2013 Championship League Darts - 8,2013-10-23,156,Kim Huybrechts,139,Peter Wright,6,4,27.93,1
+championship-league,2013,1342,2013 Championship League Darts - 6,2013-10-17,76,Ian White,139,Peter Wright,6,4,43.17,1
+championship-league,2013,1341,2013 Championship League Darts - 5,2013-10-16,19,Michael van Gerwen,139,Peter Wright,6,4,24.48,1
 championship-league,2013,1343,2013 Championship League Darts - 7,2013-10-22,141,Richie Burnett,4,Gary Anderson,6,5,46.7,1
-championship-league,2012,938,2012 Championship League Darts - 4,2012-10-16,332,Phil Taylor,23,Mark Walsh,6,1,52.18,4
-championship-league,2012,940,2012 Championship League Darts - 6,2012-10-18,142,Dave Chisnall,23,Mark Walsh,6,3,32.1,1
+championship-league,2013,1344,2013 Championship League Darts - 8,2013-10-23,156,Kim Huybrechts,139,Peter Wright,6,4,27.93,1
+championship-league,2013,1320,2013 Championship League Darts - 1,2013-09-24,332,Phil Taylor,133,Adrian Lewis,6,2,53.11,6
 championship-league,2012,921,2012 Championship League Darts - 2,2012-09-26,137,Justin Pipe,332,Phil Taylor,6,5,40.88,1
+championship-league,2012,938,2012 Championship League Darts - 4,2012-10-16,332,Phil Taylor,23,Mark Walsh,6,1,52.18,5
+championship-league,2012,940,2012 Championship League Darts - 6,2012-10-18,142,Dave Chisnall,23,Mark Walsh,6,3,32.1,1
 championship-league,2012,920,2012 Championship League Darts - 1,2012-09-25,24,Wes Newton,133,Adrian Lewis,6,3,35.08,2
-championship-league,2012,990,2012 Championship League Darts - 8,2012-10-31,23,Mark Walsh,20,Steve Beaton,6,5,47.74,3
+championship-league,2012,990,2012 Championship League Darts - 8,2012-10-31,23,Mark Walsh,20,Steve Beaton,6,5,47.74,4
 championship-league,2012,922,2012 Championship League Darts - 3,2012-09-27,18,Ronnie Baxter,142,Dave Chisnall,6,5,,1
 championship-league,2012,989,2012 Championship League Darts - 7,2012-10-30,10,Jamie Caven,5,Paul Nicholson,6,4,,1
 championship-league,2012,939,2012 Championship League Darts - 5,2012-10-17,9,Simon Whitlock,5,Paul Nicholson,6,3,43.62,3
-championship-league,2011,851,2011 Championship League Darts - 2,2011-09-28,332,Phil Taylor,9,Simon Whitlock,6,5,51.12,3
 championship-league,2011,850,2011 Championship League Darts - 1,2011-09-27,4,Gary Anderson,24,Wes Newton,6,1,40.76,1
-championship-league,2011,852,2011 Championship League Darts - 3,2011-09-29,5,Paul Nicholson,9,Simon Whitlock,6,4,32.39,1
-championship-league,2011,855,2011 Championship League Darts - 6,2011-10-13,9,Simon Whitlock,15,Vincent van der voort,6,5,42.61,2
-championship-league,2011,856,2011 Championship League Darts - 7,2011-10-18,20,Steve Beaton,32,Kevin Painter,6,4,47.53,2
-championship-league,2011,853,2011 Championship League Darts - 4,2011-10-11,23,Mark Walsh,34,Mervyn King,6,2,46.69,2
-championship-league,2011,854,2011 Championship League Darts - 5,2011-10-12,34,Mervyn King,9,Simon Whitlock,6,3,45.58,2
+championship-league,2011,851,2011 Championship League Darts - 2,2011-09-28,332,Phil Taylor,9,Simon Whitlock,6,5,51.12,4
 championship-league,2011,857,2011 Championship League Darts - 8,2011-10-19,68,Dennis Priestley,32,Kevin Painter,6,5,,1
-championship-league,2010,953,2010 Championship League Darts - 1,2010-09-07,332,Phil Taylor,37,Colin Lloyd,6,2,50.07,2
+championship-league,2011,854,2011 Championship League Darts - 5,2011-10-12,34,Mervyn King,9,Simon Whitlock,6,3,45.58,3
+championship-league,2011,853,2011 Championship League Darts - 4,2011-10-11,23,Mark Walsh,34,Mervyn King,6,2,46.69,3
+championship-league,2011,856,2011 Championship League Darts - 7,2011-10-18,20,Steve Beaton,32,Kevin Painter,6,4,47.53,2
+championship-league,2011,855,2011 Championship League Darts - 6,2011-10-13,9,Simon Whitlock,15,Vincent van der voort,6,5,42.61,2
+championship-league,2011,852,2011 Championship League Darts - 3,2011-09-29,5,Paul Nicholson,9,Simon Whitlock,6,4,32.39,1
 championship-league,2010,955,2010 Championship League Darts - 3,2010-09-09,35,Alan Tabern,4,Gary Anderson,6,5,43.96,2
-championship-league,2010,959,2010 Championship League Darts - 7,2010-10-12,30,Andy Smith,892,Jelle Klaasen,6,5,27.06,1
-championship-league,2010,960,2010 Championship League Darts - 8,2010-10-13,28,Wayne Jones,14,Mark Webster,6,2,45.47,1
-championship-league,2010,957,2010 Championship League Darts - 5,2010-09-22,24,Wes Newton,11,Co Stompe,6,1,33.07,1
-championship-league,2010,956,2010 Championship League Darts - 4,2010-09-21,22,James Wade,68,Dennis Priestley,6,5,27.46,1
-championship-league,2010,958,2010 Championship League Darts - 6,2010-09-23,20,Steve Beaton,15,Vincent van der voort,6,3,46.47,1
 championship-league,2010,954,2010 Championship League Darts - 2,2010-09-08,9,Simon Whitlock,4,Gary Anderson,6,2,41.52,1
+championship-league,2010,958,2010 Championship League Darts - 6,2010-09-23,20,Steve Beaton,15,Vincent van der voort,6,3,46.47,1
+championship-league,2010,956,2010 Championship League Darts - 4,2010-09-21,22,James Wade,68,Dennis Priestley,6,5,27.46,2
+championship-league,2010,957,2010 Championship League Darts - 5,2010-09-22,24,Wes Newton,11,Co Stompe,6,1,33.07,1
+championship-league,2010,960,2010 Championship League Darts - 8,2010-10-13,28,Wayne Jones,14,Mark Webster,6,2,45.47,1
+championship-league,2010,959,2010 Championship League Darts - 7,2010-10-12,30,Andy Smith,892,Jelle Klaasen,6,5,27.06,1
+championship-league,2010,953,2010 Championship League Darts - 1,2010-09-07,332,Phil Taylor,37,Colin Lloyd,6,2,50.07,3
+championship-league,2009,948,2009 Championship League Darts - 7,2009-10-20,892,Jelle Klaasen,12,Kirk Shepherd,6,1,25.01,1
+championship-league,2009,944,2009 Championship League Darts - 2,2009-09-16,332,Phil Taylor,23,Mark Walsh,6,0,49.09,2
+championship-league,2009,949,2009 Championship League Darts - 8,2009-10-21,133,Adrian Lewis,19,Michael van Gerwen,6,4,24.75,1
+championship-league,2009,945,2009 Championship League Darts - 3,2009-09-17,34,Mervyn King,15,Vincent van der voort,6,2,43.51,2
+championship-league,2009,947,2009 Championship League Darts - 6,2009-09-24,27,Colin Osborne,892,Jelle Klaasen,6,3,34.27,2
+championship-league,2009,8629,2009 Championship League Darts - 4,2009-09-18,23,Mark Walsh,32,Kevin Painter,6,4,44.62,2
+championship-league,2009,943,2009 Championship League Darts - 1,2009-09-15,22,James Wade,332,Phil Taylor,6,4,26.44,1
+championship-league,2009,946,2009 Championship League Darts - 5,2009-09-23,21,Wayne Mardle,27,Colin Osborne,6,3,,1
 championship-league,2008,975,2008 Championship League Darts - 1,2008-09-02,332,Phil Taylor,37,Colin Lloyd,7,0,48.05,1
 championship-league,2008,981,2008 Championship League Darts - 7,2008-10-21,39,Mark Dudbridge,133,Adrian Lewis,7,4,35.78,1
 championship-league,2008,976,2008 Championship League Darts - 2,2008-09-03,35,Alan Tabern,32,Kevin Painter,7,6,41.94,1
@@ -330,6 +339,7 @@ championship-league-play-offs,2013,1345,2013 Championship League Darts - PLAY OF
 championship-league-play-offs,2012,991,2012 Championship League Darts - PLAY OFFS,2012-11-01,332,Phil Taylor,9,Simon Whitlock,6,4,52.22,3
 championship-league-play-offs,2011,858,2011 Championship League Darts PLAY OFFS,2011-10-20,332,Phil Taylor,5,Paul Nicholson,6,1,51.18,2
 championship-league-play-offs,2010,961,2010 Championship League Darts - PLAY OFFS,2010-10-14,22,James Wade,332,Phil Taylor,6,5,27.52,1
+championship-league-play-offs,2009,950,2009 Championship League Darts Finals,2009-10-22,27,Colin Osborne,332,Phil Taylor,6,4,34.34,1
 championship-league-play-offs,2008,983,2008 Championship League Darts - Play-Offs,2008-10-23,332,Phil Taylor,34,Mervyn King,7,5,48.19,1
 development-tour,2026,10688,2026 Winmau Development Tour 14,2026-06-06,38159,Cam Crabtree,37085,Nathan Potter,5,4,22.71,6
 development-tour,2026,10698,2026 Winmau Development Tour 24,2026-10-04,49046,Kaya Baysal,34625,Jurjen van der Velde,5,3,16.26,1
@@ -394,11 +404,11 @@ development-tour,2024,10301,2024 Winmau Development Tour 12,2024-06-21,33144,Kea
 development-tour,2024,10281,2024 Winmau Development Tour 2,2024-02-23,33144,Keane Barry,33091,Gian van Veen,5,4,21.66,7
 development-tour,2024,10291,2024 Winmau Development Tour 7,2024-05-03,33091,Gian van Veen,32097,Nathan Rafferty,5,1,22.03,9
 development-tour,2024,10284,2024 Winmau Development Tour 5,2024-02-25,33091,Gian van Veen,38454,Dylan Slevin,5,0,21.84,8
-development-tour,2024,10317,2024 Winmau Development Tour 22,2024-10-12,32956,Wessel Nijman,32097,Nathan Rafferty,5,3,24.3,12
-development-tour,2024,10316,2024 Winmau Development Tour 21,2024-10-12,32956,Wessel Nijman,32097,Nathan Rafferty,5,0,24.3,11
+development-tour,2024,10316,2024 Winmau Development Tour 21,2024-10-12,32956,Wessel Nijman,32097,Nathan Rafferty,5,0,24.3,12
+development-tour,2024,10317,2024 Winmau Development Tour 22,2024-10-12,32956,Wessel Nijman,32097,Nathan Rafferty,5,3,24.3,11
 development-tour,2024,10308,2024 Winmau Development Tour 19,2024-07-27,32956,Wessel Nijman,32949,Jack Male,5,2,24.08,10
-development-tour,2024,10306,2024 Winmau Development Tour 17,2024-07-26,32956,Wessel Nijman,34874,Niko Springer,5,3,24.08,9
-development-tour,2024,10305,2024 Winmau Development Tour 16,2024-07-26,32956,Wessel Nijman,36998,Tavis Dudeney,5,4,24.08,8
+development-tour,2024,10305,2024 Winmau Development Tour 16,2024-07-26,32956,Wessel Nijman,36998,Tavis Dudeney,5,4,24.08,9
+development-tour,2024,10306,2024 Winmau Development Tour 17,2024-07-26,32956,Wessel Nijman,34874,Niko Springer,5,3,24.08,8
 development-tour,2024,10302,2024 Winmau Development Tour 13,2024-06-22,32956,Wessel Nijman,34874,Niko Springer,5,2,23.99,7
 development-tour,2024,10292,2024 Winmau Development Tour 8,2024-05-04,32956,Wessel Nijman,34874,Niko Springer,5,4,23.85,6
 development-tour,2024,10303,2024 Winmau Development Tour 14,2024-06-22,32097,Nathan Rafferty,33070,Marvin van Velzen,5,3,24.43,12
@@ -429,8 +439,8 @@ development-tour,2023,10057,2023 Winmau Development Tour 18,2023-07-15,32097,Nat
 development-tour,2023,10046,2023 Winmau Development Tour 11,2023-06-09,32078,Bradley Brooks,33138,Owen Roelofs,5,3,23.3,5
 development-tour,2022,9746,2022 Winmau Development Tour 1,2022-02-18,32078,Bradley Brooks,33489,Christopher Holt,5,1,22,4
 development-tour,2022,9876,2022 Winmau Development Tour 21,2022-10-07,38552,Josh Rock,32107,Rusty-Jake Rodriguez,5,2,21.48,5
-development-tour,2022,9871,2022 Winmau Development Tour 16,2022-08-19,38552,Josh Rock,36863,Dylan Dowling,5,0,21.35,4
-development-tour,2022,9872,2022 Winmau Development Tour 17,2022-08-19,38552,Josh Rock,31640,Nathan Girvan,5,0,21.35,3
+development-tour,2022,9872,2022 Winmau Development Tour 17,2022-08-19,38552,Josh Rock,31640,Nathan Girvan,5,0,21.35,4
+development-tour,2022,9871,2022 Winmau Development Tour 16,2022-08-19,38552,Josh Rock,36863,Dylan Dowling,5,0,21.35,3
 development-tour,2022,9750,2022 Winmau Development Tour 5,2022-02-20,38552,Josh Rock,31640,Nathan Girvan,5,3,20.86,2
 development-tour,2022,9748,2022 Winmau Development Tour 3,2022-02-19,38552,Josh Rock,33013,Lewy Williams,5,4,20.85,1
 development-tour,2022,9845,2022 Winmau Development Tour 8,2022-05-07,38133,Conor Heneghan,35916,Jitse Van der Wal,5,1,23.6,1
@@ -458,8 +468,8 @@ development-tour,2021,9674,2021 UK Development Tour 12,2021-10-31,32078,Bradley 
 development-tour,2021,9655,2021 UK Development Tour 5,2021-08-22,32097,Nathan Rafferty,32967,Daniel Perry,5,0,21.6,3
 development-tour,2021,9673,2021 UK Development Tour 11,2021-10-31,32097,Nathan Rafferty,31030,Ted Evetts,5,4,21.79,4
 development-tour,2021,9646,2021 European Development Tour 2,2021-08-20,32107,Rusty-Jake Rodriguez,37545,Jeroen Mioch,5,3,20.65,2
-development-tour,2021,9649,2021 European Development Tour 5,2021-08-22,32107,Rusty-Jake Rodriguez,33014,Niels Zonneveld,5,0,20.66,3
-development-tour,2021,9650,2021 European Development Tour 6,2021-08-22,32107,Rusty-Jake Rodriguez,34874,Niko Springer,5,1,20.66,4
+development-tour,2021,9650,2021 European Development Tour 6,2021-08-22,32107,Rusty-Jake Rodriguez,34874,Niko Springer,5,1,20.66,3
+development-tour,2021,9649,2021 European Development Tour 5,2021-08-22,32107,Rusty-Jake Rodriguez,33014,Niels Zonneveld,5,0,20.66,4
 development-tour,2021,9675,2021 European Development Tour 7,2021-11-05,32107,Rusty-Jake Rodriguez,38354,Fabian Schmutzler,5,3,20.87,5
 development-tour,2021,9677,2021 European Development Tour 9,2021-11-06,32107,Rusty-Jake Rodriguez,34874,Niko Springer,5,1,20.87,6
 development-tour,2021,9680,2021 European Development Tour 12,2021-11-07,32563,Nico Kurz,33043,Dominik Gruellich,5,1,24.77,1
@@ -475,16 +485,16 @@ development-tour,2021,9653,2021 UK Development Tour 3,2021-08-21,34992,Dom Taylo
 development-tour,2021,9676,2021 European Development Tour 8,2021-11-05,36287,Sebastian Bialecki,32505,Geert Nentjes,5,4,17.92,1
 development-tour,2021,9678,2021 European Development Tour 10,2021-11-06,38354,Fabian Schmutzler,36544,Marcel Gerdon,5,2,16.05,1
 development-tour,2021,9679,2021 European Development Tour 11,2021-11-07,38354,Fabian Schmutzler,35168,Adam Gawlas,5,2,16.05,2
+development-tour,2020,9371,2020 Unicorn Development Tour 7,2020-09-26,31030,Ted Evetts,32089,Joe Davis,5,3,23.15,13
+development-tour,2020,9365,2020 Unicorn Development Tour 1,2020-02-29,31045,Berry van Peer,11902,Martin Schindler,5,1,23.52,4
 development-tour,2020,9367,2020 Unicorn Development Tour 3,2020-03-01,31034,Ryan Meikle,32563,Nico Kurz,5,3,23.55,6
 development-tour,2020,9366,2020 Unicorn Development Tour 2,2020-02-29,31034,Ryan Meikle,33014,Niels Zonneveld,5,3,23.55,5
 development-tour,2020,9370,2020 Unicorn Development Tour 6,2020-09-25,35266,Damian Mol,32933,Keelan Kay,5,3,22.34,1
 development-tour,2020,9373,2020 Unicorn Development Tour 9,2020-09-27,33144,Keane Barry,31034,Ryan Meikle,5,4,18.26,3
 development-tour,2020,9372,2020 Unicorn Development Tour 8,2020-09-26,33144,Keane Barry,31034,Ryan Meikle,5,3,18.26,2
 development-tour,2020,9368,2020 Unicorn Development Tour 4,2020-03-01,32956,Wessel Nijman,11902,Martin Schindler,5,3,19.68,2
-development-tour,2020,9371,2020 Unicorn Development Tour 7,2020-09-26,31030,Ted Evetts,32089,Joe Davis,5,3,23.15,13
 development-tour,2020,9369,2020 Unicorn Development Tour 5,2020-09-25,32895,Kevin Doets,33144,Keane Barry,5,4,22.39,1
 development-tour,2020,9374,2020 Unicorn Development Tour 10,2020-09-27,32079,Callan Rydz,37069,Lok Yin Lee,5,1,22.24,2
-development-tour,2020,9365,2020 Unicorn Development Tour 1,2020-02-29,31045,Berry van Peer,11902,Martin Schindler,5,1,23.52,4
 development-tour,2019,9142,2019 Unicorn Development Tour 6,2019-04-20,31162,Corey Cadby,32102,Luke Humphries,5,3,24.09,2
 development-tour,2019,9144,2019 Unicorn Development Tour 7,2019-04-21,31034,Ryan Meikle,31046,Andrew Davidson,5,2,22.69,4
 development-tour,2019,9041,2019 Unicorn Development Tour 3,2019-03-10,31034,Ryan Meikle,32087,Greg Ritchie,5,2,22.57,3
@@ -522,8 +532,8 @@ development-tour,2018,9013,2018 Development Tour - 20,2018-11-04,31030,Ted Evett
 development-tour,2018,9005,2018 Development Tour - 12,2018-06-10,31030,Ted Evetts,34245,Dimitri Van den Bergh,5,2,20.85,3
 development-tour,2018,9001,2018 Development Tour - 8,2018-05-27,31030,Ted Evetts,32505,Geert Nentjes,5,2,20.81,2
 development-tour,2018,8999,2018 Development Tour - 6,2018-05-26,30998,Kenny Neyens,32475,Jarred Cole,5,2,23.36,3
-development-tour,2018,9003,2018 Development Tour - 10,2018-06-09,11902,Martin Schindler,32482,George Gardner,5,1,21.81,3
-development-tour,2018,9002,2018 Development Tour - 9,2018-06-09,11902,Martin Schindler,34245,Dimitri Van den Bergh,5,0,21.81,2
+development-tour,2018,9002,2018 Development Tour - 9,2018-06-09,11902,Martin Schindler,34245,Dimitri Van den Bergh,5,0,21.81,3
+development-tour,2018,9003,2018 Development Tour - 10,2018-06-09,11902,Martin Schindler,32482,George Gardner,5,1,21.81,2
 development-tour,2018,8998,2018 Development Tour - 5,2018-05-26,10978,Rowby-John Rodriguez,667,George Killington,5,0,24.16,3
 development-tour,2018,9007,2018 Development Tour - 14,2018-09-22,667,George Killington,32473,Christian Bunse,5,3,22.33,1
 development-tour,2017,9054,2017 Development Tour - 11,2017-05-28,668,Jeffrey De Zwaan,46,Adam Smith-Neale,5,2,21.17,1
@@ -547,13 +557,12 @@ development-tour,2017,9058,2017 Development Tour - 15,2017-09-17,11902,Martin Sc
 development-tour,2017,9062,2017 Development Tour - 19,2017-11-05,10978,Rowby-John Rodriguez,32102,Luke Humphries,5,4,23.61,2
 development-tour,2017,9051,2017 Development Tour - 8,2017-03-19,1282,Steve Lennon,31030,Ted Evetts,5,3,23.31,2
 development-tour,2016,9072,2016 Development Tour - 8,2016-04-24,11831,Dean Reynolds,10978,Rowby-John Rodriguez,4,3,23.76,2
-development-tour,2016,9066,2016 Development Tour - 2,2016-03-26,1282,Steve Lennon,11801,Kurt Parry,4,2,22.33,1
 development-tour,2016,9070,2016 Development Tour - 6,2016-04-23,11823,Ross Twell,45,Adam Hunt,4,2,23.8,1
 development-tour,2016,9074,2016 Development Tour - 10,2016-05-14,11823,Ross Twell,470,Jimmy Hendriks,4,2,23.86,2
 development-tour,2016,9076,2016 Development Tour - 12,2016-05-15,11823,Ross Twell,32102,Luke Humphries,4,3,23.86,3
-development-tour,2016,9073,2016 Development Tour - 9,2016-05-14,11831,Dean Reynolds,32939,Bradley Kirk,4,3,23.81,3
 development-tour,2016,9068,2016 Development Tour - 4,2016-03-27,45,Adam Hunt,11831,Dean Reynolds,4,2,22.6,2
 development-tour,2016,9075,2016 Development Tour - 11,2016-05-15,302,Aden Kirk,741,Keegan Brown,4,3,24.2,2
+development-tour,2016,9069,2016 Development Tour - 5,2016-04-23,585,Max Hopp,1282,Steve Lennon,4,2,19.67,1
 development-tour,2016,9067,2016 Development Tour - 3,2016-03-27,39188,Josh Payne,10978,Rowby-John Rodriguez,4,1,22.29,1
 development-tour,2016,9078,2016 Development Tour - 14,2016-09-03,34245,Dimitri Van den Bergh,1282,Steve Lennon,4,2,22.16,3
 development-tour,2016,9065,2016 Development Tour - 1,2016-03-26,32045,Callum Loose,10978,Rowby-John Rodriguez,4,0,19.1,1
@@ -564,16 +573,16 @@ development-tour,2016,9081,2016 Development Tour - 17,2016-10-15,11831,Dean Reyn
 development-tour,2016,9079,2016 Development Tour - 15,2016-09-04,11831,Dean Reynolds,686,John De Kruijf,4,3,24.12,6
 development-tour,2016,9080,2016 Development Tour - 16,2016-09-04,11831,Dean Reynolds,302,Aden Kirk,4,1,24.12,5
 development-tour,2016,9077,2016 Development Tour - 13,2016-09-03,11831,Dean Reynolds,32796,Aaron Dyer,4,2,24.12,4
-development-tour,2016,9069,2016 Development Tour - 5,2016-04-23,585,Max Hopp,1282,Steve Lennon,4,2,19.67,1
+development-tour,2016,9073,2016 Development Tour - 9,2016-05-14,11831,Dean Reynolds,32939,Bradley Kirk,4,3,23.81,3
+development-tour,2016,9066,2016 Development Tour - 2,2016-03-26,1282,Steve Lennon,11801,Kurt Parry,4,2,22.33,1
+development-tour,2015,9091,2015 Development Tour 8,2015-06-28,34245,Dimitri Van den Bergh,11829,Rhys Griffin,4,2,20.97,1
+development-tour,2015,9099,2015 Development Tour 16,2015-10-18,32939,Bradley Kirk,39188,Josh Payne,4,3,,2
+development-tour,2015,9096,2015 Development Tour 13,2015-10-17,32939,Bradley Kirk,11821,Nathan Aspinall,4,2,,1
 development-tour,2015,9092,2015 Development Tour 9,2015-09-12,241,Jamie Lewis,32939,Bradley Kirk,4,2,23.84,3
 development-tour,2015,9086,2015 Development Tour 3,2015-04-26,302,Aden Kirk,211,Benito van de Pas,4,1,23.15,1
 development-tour,2015,9087,2015 Development Tour 4,2015-04-26,31045,Berry van Peer,31014,Harry Ward,4,0,18.67,2
-development-tour,2015,9095,2015 Development Tour 12,2015-09-13,32796,Aaron Dyer,119,Shaun Griffiths,4,1,,1
 development-tour,2015,9093,2015 Development Tour 10,2015-09-12,34245,Dimitri Van den Bergh,39188,Josh Payne,4,2,21.18,2
-development-tour,2015,9091,2015 Development Tour 8,2015-06-28,34245,Dimitri Van den Bergh,11829,Rhys Griffin,4,2,20.97,1
-development-tour,2015,9099,2015 Development Tour 16,2015-10-18,32939,Bradley Kirk,39188,Josh Payne,4,3,,2
-development-tour,2015,9084,2015 Development Tour 1,2015-04-25,10978,Rowby-John Rodriguez,241,Jamie Lewis,4,1,21.08,1
-development-tour,2015,9096,2015 Development Tour 13,2015-10-17,32939,Bradley Kirk,11821,Nathan Aspinall,4,2,,1
+development-tour,2015,9095,2015 Development Tour 12,2015-09-13,32796,Aaron Dyer,119,Shaun Griffiths,4,1,,1
 development-tour,2015,9085,2015 Development Tour 2,2015-04-25,31045,Berry van Peer,30867,Scott Dale,4,0,18.67,1
 development-tour,2015,9097,2015 Development Tour 14,2015-10-17,31016,Sven Groen,570,Nick Kenny,4,2,20.38,1
 development-tour,2015,9094,2015 Development Tour 11,2015-09-13,30829,Mike De Decker,11821,Nathan Aspinall,4,2,19.75,2
@@ -581,23 +590,24 @@ development-tour,2015,9088,2015 Development Tour 5,2015-06-27,30829,Mike De Deck
 development-tour,2015,9098,2015 Development Tour 15,2015-10-18,11831,Dean Reynolds,30829,Mike De Decker,4,2,23.24,1
 development-tour,2015,9090,2015 Development Tour 7,2015-06-28,11821,Nathan Aspinall,211,Benito van de Pas,4,2,23.95,1
 development-tour,2015,9089,2015 Development Tour 6,2015-06-27,211,Benito van de Pas,32939,Bradley Kirk,4,2,22.44,1
+development-tour,2015,9084,2015 Development Tour 1,2015-04-25,10978,Rowby-John Rodriguez,241,Jamie Lewis,4,1,21.08,1
 development-tour,2012,9105,2012 PDC Youth Tour - 3,2012-04-22,55,Arron Monk,104,Michael Smith,4,0,22.02,2
 development-tour,2012,9103,2012 PDC Youth Tour - 1,2012-04-21,55,Arron Monk,172,James Hubbard,4,0,22.02,1
 development-tour,2012,9109,2012 PDC Youth Tour - 7,2012-06-02,46,Adam Smith-Neale,39188,Josh Payne,4,2,18.59,1
-development-tour,2012,9117,2012 PDC Youth Tour - 18,2012-09-30,104,Michael Smith,39188,Josh Payne,4,2,22.03,5
-development-tour,2012,9119,2012 PDC Youth Tour - 20,2012-11-04,55,Arron Monk,34135,Matthew Dennant,4,0,22.56,6
 development-tour,2012,9113,2012 PDC Youth Tour - 10,2012-07-14,11413,Sam Hamilton,115,Reece Robinson,4,3,,1
+development-tour,2012,9110,2012 PDC Youth Tour - 8,2012-06-02,58,Chris Aubrey,241,Jamie Lewis,4,3,20.46,1
 development-tour,2012,9116,2012 PDC Youth Tour - 17,2012-09-29,741,Keegan Brown,667,George Killington,4,1,19.9,1
 development-tour,2012,9121,2012 PDC Youth Tour - 14,2012-08-04,295,Jamie Landon,686,John De Kruijf,4,3,20.81,1
 development-tour,2012,9120,2012 PDC Youth Tour - 13,2012-08-04,241,Jamie Lewis,104,Michael Smith,4,0,20.74,2
 development-tour,2012,9111,2012 PDC Youth Tour - 9,2012-06-03,241,Jamie Lewis,55,Arron Monk,4,3,20.57,1
 development-tour,2012,9114,2012 PDC Youth Tour - 12,2012-07-15,172,James Hubbard,215,Sam Hill,4,0,19.98,2
 development-tour,2012,9106,2012 PDC Youth Tour - 4,2012-05-19,172,James Hubbard,1443,Ben Songhurst,4,1,19.82,1
+development-tour,2012,9117,2012 PDC Youth Tour - 18,2012-09-30,104,Michael Smith,39188,Josh Payne,4,2,22.03,5
 development-tour,2012,9115,2012 PDC Youth Tour - 16,2012-09-29,104,Michael Smith,271,Ricky Evans,4,1,22.03,4
 development-tour,2012,9122,2012 PDC Youth Tour - 15,2012-08-05,104,Michael Smith,664,Lee Whitworth,4,0,21.88,3
 development-tour,2012,9107,2012 PDC Youth Tour - 5,2012-05-19,104,Michael Smith,295,Jamie Landon,4,1,21.67,2
 development-tour,2012,9104,2012 PDC Youth Tour - 2,2012-04-21,104,Michael Smith,577,Daniel King-Morris,4,2,21.59,1
-development-tour,2012,9110,2012 PDC Youth Tour - 8,2012-06-02,58,Chris Aubrey,241,Jamie Lewis,4,3,20.46,1
+development-tour,2012,9119,2012 PDC Youth Tour - 20,2012-11-04,55,Arron Monk,34135,Matthew Dennant,4,0,22.56,6
 development-tour,2012,9118,2012 PDC Youth Tour - 19,2012-11-03,55,Arron Monk,58,Chris Aubrey,4,1,22.55,5
 development-tour,2012,9112,2012 PDC Youth Tour - 11,2012-07-14,55,Arron Monk,1387,Samuel Head,4,2,22.25,4
 development-tour,2012,9108,2012 PDC Youth Tour - 6,2012-05-20,55,Arron Monk,33565,Liam Showell,4,2,22.1,3
@@ -607,15 +617,15 @@ development-tour,2011,9427,2011 Development Tour 11,2011-09-03,19,Michael van Ge
 development-tour,2011,9430,2011 Development Tour 14,2011-10-15,19,Michael van Gerwen,81,Joe Cullen,4,2,22.47,4
 development-tour,2011,9418,2011 Development Tour 1,2011-02-19,45,Adam Hunt,312,Josh Jones,4,2,17.5,1
 development-tour,2011,9423,2011 Development Tour 7,2011-05-14,81,Joe Cullen,186,Paul Barham,4,2,21.83,1
-development-tour,2011,9426,2011 Development Tour 10,2011-06-18,81,Joe Cullen,269,Gino Vos,4,2,21.93,2
-development-tour,2011,9425,2011 Development Tour 9,2011-06-11,115,Reece Robinson,119,Shaun Griffiths,4,0,19.07,1
+development-tour,2011,9429,2011 Development Tour 13,2011-10-01,81,Joe Cullen,104,Michael Smith,4,3,22.22,3
 development-tour,2011,9421,2011 Development Tour 5,2011-04-16,271,Ricky Evans,253,David Coyne,4,1,20.71,1
 development-tour,2011,9419,2011 Development Tour 3,2011-03-12,260,Ryan Harrington,303,Steve Haggerty,4,2,20.56,1
 development-tour,2011,9431,2011 Development Tour 15,2011-10-22,186,Paul Barham,246,Dirk van Duijvenbode,4,1,22.48,3
 development-tour,2011,9428,2011 Development Tour 12,2011-09-24,186,Paul Barham,384,Willem Mandigers,4,3,22.4,2
 development-tour,2011,9420,2011 Development Tour 4,2011-03-26,186,Paul Barham,58,Chris Aubrey,4,2,21.91,1
 development-tour,2011,9417,2011 Development Tour 2,2011-02-26,119,Shaun Griffiths,104,Michael Smith,4,2,19.26,1
-development-tour,2011,9429,2011 Development Tour 13,2011-10-01,81,Joe Cullen,104,Michael Smith,4,3,22.22,3
+development-tour,2011,9425,2011 Development Tour 9,2011-06-11,115,Reece Robinson,119,Shaun Griffiths,4,0,19.07,1
+development-tour,2011,9426,2011 Development Tour 10,2011-06-18,81,Joe Cullen,269,Gino Vos,4,2,21.93,2
 european-championship,2026,10870,2026 European Championship,2026-10-25,754,Ross Smith,11902,Martin Schindler,11,8,37.78,2
 european-championship,2025,10635,2025 European Championship,2025-10-26,33091,Gian van Veen,32102,Luke Humphries,11,10,23.51,1
 european-championship,2024,10264,2024 European Championship,2024-10-27,31028,Ritchie Edhouse,30844,Jermaine Wattimena,11,3,41.52,1
@@ -631,8 +641,9 @@ european-championship,2015,8109,2015 European Championship,2015-11-01,19,Michael
 european-championship,2014,1460,2014 European Championship,2014-10-26,19,Michael van Gerwen,25,Terry Jenkins,11,4,25.5,1
 european-championship,2013,1229,2013 European Championship,2013-07-07,133,Adrian Lewis,9,Simon Whitlock,11,6,28.46,1
 european-championship,2012,919,2012 European Championship,2012-09-23,9,Simon Whitlock,24,Wes Newton,11,5,43.56,1
-european-championship,2011,815,2011 European Championship,2011-07-31,332,Phil Taylor,133,Adrian Lewis,11,8,50.96,3
-european-championship,2010,132,2010 European Championship,2010-08-01,332,Phil Taylor,28,Wayne Jones,11,1,49.97,2
+european-championship,2011,815,2011 European Championship,2011-07-31,332,Phil Taylor,133,Adrian Lewis,11,8,50.96,4
+european-championship,2010,132,2010 European Championship,2010-08-01,332,Phil Taylor,28,Wayne Jones,11,1,49.97,3
+european-championship,2009,490,2009 European Championship,2009-11-01,332,Phil Taylor,20,Steve Beaton,11,3,49.22,2
 european-championship,2008,439,2008 European Championship,2008-11-02,332,Phil Taylor,133,Adrian Lewis,11,5,48.22,1
 european-tour,2026,10822,2026 ET13 - Flanders Darts Trophy,2026-09-13,22,James Wade,754,Ross Smith,8,4,43.44,3
 european-tour,2026,10813,2026 ET4 - German Darts Grand Prix,2026-04-06,11821,Nathan Aspinall,31356,Danny Noppert,8,5,34.73,4
@@ -742,21 +753,20 @@ european-tour,2017,8702,2017 European Tour 3 - German Darts Open,2017-04-23,139,
 european-tour,2017,8692,2017 European Tour 1 - German Darts Championship,2017-03-26,139,Peter Wright,19,Michael van Gerwen,6,3,47.04,2
 european-tour,2017,8704,2017 European Tour 5 - Gibraltar Darts Trophy,2017-05-14,104,Michael Smith,146,Mensur Suljovic,6,4,26.65,4
 european-tour,2017,8769,2017 European Tour 12 - European Darts Trophy,2017-10-15,19,Michael van Gerwen,31041,Rob Cross,6,4,28.47,20
-european-tour,2017,8762,2017 European Tour 9 - Dutch Darts Masters,2017-09-03,19,Michael van Gerwen,20,Steve Beaton,6,1,28.36,18
+european-tour,2017,8763,2017 European Tour 10 - German Darts Grand Prix,2017-09-10,19,Michael van Gerwen,31041,Rob Cross,6,3,28.38,19
 european-tour,2017,8755,2017 European Tour 7 - Austrian Darts Open,2017-06-25,19,Michael van Gerwen,104,Michael Smith,6,5,28.17,17
 european-tour,2017,8752,2017 European Tour 6 - European Darts Matchplay,2017-06-11,19,Michael van Gerwen,146,Mensur Suljovic,6,3,28.13,16
-european-tour,2017,8763,2017 European Tour 10 - German Darts Grand Prix,2017-09-10,19,Michael van Gerwen,31041,Rob Cross,6,3,28.38,19
-european-tour,2016,8253,2016 European Tour 6 - European Darts Open,2016-07-31,19,Michael van Gerwen,139,Peter Wright,6,5,27.27,12
+european-tour,2017,8762,2017 European Tour 9 - Dutch Darts Masters,2017-09-03,19,Michael van Gerwen,20,Steve Beaton,6,1,28.36,18
+european-tour,2016,8256,2016 European Tour 8 - European Darts Trophy,2016-09-11,19,Michael van Gerwen,146,Mensur Suljovic,6,5,27.38,13
 european-tour,2016,8259,2016 European Tour 10 - German Darts Championship,2016-10-16,30836,Alan Norris,892,Jelle Klaasen,6,5,44.65,1
 european-tour,2016,8251,2016 European Tour 5 - Austrian Darts Open,2016-06-12,332,Phil Taylor,104,Michael Smith,6,4,55.83,5
 european-tour,2016,8255,2016 European Tour 7 - International Darts Open,2016-09-04,146,Mensur Suljovic,156,Kim Huybrechts,6,5,44.5,1
-european-tour,2016,8257,2016 European Tour 9 - European Darts Grand Prix,2016-09-18,19,Michael van Gerwen,139,Peter Wright,6,2,27.4,14
-european-tour,2016,8256,2016 European Tour 8 - European Darts Trophy,2016-09-11,19,Michael van Gerwen,146,Mensur Suljovic,6,5,27.38,13
+european-tour,2016,8248,2016 European Tour 4 - European Darts Matchplay,2016-05-15,22,James Wade,142,Dave Chisnall,6,5,33.11,2
+european-tour,2016,8253,2016 European Tour 6 - European Darts Open,2016-07-31,19,Michael van Gerwen,139,Peter Wright,6,5,27.27,12
 european-tour,2016,8247,2016 European Tour 3 - Gibraltar Darts Trophy,2016-05-08,19,Michael van Gerwen,142,Dave Chisnall,6,2,27.04,11
 european-tour,2016,8295,2016 European Tour 2 - German Darts Masters,2016-03-28,19,Michael van Gerwen,139,Peter Wright,6,4,26.92,10
 european-tour,2016,8239,2016 European Tour 1 - Dutch Darts Masters,2016-02-14,19,Michael van Gerwen,2554,Daryl Gurney,6,2,26.81,9
-european-tour,2016,8248,2016 European Tour 4 - European Darts Matchplay,2016-05-15,22,James Wade,142,Dave Chisnall,6,5,33.11,2
-european-tour,2015,8028,2015 European Tour 1 - German Darts Championship,2015-02-15,19,Michael van Gerwen,4,Gary Anderson,6,2,25.81,4
+european-tour,2016,8257,2016 European Tour 9 - European Darts Grand Prix,2016-09-18,19,Michael van Gerwen,139,Peter Wright,6,2,27.4,14
 european-tour,2015,8092,2015 European Tour 6 - European Darts Open,2015-07-12,13,Robert Thornton,156,Kim Huybrechts,6,2,47.99,1
 european-tour,2015,8108,2015 European Tour 9 - European Darts Grand Prix,2015-10-18,156,Kim Huybrechts,139,Peter Wright,6,5,29.92,2
 european-tour,2015,8097,2015 European Tour 7 - European Darts Trophy,2015-09-13,104,Michael Smith,19,Michael van Gerwen,6,2,24.99,3
@@ -765,6 +775,8 @@ european-tour,2015,8149,2015 European Tour 8 - European Darts Matchplay,2015-09-
 european-tour,2015,8079,2015 European Tour 4 - Dutch Darts Masters,2015-06-07,19,Michael van Gerwen,137,Justin Pipe,6,0,26.12,7
 european-tour,2015,8057,2015 European Tour 3 - German Darts Masters,2015-04-06,19,Michael van Gerwen,83,John Henderson,6,5,25.95,6
 european-tour,2015,8052,2015 European Tour 2 - Gibraltar Darts Trophy,2015-03-22,19,Michael van Gerwen,25,Terry Jenkins,6,3,25.91,5
+european-tour,2015,8028,2015 European Tour 1 - German Darts Championship,2015-02-15,19,Michael van Gerwen,4,Gary Anderson,6,2,25.81,4
+european-tour,2014,1496,2014 European Tour 1 - German Darts Championship,2014-02-02,4,Gary Anderson,137,Justin Pipe,6,5,43.12,1
 european-tour,2014,1478,2014 European Tour 3 - German Darts Masters,2014-04-21,332,Phil Taylor,19,Michael van Gerwen,6,4,53.69,4
 european-tour,2014,1497,2014 European Tour 6 - European Darts Open,2014-07-13,139,Peter Wright,9,Simon Whitlock,6,2,44.34,1
 european-tour,2014,1452,2014 European Tour 8 - European Darts Trophy,2014-09-21,104,Michael Smith,19,Michael van Gerwen,6,5,24.01,1
@@ -772,20 +784,19 @@ european-tour,2014,1449,2014 European Tour 7 - European Darts Grand Prix,2014-09
 european-tour,2014,1480,2014 European Tour 5 - Gibraltar Darts Trophy,2014-06-29,22,James Wade,20,Steve Beaton,6,4,31.23,1
 european-tour,2014,1477,2014 European Tour 2 - Dutch Darts Masters,2014-02-16,19,Michael van Gerwen,34,Mervyn King,6,4,24.81,3
 european-tour,2014,1479,2014 European Tour 4 - Austrian Darts Open,2014-06-22,15,Vincent van der voort,10,Jamie Caven,6,5,38.51,1
-european-tour,2014,1496,2014 European Tour 1 - German Darts Championship,2014-02-02,4,Gary Anderson,137,Justin Pipe,6,5,43.12,1
-european-tour,2013,1153,2013 European Tour 3 - European Darts Open,2013-05-19,19,Michael van Gerwen,9,Simon Whitlock,6,2,24.07,1
+european-tour,2013,1156,2013 European Tour 4 - Austrian Darts Open,2013-06-02,19,Michael van Gerwen,34,Mervyn King,6,3,24.1,2
 european-tour,2013,1365,2013 European Tour 8 - Dutch Darts Masters,2013-10-27,156,Kim Huybrechts,136,Brendan Dolan,6,3,27.95,1
+european-tour,2013,1176,2013 European Tour 5 - Gibraltar Darts Trophy,2013-06-30,332,Phil Taylor,241,Jamie Lewis,6,1,52.88,3
 european-tour,2013,1274,2013 European Tour 6 - German Darts Championship,2013-09-08,142,Dave Chisnall,139,Peter Wright,6,2,32.99,1
 european-tour,2013,1131,2013 European Tour 1 - UK Masters,2013-03-10,36,John Part,724,Stuart Kellett,6,4,46.7,1
 european-tour,2013,1145,2013 European Tour 2 - European Darts Trophy,2013-04-01,24,Wes Newton,5,Paul Nicholson,6,5,35.59,1
 european-tour,2013,1284,2013 European Tour 7 - German Darts Masters,2013-09-22,20,Steve Beaton,34,Mervyn King,6,5,49.46,1
-european-tour,2013,1156,2013 European Tour 4 - Austrian Darts Open,2013-06-02,19,Michael van Gerwen,34,Mervyn King,6,3,24.1,2
-european-tour,2013,1176,2013 European Tour 5 - Gibraltar Darts Trophy,2013-06-30,332,Phil Taylor,241,Jamie Lewis,6,1,52.88,3
+european-tour,2013,1153,2013 European Tour 3 - European Darts Open,2013-05-19,19,Michael van Gerwen,9,Simon Whitlock,6,2,24.07,1
+european-tour,2012,859,2012 European Tour 4 - German Darts Masters,2012-09-09,133,Adrian Lewis,76,Ian White,6,3,27.63,1
+european-tour,2012,8324,2012 European Tour 1 - Austrian Open,2012-04-29,137,Justin Pipe,22,James Wade,6,3,40.47,1
+european-tour,2012,816,2012 European Tour 3 - European Darts Open,2012-07-08,317,Raymond van Barneveld,142,Dave Chisnall,6,4,45.22,1
 european-tour,2012,743,2012 European Tour 2 - German Darts Championship,2012-06-24,332,Phil Taylor,142,Dave Chisnall,6,2,51.86,2
 european-tour,2012,942,2012 European Tour 5 - Dutch Darts Masters,2012-10-28,9,Simon Whitlock,5,Paul Nicholson,6,1,43.66,1
-european-tour,2012,859,2012 European Tour 4 - German Darts Masters,2012-09-09,133,Adrian Lewis,76,Ian White,6,3,27.63,1
-european-tour,2012,816,2012 European Tour 3 - European Darts Open,2012-07-08,317,Raymond van Barneveld,142,Dave Chisnall,6,4,45.22,1
-european-tour,2012,8324,2012 European Tour 1 - Austrian Open,2012-04-29,137,Justin Pipe,22,James Wade,6,3,40.47,1
 european-tour,2008,442,2008 German Darts Championship,2008-11-30,11,Co Stompe,332,Phil Taylor,4,2,46.22,1
 european-tour,2007,397,2007 German Darts Championship,2007-12-02,332,Phil Taylor,29,Denis Ovens,4,1,47.3,1
 german-super-league,2024,10392,2024 German Super League,2024-11-08,32602,Kai Gotthardt,41158,Paul Krohne,8,7,29.33,1
@@ -802,42 +813,45 @@ grand-slam,2018,8853,2018 Grand Slam of Darts,2018-11-18,11788,Gerwyn Price,4,Ga
 grand-slam,2017,8773,2017 Grand Slam of Darts,2017-11-19,19,Michael van Gerwen,139,Peter Wright,16,12,28.57,3
 grand-slam,2016,8261,2016 Grand Slam of Darts,2016-11-20,19,Michael van Gerwen,22,James Wade,16,8,27.57,2
 grand-slam,2015,8116,2015 Grand Slam of Darts,2015-11-15,19,Michael van Gerwen,332,Phil Taylor,16,13,26.56,1
-grand-slam,2014,1467,2014 Grand Slam of Darts,2014-11-16,332,Phil Taylor,142,Dave Chisnall,16,13,54.26,5
-grand-slam,2013,1367,2013 Grand Slam of Darts,2013-11-17,332,Phil Taylor,13,Robert Thornton,16,6,53.26,4
+grand-slam,2014,1467,2014 Grand Slam of Darts,2014-11-16,332,Phil Taylor,142,Dave Chisnall,16,13,54.26,6
+grand-slam,2013,1367,2013 Grand Slam of Darts,2013-11-17,332,Phil Taylor,13,Robert Thornton,16,6,53.26,5
 grand-slam,2012,996,2012 Grand Slam of Darts,2012-11-18,317,Raymond van Barneveld,19,Michael van Gerwen,16,14,45.58,1
-grand-slam,2011,814,2011 Grand Slam of Darts,2011-11-20,332,Phil Taylor,4,Gary Anderson,16,4,51.27,3
+grand-slam,2011,814,2011 Grand Slam of Darts,2011-11-20,332,Phil Taylor,4,Gary Anderson,16,4,51.27,4
 grand-slam,2010,44,2010 Grand Slam of Darts,2010-11-21,135,Scott Waites,22,James Wade,16,12,33.76,1
+grand-slam,2009,866,2009 Grand Slam of Darts,2009-11-22,332,Phil Taylor,135,Scott Waites,16,2,49.28,3
 grand-slam,2008,1000,2008 Grand Slam of Darts,2008-11-23,332,Phil Taylor,25,Terry Jenkins,18,9,48.28,2
 grand-slam,2007,1159,2007 Grand Slam of Darts,2007-11-25,332,Phil Taylor,33,Andy Hamilton,18,11,47.28,1
 invitational-masters,2012,8325,2012 Oceanic Masters,2012-10-28,11122,Kyle Anderson,11582,Clinton Bridge,8,3,25.12,1
 invitational-masters,2012,1113,2012 Irish Masters,2012-10-19,4,Gary Anderson,27,Colin Osborne,6,1,41.83,1
-invitational-masters,2011,823,2011 RTL7 Masters,2011-03-21,332,Phil Taylor,317,Raymond van Barneveld,8,3,50.6,5
+invitational-masters,2011,823,2011 RTL7 Masters,2011-03-21,332,Phil Taylor,317,Raymond van Barneveld,8,3,50.6,6
 invitational-masters,2010,962,2010 Irish Masters,2010-10-16,9,Simon Whitlock,332,Phil Taylor,6,4,41.62,3
 invitational-masters,2010,952,2010 Oceanic Masters,2010-08-15,9,Simon Whitlock,180,Shane Tichowitsch,6,5,41.45,2
-invitational-masters,2008,973,2008 South African Masters,2008-09-28,332,Phil Taylor,36,John Part,5,2,48.13,4
+invitational-masters,2009,879,2009 South African Masters,2009-09-27,332,Phil Taylor,22,James Wade,6,4,49.12,5
+invitational-masters,2009,8418,2009 Oceanic Masters,2009-10-24,171,Warren Parry,181,Preston Ridd,7,1,45.79,2
+invitational-masters,2008,985,2008 Oceanic Masters,2008-10-26,1802,Russell Stewart,396,Brian Roach,8,4,,2
 invitational-masters,2008,986,2008 Gleneagle Irish Masters,2008-11-01,19,Michael van Gerwen,89,Kevin McDine,6,5,19.52,1
 invitational-masters,2008,969,2008 London Masters,2008-04-16,332,Phil Taylor,22,James Wade,7,4,47.67,3
-invitational-masters,2008,985,2008 Oceanic Masters,2008-10-26,1802,Russell Stewart,396,Brian Roach,8,4,,2
+invitational-masters,2008,973,2008 South African Masters,2008-09-28,332,Phil Taylor,36,John Part,5,2,48.13,4
+invitational-masters,2006,10388,2006 Primus Masters,2006-11-26,182,Jan Van Der Rassel,307,Braulio Roncero,3,1,,1
 invitational-masters,2006,8334,2006 Oceanic Masters,2006-11-12,647,Mitchell Clegg,2200,John Sinclair,7,3,,1
 invitational-masters,2006,8490,2006 Irish Masters,2006-02-19,37,Colin Lloyd,68,Dennis Priestley,6,3,32.54,2
-invitational-masters,2006,10388,2006 Primus Masters,2006-11-26,182,Jan Van Der Rassel,307,Braulio Roncero,3,1,,1
+invitational-masters,2005,8509,2005 CenterParcs / Sunparks Masters,2005-11-27,25,Terry Jenkins,2185,Joeri Raets,3,2,,1
 invitational-masters,2005,8457,2005 Oceanic Masters,2005-10-30,171,Warren Parry,1802,Russell Stewart,6,2,41.81,1
 invitational-masters,2005,8519,2005 Irish Masters,2005-02-20,22,James Wade,125,Steve Maish,,,21.88,1
-invitational-masters,2005,8509,2005 CenterParcs / Sunparks Masters,2005-11-27,25,Terry Jenkins,2185,Joeri Raets,3,2,,1
 invitational-masters,2004,8404,2004 Irish Masters,2004-02-23,16,Peter Manley,37,Colin Lloyd,6,5,41.97,2
 invitational-masters,2004,8395,2004 Primus Masters,2004-11-28,37,Colin Lloyd,11111,Niels de Ruiter,3,1,31.31,1
 invitational-masters,2004,8407,2004 Oceanic Masters,2004-11-15,345,Barry Jouannet Jnr,31345,Dave Anderson,6,5,,2
-invitational-masters,2003,8572,2003 Oceanic Masters,2003-11-15,345,Barry Jouannet Jnr,652,Mick Parker,,,,1
 invitational-masters,2003,8566,2003 Irish Masters,2003-02-23,18,Ronnie Baxter,1294,Benny Grace,6,2,,1
+invitational-masters,2003,8572,2003 Oceanic Masters,2003-11-15,345,Barry Jouannet Jnr,652,Mick Parker,,,,1
 invitational-masters,2003,8385,2003 Primus Masters,2003-11-16,26,Roland Scholten,100,Matt Clark,3,0,,1
-invitational-masters,2002,8378,2002 Primus Masters,2002-11-17,16,Peter Manley,69,Dennis Smith,3,1,40.7,1
 invitational-masters,2002,8591,2002 Oceanic Masters,2002-11-12,9,Simon Whitlock,396,Brian Roach,,,33.69,1
 invitational-masters,2002,8587,2002 Irish Masters,2002-02-24,29,Denis Ovens,1490,Alan Warriner-Little,6,3,,2
+invitational-masters,2002,8378,2002 Primus Masters,2002-11-17,16,Peter Manley,69,Dennis Smith,3,1,40.7,1
 invitational-masters,2001,8617,2001 Primus Masters,2001-11-18,69,Dennis Smith,182,Jan Van Der Rassel,,,32.3,1
-invitational-masters,2001,8603,2001 Irish Masters,2001-02-25,29,Denis Ovens,243,Dave Askew,,,,1
 invitational-masters,2001,8618,2001 Australian Grand Masters,2001-07-01,1802,Russell Stewart,31218,Tony David,,,,1
-invitational-masters,2000,8648,2000 Primus Masters,2000-11-20,134,Martin Adams,31223,Johan Wijnants,,,44.46,1
+invitational-masters,2001,8603,2001 Irish Masters,2001-02-25,29,Denis Ovens,243,Dave Askew,,,,1
 invitational-masters,2000,8633,2000 Irish Masters,2000-02-27,201,Chris Mason,863,Shayne Burgess,,,,1
+invitational-masters,2000,8648,2000 Primus Masters,2000-11-20,134,Martin Adams,31223,Johan Wijnants,,,44.46,1
 invitational-masters,1997,8417,1997 Scottish Masters,1997-01-11,1490,Alan Warriner-Little,68,Dennis Priestley,6,2,,1
 invitational-masters,1996,8681,1996 Primus Masters,1996-11-20,332,Phil Taylor,68,Dennis Priestley,,,36.27,2
 invitational-masters,1994,8302,1994 UK Masters,1994-11-15,332,Phil Taylor,2787,Kevin Spiolek,8,0,34.26,1
@@ -851,14 +865,15 @@ irish-matchplay,2013,8885,2013 Tom Kirby Memorial Irish Matchplay,2013-10-13,158
 irish-matchplay,2012,8886,2012 Tom Kirby Memorial Irish Matchplay,2012-10-14,2554,Daryl Gurney,546,Campbell Jackson,6,3,26.57,1
 irish-matchplay,2011,8628,2011 Tom Kirby Memorial Irish Matchplay,2011-10-09,473,Connie Finnan,197,Shane O'Connor,6,4,,1
 irish-matchplay,2010,8887,2010 Tom Kirby Memorial Irish Matchplay,2010-10-20,162,Mickey Mansell,518,Stephen Byrne,6,4,37.14,1
+irish-matchplay,2009,8888,2009 Tom Kirby Memorial Irish Matchplay,2009-10-11,714,Aodhagan O'Neill,153,William O'Connor,7,3,,1
 irish-matchplay,2008,8889,2008 Tom Kirby Memorial Irish Matchplay,2008-10-12,197,Shane O'Connor,1927,Garrett Gray,7,2,22.86,1
 las-vegas-desert-classic,2009,476,2009 Las Vegas Desert Classic,2009-07-05,332,Phil Taylor,317,Raymond van Barneveld,13,11,48.89,4
 las-vegas-desert-classic,2008,420,2008 Las Vegas Desert Classic,2008-07-06,332,Phil Taylor,22,James Wade,13,7,47.9,3
 las-vegas-desert-classic,2007,1030,2007 Las Vegas Desert Classic,2007-07-05,317,Raymond van Barneveld,25,Terry Jenkins,13,6,40.21,1
 las-vegas-desert-classic,2006,1050,2006 Las Vegas Desert Classic,2006-06-28,36,John Part,317,Raymond van Barneveld,6,3,40,1
 las-vegas-desert-classic,2005,1099,2005 Las Vegas Desert Classic,2005-07-03,332,Phil Taylor,21,Wayne Mardle,6,1,44.89,2
-las-vegas-desert-classic,2004,1160,2004 Las Vegas Desert Classic,2004-07-04,332,Phil Taylor,21,Wayne Mardle,6,4,43.89,1
 las-vegas-desert-classic,2004,8871,2004 Las Vegas Desert Classic - Ladies,2004-07-03,31025,Trina Gulliver,159,Stacy Bromberg,6,5,34.59,1
+las-vegas-desert-classic,2004,1160,2004 Las Vegas Desert Classic,2004-07-04,332,Phil Taylor,21,Wayne Mardle,6,4,43.89,1
 las-vegas-desert-classic,2003,1100,2003 Las Vegas Desert Classic,2003-07-05,16,Peter Manley,36,John Part,16,12,41.33,1
 masters,2026,10701,2026 Winmau World Masters,2026-02-01,40676,Luke Littler,32102,Luke Humphries,6,5,19.03,1
 masters,2025,10412,2025 Winmau World Masters,2025-02-02,32102,Luke Humphries,30859,Jonny Clayton,6,5,29.98,1
@@ -955,16 +970,17 @@ open-tournament,2002,8379,2002 Ireland Open Autumn Classic,2002-09-16,36,John Pa
 open-tournament,2002,8377,2002 Antwerp Open,2002-04-14,37,Colin Lloyd,32,Kevin Painter,3,1,28.68,1
 open-tournament,2002,8595,2002 Le Skratch Montreal Open,2002-05-12,332,Phil Taylor,2027,Bob Anderson,,,41.74,4
 open-tournament,2002,8585,2002 PDC Eastbourne Open,2002-02-02,1490,Alan Warriner-Little,37,Colin Lloyd,2,0,,8
-open-tournament,2001,8785,2001 Scottish Open,2001-02-18,84,John Walton,130,Tony Eccles,,,,2
-open-tournament,2001,8331,2001 Swiss Open,2001-06-04,51,Andy Jenkins,16,Peter Manley,3,1,30.23,3
 open-tournament,2001,8611,2001 Denmark Open,2001-08-26,21,Wayne Mardle,170,Jarkko Komula,,,,1
-open-tournament,2001,8613,2001 Vauxhall Spring Open,2001-03-24,20,Steve Beaton,1490,Alan Warriner-Little,,,36.97,1
-open-tournament,2001,8604,2001 Vauxhall Autumn Open,2001-11-18,18,Ronnie Baxter,1490,Alan Warriner-Little,,,,2
-open-tournament,2001,8621,2001 Northern Ireland Open,2001-06-30,16,Peter Manley,10971,Rod Harrington,,,39.32,4
-open-tournament,2001,8610,2001 Ireland Open Spring Classic,2001-03-04,16,Peter Manley,10971,Rod Harrington,,,38.99,3
 open-tournament,2001,8602,2001 Welsh Open,2001-05-27,4,Gary Anderson,84,John Walton,,,30.43,1
+open-tournament,2001,8610,2001 Ireland Open Spring Classic,2001-03-04,16,Peter Manley,10971,Rod Harrington,,,38.99,3
+open-tournament,2001,8621,2001 Northern Ireland Open,2001-06-30,16,Peter Manley,10971,Rod Harrington,,,39.32,4
+open-tournament,2001,8604,2001 Vauxhall Autumn Open,2001-11-18,18,Ronnie Baxter,1490,Alan Warriner-Little,,,,2
+open-tournament,2001,8601,2001 Le Skratch Montreal Open,2001-05-13,332,Phil Taylor,16,Peter Manley,,,40.75,3
 open-tournament,2001,8330,2001 England Open,2001-06-24,201,Chris Mason,755,Michael Veitch,2,0,,1
 open-tournament,2001,8784,Witch City Open 2001,2001-11-18,141,Richie Burnett,201,Chris Mason,,,34.78,1
+open-tournament,2001,8332,2001 Antwerp Open,2001-04-14,134,Martin Adams,252,Paul Williams,3,1,44.86,3
+open-tournament,2001,8785,2001 Scottish Open,2001-02-18,84,John Walton,130,Tony Eccles,,,,2
+open-tournament,2001,8331,2001 Swiss Open,2001-06-04,51,Andy Jenkins,16,Peter Manley,3,1,30.23,3
 open-tournament,2001,8616,2001 Isle of Man Open,2001-03-18,1991,Alan Reynolds,1726,Les Fitton,,,,1
 open-tournament,2001,8619,2001 Eastbourne Open,2001-02-04,2213,Keith Deller,36,John Part,,,,1
 open-tournament,2001,8605,2001 Las Vegas Open,2001-02-04,2365,Steve Brown (US),422,Roger Carter,,,,1
@@ -972,45 +988,44 @@ open-tournament,2001,8600,2001 Windy City Open,2001-09-30,11273,Les Hodkinson,16
 open-tournament,2001,8608,2001 New Zealand Open,2001-08-08,11470,Alan Thomson,31008,Cody Harris,4,0,,1
 open-tournament,2001,8598,2001 Singapore Open,2001-08-15,32114,Ravi Sandiran,11891,Thanawat Gaweenuntavong,,,,1
 open-tournament,2001,8620,2001 Malaysian Open,2001-08-26,32115,T Damrongsak,32116,Kesava Rao,,,,1
-open-tournament,2001,8332,2001 Antwerp Open,2001-04-14,134,Martin Adams,252,Paul Williams,3,1,44.86,3
-open-tournament,2001,8601,2001 Le Skratch Montreal Open,2001-05-13,332,Phil Taylor,16,Peter Manley,,,40.75,3
-open-tournament,2000,8638,2000 Northern Ireland Open,2000-06-30,863,Shayne Burgess,1490,Alan Warriner-Little,,,36.08,2
-open-tournament,2000,8640,2000 Las Vegas Open,2000-02-06,32110,Mark Goodwin,32109,Jon Dilley,,,,1
+open-tournament,2001,8613,2001 Vauxhall Spring Open,2001-03-24,20,Steve Beaton,1490,Alan Warriner-Little,,,36.97,1
+open-tournament,2000,8642,2000 England Open,2000-06-25,51,Andy Jenkins,32111,Mick Nixon,,,29.29,1
 open-tournament,2000,8645,2000 Scottish Open,2000-02-20,31134,Bob Aldous,30,Andy Smith,,,,1
 open-tournament,2000,8313,2000 North American Open,2000-08-13,31122,Luis Martinez,2735,John Lowe,6,3,,1
-open-tournament,2000,8637,2000 Antwerp Open,2000-04-23,1581,Jamie Harvey,26,Roland Scholten,3,2,44.69,1
+open-tournament,2000,8650,2000 Isle of Man Open,2000-03-12,18,Ronnie Baxter,863,Shayne Burgess,,,,1
 open-tournament,2000,8647,2000 Le Skratch Montreal Open,2000-05-14,16,Peter Manley,36,John Part,,,38.19,2
 open-tournament,2000,8646,2000 Lancashire Open,2000-01-30,1726,Les Fitton,2037,Brian Derbyshire,,,,1
+open-tournament,2000,8637,2000 Antwerp Open,2000-04-23,1581,Jamie Harvey,26,Roland Scholten,3,2,44.69,1
 open-tournament,2000,8644,2000 Witch City Open,2000-11-18,1490,Alan Warriner-Little,26,Roland Scholten,,,,7
+open-tournament,2000,8638,2000 Northern Ireland Open,2000-06-30,863,Shayne Burgess,1490,Alan Warriner-Little,,,36.08,2
 open-tournament,2000,8639,2000 German Open,2000-03-19,863,Shayne Burgess,243,Dave Askew,,,35.8,1
 open-tournament,2000,8312,2000 Swiss Open,2000-06-04,317,Raymond van Barneveld,31113,Nick Gedney,3,0,33.13,2
 open-tournament,2000,8649,2000 Windy City Open,2000-09-24,243,Dave Askew,422,Roger Carter,,,37.48,1
 open-tournament,2000,8632,2000 Denmark Open,2000-08-27,134,Martin Adams,60,Colin Monk,,,44.23,2
 open-tournament,2000,8631,2000 Welsh Open,2000-05-29,84,John Walton,1041,Peter Allen ( Kent ),,,,1
 open-tournament,2000,8634,2000 Vauxhall Autumn Open,2000-11-26,51,Andy Jenkins,36,John Part,,,29.71,2
-open-tournament,2000,8642,2000 England Open,2000-06-25,51,Andy Jenkins,32111,Mick Nixon,,,29.29,1
 open-tournament,2000,8643,2000 PDC Eastbourne Open,2000-02-06,36,John Part,1726,Les Fitton,,,33.61,1
-open-tournament,2000,8650,2000 Isle of Man Open,2000-03-12,18,Ronnie Baxter,863,Shayne Burgess,,,,1
+open-tournament,2000,8640,2000 Las Vegas Open,2000-02-06,32110,Mark Goodwin,32109,Jon Dilley,,,,1
+open-tournament,1999,8653,1999 Antwerp Open,1999-04-14,34,Mervyn King,201,Chris Mason,,,33.08,1
 open-tournament,1999,8652,1999 German Open,1999-03-21,11192,Steve Coote,1585,Garry Spedding,,,,1
 open-tournament,1999,8656,1999 Scania Open,1999-06-30,134,Martin Adams,332,Phil Taylor,,,43.07,1
-open-tournament,1999,8653,1999 Antwerp Open,1999-04-14,34,Mervyn King,201,Chris Mason,,,33.08,1
 open-tournament,1999,8654,1999 England Open,1999-06-26,16,Peter Manley,60,Colin Monk,,,37.3,1
-open-tournament,1998,8673,1998 Antwerp Open,1998-04-14,332,Phil Taylor,10971,Rod Harrington,,,37.67,2
+open-tournament,1998,8671,1998 England Open,1998-06-07,1490,Alan Warriner-Little,31123,Richie Davies,,,,6
 open-tournament,1998,8675,1998 Denmark Open,1998-08-30,10971,Rod Harrington,16,Peter Manley,,,,2
 open-tournament,1998,8676,1998 Swiss Open,1998-06-14,10971,Rod Harrington,30,Andy Smith,,,,1
-open-tournament,1998,8671,1998 England Open,1998-06-07,1490,Alan Warriner-Little,31123,Richie Davies,,,,6
-open-tournament,1998,8672,1998 Dutch Open,1998-02-08,1490,Alan Warriner-Little,743,Peter Evison,,,,4
-open-tournament,1998,8670,1998 German Open,1998-03-22,1490,Alan Warriner-Little,11272,Robbie Widdows,,,,5
 open-tournament,1998,8669,1998 Swedish Open,1998-10-04,317,Raymond van Barneveld,16,Peter Manley,,,31.46,1
+open-tournament,1998,8670,1998 German Open,1998-03-22,1490,Alan Warriner-Little,11272,Robbie Widdows,,,,5
+open-tournament,1998,8672,1998 Dutch Open,1998-02-08,1490,Alan Warriner-Little,743,Peter Evison,,,,4
+open-tournament,1998,8673,1998 Antwerp Open,1998-04-14,332,Phil Taylor,10971,Rod Harrington,,,37.67,2
 open-tournament,1997,8658,1997 Antwerp Open,1997-04-14,332,Phil Taylor,1490,Alan Warriner-Little,,,36.67,1
-open-tournament,1996,8677,1996 Gem City Open,1996-06-30,68,Dennis Priestley,2213,Keith Deller,,,,3
 open-tournament,1996,8679,1996 Antwerp Open,1996-04-14,2027,Bob Anderson,2213,Keith Deller,,,,1
+open-tournament,1996,8677,1996 Gem City Open,1996-06-30,68,Dennis Priestley,2213,Keith Deller,,,,3
 open-tournament,1996,8680,1996 Atlantic City Open,1996-06-30,1490,Alan Warriner-Little,237,Larry Butler,,,,3
 open-tournament,1995,8659,1995 Antwerp Open,1995-04-14,68,Dennis Priestley,11562,John (Jocky) Wilson,,,,2
-open-tournament,1994,8661,1994 Isle of Man Open,1994-04-04,11233,Mick Manning,165,John Magowan,,,,1
 open-tournament,1994,8660,1994 Antwerp Open,1994-04-14,68,Dennis Priestley,10971,Rod Harrington,,,,1
-open-tournament,1993,8304,1993 Dutch Open,1993-02-07,1490,Alan Warriner-Little,11562,John (Jocky) Wilson,3,0,,1
+open-tournament,1994,8661,1994 Isle of Man Open,1994-04-04,11233,Mick Manning,165,John Magowan,,,,1
 open-tournament,1993,8441,1993 Finnish Open,1993-05-30,1490,Alan Warriner-Little,26,Roland Scholten,5,3,,2
+open-tournament,1993,8304,1993 Dutch Open,1993-02-07,1490,Alan Warriner-Little,11562,John (Jocky) Wilson,3,0,,1
 pdc-classic-event,2006,8504,2006 Ireland Open Autumn Classic,2006-09-10,167,Mick McGowan,32,Kevin Painter,7,0,,1
 pdc-classic-event,2006,8460,2006 Sheppey Darts Classic,2006-06-04,27,Colin Osborne,48,Alex Roy,6,5,30.96,1
 pdc-classic-event,2005,8414,2005 Sheppey Darts Classic,2005-06-05,31278,Andy Belton,18,Ronnie Baxter,6,3,,1
@@ -1043,13 +1058,20 @@ pdc-pro-event,2001,8599,2001 Witch City Pro,2001-11-17,91,Lee Palfreyman,18,Ronn
 pdc-pro-event,2001,8612,2001 Eastbourne Pro,2001-02-03,2213,Keith Deller,36,John Part,,,,1
 pdc-pro-event,2000,8636,2000 Boston Pro,2000-11-19,1490,Alan Warriner-Little,16,Peter Manley,,,,1
 players-championship,2026,10766,2026 Players Championship 15,2026-05-12,19,Michael van Gerwen,246,Dirk van Duijvenbode,8,5,37.05,37
+players-championship,2026,10780,2026 Players Championship 25,2026-07-28,39687,Henry Coates,36314,Damon Heta,8,4,20.07,1
+players-championship,2026,10793,2026 Players Championship 34,2026-11-05,38498,Tommy Morris,32102,Luke Humphries,8,5,34.21,1
+players-championship,2026,10790,2026 Players Championship 31,2026-10-28,38279,Charlie Manby,33630,Maik Kuivenhoven,8,2,21.23,1
+players-championship,2026,10762,2026 Players Championship 11,2026-04-27,36640,Beau Greaves,104,Michael Smith,8,7,22.3,1
+players-championship,2026,10781,2026 Players Championship 26,2026-07-29,36287,Sebastian Bialecki,31213,Mario Vandenbogaerde,8,6,22.64,2
+players-championship,2026,10774,2026 Players Championship 21,2026-06-16,32956,Wessel Nijman,32037,Ryan Searle,8,6,25.97,9
+players-championship,2026,10765,2026 Players Championship 14,2026-05-05,32956,Wessel Nijman,585,Max Hopp,8,1,25.86,8
+players-championship,2026,10763,2026 Players Championship 12,2026-04-28,32956,Wessel Nijman,30844,Jermaine Wattimena,8,5,25.84,7
 players-championship,2026,10759,2026 Players Championship 10,2026-04-14,32956,Wessel Nijman,135,Scott Waites,8,2,25.8,6
 players-championship,2026,10755,2026 Players Championship 8,2026-03-31,32956,Wessel Nijman,81,Joe Cullen,8,4,25.76,5
 players-championship,2026,10745,2026 Players Championship 2,2026-02-10,32956,Wessel Nijman,11788,Gerwyn Price,8,7,25.63,4
 players-championship,2026,10764,2026 Players Championship 13,2026-05-04,32895,Kevin Doets,11804,Luke Woodhouse,8,5,28,1
 players-championship,2026,10792,2026 Players Championship 33,2026-11-04,32102,Luke Humphries,33014,Niels Zonneveld,8,4,31.73,8
 players-championship,2026,10786,2026 Players Championship 28,2026-08-26,32102,Luke Humphries,136,Brendan Dolan,8,6,31.54,7
-players-championship,2026,10765,2026 Players Championship 14,2026-05-05,32956,Wessel Nijman,585,Max Hopp,8,1,25.86,8
 players-championship,2026,10768,2026 Players Championship 17,2026-05-18,32102,Luke Humphries,30844,Jermaine Wattimena,8,4,31.26,6
 players-championship,2026,10749,2026 Players Championship 4,2026-02-17,32102,Luke Humphries,32956,Wessel Nijman,8,6,31.02,5
 players-championship,2026,10754,2026 Players Championship 7,2026-03-30,32037,Ryan Searle,37349,Alan Soutar,8,3,38.44,8
@@ -1057,13 +1079,6 @@ players-championship,2026,10775,2026 Players Championship 22,2026-06-17,31041,Ro
 players-championship,2026,10772,2026 Players Championship 19,2026-06-02,31031,Jeffrey De Graaf,30859,Jonny Clayton,8,5,35.53,2
 players-championship,2026,10785,2026 Players Championship 27,2026-08-25,30844,Jermaine Wattimena,32895,Kevin Doets,8,6,38.46,3
 players-championship,2026,10791,2026 Players Championship 32,2026-10-29,11843,Chris Dobey,38498,Tommy Morris,8,4,36.41,11
-players-championship,2026,10774,2026 Players Championship 21,2026-06-16,32956,Wessel Nijman,32037,Ryan Searle,8,6,25.97,9
-players-championship,2026,10781,2026 Players Championship 26,2026-07-29,36287,Sebastian Bialecki,31213,Mario Vandenbogaerde,8,6,22.64,2
-players-championship,2026,10762,2026 Players Championship 11,2026-04-27,36640,Beau Greaves,104,Michael Smith,8,7,22.3,1
-players-championship,2026,10790,2026 Players Championship 31,2026-10-28,38279,Charlie Manby,33630,Maik Kuivenhoven,8,2,21.23,1
-players-championship,2026,10793,2026 Players Championship 34,2026-11-05,38498,Tommy Morris,32102,Luke Humphries,8,5,34.21,1
-players-championship,2026,10780,2026 Players Championship 25,2026-07-28,39687,Henry Coates,36314,Damon Heta,8,4,20.07,1
-players-championship,2026,10763,2026 Players Championship 12,2026-04-28,32956,Wessel Nijman,30844,Jermaine Wattimena,8,5,25.84,7
 players-championship,2026,10758,2026 Players Championship 9,2026-04-13,11843,Chris Dobey,36303,Justin Hood,8,4,35.87,10
 players-championship,2026,10748,2026 Players Championship 3,2026-02-16,11843,Chris Dobey,876,Stephen Bunting,8,1,35.72,9
 players-championship,2026,10769,2026 Players Championship 18,2026-05-19,11804,Luke Woodhouse,231,Andrew Gilding,8,4,37.6,1
@@ -1075,7 +1090,7 @@ players-championship,2026,10776,2026 Players Championship 23,2026-07-06,2040,Cam
 players-championship,2026,10773,2026 Players Championship 20,2026-06-03,754,Ross Smith,153,William O'Connor,8,5,37.39,8
 players-championship,2026,10752,2026 Players Championship 5,2026-02-24,754,Ross Smith,11843,Chris Dobey,8,2,37.12,7
 players-championship,2026,10767,2026 Players Championship 16,2026-05-13,231,Andrew Gilding,30859,Jonny Clayton,8,3,55.43,1
-players-championship,2026,10744,2026 Players Championship 1,2026-02-09,22,James Wade,11821,Nathan Aspinall,8,6,42.85,19
+players-championship,2026,10744,2026 Players Championship 1,2026-02-09,22,James Wade,11821,Nathan Aspinall,8,6,42.85,20
 players-championship,2025,10499,2025 Players Championship 14,2025-04-15,30859,Jonny Clayton,33043,Dominik Gruellich,8,2,50.53,7
 players-championship,2025,10549,2025 Players Championship 32,2025-10-15,40676,Luke Littler,36368,Dennie Olde Kalter,8,2,18.73,4
 players-championship,2025,10493,2025 Players Championship 10,2025-04-01,38552,Josh Rock,2040,Cameron Menzies,8,4,23.97,4
@@ -1108,7 +1123,7 @@ players-championship,2025,10501,2025 Players Championship 16,2025-05-13,754,Ross
 players-championship,2025,10500,2025 Players Championship 15,2025-05-12,224,Krzysztof Ratajski,142,Dave Chisnall,8,4,48.36,8
 players-championship,2025,10542,2025 Players Championship 27,2025-09-10,81,Joe Cullen,11788,Gerwyn Price,8,7,36.16,9
 players-championship,2025,10488,2025 Players Championship 5,2025-03-11,81,Joe Cullen,33091,Gian van Veen,8,7,35.66,8
-players-championship,2025,10506,2025 Players Championship 19,2025-06-19,22,James Wade,36712,Scott Williams,8,3,42.2,18
+players-championship,2025,10506,2025 Players Championship 19,2025-06-19,22,James Wade,36712,Scott Williams,8,3,42.2,19
 players-championship,2025,10490,2025 Players Championship 7,2025-03-17,4,Gary Anderson,32704,Adam Lipscombe,8,3,54.23,30
 players-championship,2024,10199,2024 Players Championship 8,2024-04-09,31356,Danny Noppert,32102,Luke Humphries,8,6,33.27,5
 players-championship,2024,10222,2024 Players Championship 20,2024-09-17,40676,Luke Littler,876,Stephen Bunting,8,7,17.66,3
@@ -1191,13 +1206,13 @@ players-championship,2022,9763,2022 Players Championship 12,2022-04-09,246,Dirk 
 players-championship,2022,9777,2022 Players Championship 25,2022-10-20,142,Dave Chisnall,38552,Josh Rock,8,4,42.1,14
 players-championship,2022,9752,2022 Players Championship 2,2022-02-06,139,Peter Wright,11788,Gerwyn Price,8,5,51.91,22
 players-championship,2022,9773,2022 Players Championship 21,2022-07-11,136,Brendan Dolan,30859,Jonny Clayton,8,5,48.94,8
-players-championship,2022,9771,2022 Players Championship 20,2022-07-10,133,Adrian Lewis,30842,Boris Koltsov,8,4,37.46,10
+players-championship,2022,9771,2022 Players Championship 20,2022-07-10,133,Adrian Lewis,30842,Boris Koltsov,8,4,37.46,12
 players-championship,2022,9767,2022 Players Championship 16,2022-06-14,104,Michael Smith,246,Dirk van Duijvenbode,8,6,31.74,9
 players-championship,2022,9766,2022 Players Championship 15,2022-05-11,104,Michael Smith,32079,Callan Rydz,8,3,31.64,8
 players-championship,2022,9765,2022 Players Championship 14,2022-05-10,104,Michael Smith,254,John O Shea,8,5,31.64,7
 players-championship,2022,9755,2022 Players Championship 4,2022-02-13,81,Joe Cullen,34245,Dimitri Van den Bergh,8,1,32.59,7
 players-championship,2022,9754,2022 Players Championship 3,2022-02-12,81,Joe Cullen,36314,Damon Heta,8,4,32.59,6
-players-championship,2022,9824,2022 Players Championship 30,2022-11-05,22,James Wade,20,Steve Beaton,8,6,39.58,17
+players-championship,2022,9824,2022 Players Championship 30,2022-11-05,22,James Wade,20,Steve Beaton,8,6,39.58,18
 players-championship,2022,9761,2022 Players Championship 10,2022-04-02,19,Michael van Gerwen,139,Peter Wright,8,4,32.94,33
 players-championship,2022,9759,2022 Players Championship 8,2022-03-27,19,Michael van Gerwen,11902,Martin Schindler,8,4,32.92,32
 players-championship,2021,9710,2021 Super Series - PC 29,2021-11-03,19,Michael van Gerwen,11821,Nathan Aspinall,8,5,32.53,31
@@ -1248,7 +1263,7 @@ players-championship,2020,9558,2020 Winter Series Day 2 (PC 20),2020-11-11,104,M
 players-championship,2020,9557,2020 Winter Series Day 1 (PC 19),2020-11-10,104,Michael Smith,30844,Jermaine Wattimena,8,6,30.15,3
 players-championship,2020,9561,2020 Winter Series Day 5 (PC 23),2020-11-14,81,Joe Cullen,224,Krzysztof Ratajski,8,4,31.34,3
 players-championship,2020,9409,2020 Players Championship 8,2020-03-15,76,Ian White,22,James Wade,8,3,49.58,10
-players-championship,2020,9535,2020 Summer Series Day 4 ( PC12 ),2020-07-11,22,James Wade,31041,Rob Cross,8,2,37.26,16
+players-championship,2020,9535,2020 Summer Series Day 4 ( PC12 ),2020-07-11,22,James Wade,31041,Rob Cross,8,2,37.26,17
 players-championship,2020,9539,2020 Autumn Series Day 3 ( PC 16 ),2020-09-14,19,Michael van Gerwen,146,Mensur Suljovic,8,1,31.39,30
 players-championship,2020,9534,2020 Summer Series Day 3 ( PC11 ),2020-07-10,19,Michael van Gerwen,34051,Jose De Sousa,8,3,31.21,29
 players-championship,2020,9532,2020 Summer Series Day 1 ( PC9 ),2020-07-08,19,Michael van Gerwen,139,Peter Wright,8,7,31.2,28
@@ -1275,24 +1290,24 @@ players-championship,2019,9184,2019 Players Championship 20,2019-07-17,139,Peter
 players-championship,2019,9183,2019 Players Championship 19,2019-07-16,139,Peter Wright,137,Justin Pipe,8,5,49.35,11
 players-championship,2019,9214,2019 Players Championship 29,2019-10-14,136,Brendan Dolan,76,Ian White,8,6,46.2,6
 players-championship,2019,9187,2019 Players Championship 22,2019-08-04,136,Brendan Dolan,30844,Jermaine Wattimena,8,5,46,5
-players-championship,2019,9126,2019 Players Championship 8,2019-03-17,133,Adrian Lewis,317,Raymond van Barneveld,8,3,34.15,9
-players-championship,2019,9197,2019 Players Championship 24,2019-09-11,22,James Wade,142,Dave Chisnall,8,6,36.43,15
-players-championship,2019,9170,2019 Players Championship 18,2019-06-23,22,James Wade,34051,Jose De Sousa,8,5,36.21,14
-players-championship,2019,9139,2019 Players Championship 12,2019-04-14,22,James Wade,668,Jeffrey De Zwaan,8,5,36.02,13
-players-championship,2019,9138,2019 Players Championship 11,2019-04-13,22,James Wade,104,Michael Smith,8,6,36.02,12
-players-championship,2019,9133,2019 Players Championship 9,2019-04-06,22,James Wade,104,Michael Smith,8,2,36,11
+players-championship,2019,9126,2019 Players Championship 8,2019-03-17,133,Adrian Lewis,317,Raymond van Barneveld,8,3,34.15,11
+players-championship,2019,9197,2019 Players Championship 24,2019-09-11,22,James Wade,142,Dave Chisnall,8,6,36.43,16
+players-championship,2019,9170,2019 Players Championship 18,2019-06-23,22,James Wade,34051,Jose De Sousa,8,5,36.21,15
+players-championship,2019,9139,2019 Players Championship 12,2019-04-14,22,James Wade,668,Jeffrey De Zwaan,8,5,36.02,14
+players-championship,2019,9138,2019 Players Championship 11,2019-04-13,22,James Wade,104,Michael Smith,8,6,36.02,13
+players-championship,2019,9133,2019 Players Championship 9,2019-04-06,22,James Wade,104,Michael Smith,8,2,36,12
 players-championship,2019,9031,2019 Players Championship 3,2019-02-16,19,Michael van Gerwen,76,Ian White,8,5,29.81,27
 players-championship,2019,9029,2019 Players Championship 1,2019-02-09,19,Michael van Gerwen,30844,Jermaine Wattimena,8,4,29.79,26
-players-championship,2018,8842,2018 Players Championship - 11,2018-05-19,4,Gary Anderson,11156,Gabriel Clemens,6,5,47.41,23
-players-championship,2018,8835,2018 Players Championship - 4,2018-03-11,4,Gary Anderson,668,Jeffrey De Zwaan,6,2,47.22,22
+players-championship,2018,8799,2018 Players Championship - 2,2018-02-18,19,Michael van Gerwen,31162,Corey Cadby,6,1,28.82,23
+players-championship,2018,8798,2018 Players Championship - 1,2018-02-17,19,Michael van Gerwen,22,James Wade,6,4,28.82,22
 players-championship,2018,8843,2018 Players Championship - 12,2018-05-20,39188,Josh Payne,139,Peter Wright,6,5,24.44,2
 players-championship,2018,8851,2018 Players Championship - 20,2018-09-29,31356,Danny Noppert,76,Ian White,6,4,27.75,1
-players-championship,2018,8834,2018 Players Championship - 3,2018-03-10,4,Gary Anderson,139,Peter Wright,6,0,47.21,21
+players-championship,2018,8842,2018 Players Championship - 11,2018-05-19,4,Gary Anderson,11156,Gabriel Clemens,6,5,47.41,23
 players-championship,2018,8844,2018 Players Championship - 13,2018-06-16,31041,Rob Cross,76,Ian White,6,4,27.73,5
 players-championship,2018,8849,2018 Players Championship - 18,2018-09-05,11821,Nathan Aspinall,32037,Ryan Searle,6,4,27.14,1
 players-championship,2018,8841,2018 Players Championship - 10,2018-04-29,668,Jeffrey De Zwaan,30859,Jonny Clayton,6,5,22.09,1
 players-championship,2018,8850,2018 Players Championship - 19,2018-09-28,585,Max Hopp,32094,Madars Razma,6,3,22.11,1
-players-championship,2018,8846,2018 Players Championship - 15,2018-06-26,34,Mervyn King,22,James Wade,6,2,52.28,6
+players-championship,2018,8835,2018 Players Championship - 4,2018-03-11,4,Gary Anderson,668,Jeffrey De Zwaan,6,2,47.22,22
 players-championship,2018,8877,2018 Players Championship - 22,2018-10-21,224,Krzysztof Ratajski,133,Adrian Lewis,6,4,41.8,2
 players-championship,2018,8876,2018 Players Championship - 21,2018-10-20,224,Krzysztof Ratajski,11843,Chris Dobey,6,2,41.8,1
 players-championship,2018,8839,2018 Players Championship - 8,2018-04-08,162,Mickey Mansell,133,Adrian Lewis,6,4,44.6,1
@@ -1300,26 +1315,26 @@ players-championship,2018,8848,2018 Players Championship - 17,2018-09-04,139,Pet
 players-championship,2018,8845,2018 Players Championship - 14,2018-06-17,139,Peter Wright,31041,Rob Cross,6,4,48.27,9
 players-championship,2018,8838,2018 Players Championship - 7,2018-04-07,104,Michael Smith,133,Adrian Lewis,6,2,27.55,2
 players-championship,2018,8847,2018 Players Championship - 16,2018-06-27,76,Ian White,220,Darren Webster,6,3,47.86,9
-players-championship,2018,8840,2018 Players Championship - 9,2018-04-28,19,Michael van Gerwen,580,Scott Taylor,6,4,29.01,25
+players-championship,2018,8834,2018 Players Championship - 3,2018-03-10,4,Gary Anderson,139,Peter Wright,6,0,47.21,21
 players-championship,2018,8837,2018 Players Championship - 6,2018-03-18,76,Ian White,142,Dave Chisnall,6,5,47.58,8
+players-championship,2018,8846,2018 Players Championship - 15,2018-06-26,34,Mervyn King,22,James Wade,6,2,52.28,6
+players-championship,2018,8840,2018 Players Championship - 9,2018-04-28,19,Michael van Gerwen,580,Scott Taylor,6,4,29.01,25
 players-championship,2018,8836,2018 Players Championship - 5,2018-03-17,19,Michael van Gerwen,11843,Chris Dobey,6,2,28.89,24
-players-championship,2018,8799,2018 Players Championship - 2,2018-02-18,19,Michael van Gerwen,31162,Corey Cadby,6,1,28.82,23
-players-championship,2018,8798,2018 Players Championship - 1,2018-02-17,19,Michael van Gerwen,22,James Wade,6,4,28.82,22
-players-championship,2017,8713,2017 Players Championship - 7,2017-04-08,2554,Daryl Gurney,156,Kim Huybrechts,6,3,31.05,1
+players-championship,2017,8758,2017 Players Championship - 16,2017-07-09,81,Joe Cullen,821,Zoran Lerchbacher,6,4,27.99,2
 players-championship,2017,8708,2017 Players Championship - 2,2017-02-26,4,Gary Anderson,139,Peter Wright,6,1,46.18,18
 players-championship,2017,8716,2017 Players Championship - 10,2017-04-30,4,Gary Anderson,139,Peter Wright,6,3,46.35,19
 players-championship,2017,8754,2017 Players Championship - 14,2017-06-18,4,Gary Anderson,76,Ian White,6,1,46.49,20
 players-championship,2017,8710,2017 Players Championship - 4,2017-03-12,9,Simon Whitlock,62,Darren Johnson,6,3,48.02,12
 players-championship,2017,8712,2017 Players Championship - 6,2017-04-02,19,Michael van Gerwen,139,Peter Wright,6,1,27.94,20
 players-championship,2017,8715,2017 Players Championship - 9,2017-04-29,19,Michael van Gerwen,13,Robert Thornton,6,2,28.01,21
-players-championship,2017,8753,2017 Players Championship - 13,2017-06-17,20,Steve Beaton,4,Gary Anderson,6,3,53.2,1
+players-championship,2017,8753,2017 Players Championship - 13,2017-06-17,20,Steve Beaton,4,Gary Anderson,6,3,53.2,2
 players-championship,2017,8714,2017 Players Championship - 8,2017-04-09,81,Joe Cullen,2554,Daryl Gurney,6,5,27.74,1
-players-championship,2017,8758,2017 Players Championship - 16,2017-07-09,81,Joe Cullen,821,Zoran Lerchbacher,6,4,27.99,2
-players-championship,2017,8711,2017 Players Championship - 5,2017-04-01,133,Adrian Lewis,142,Dave Chisnall,6,3,32.19,8
+players-championship,2017,8711,2017 Players Championship - 5,2017-04-01,133,Adrian Lewis,142,Dave Chisnall,6,3,32.19,10
 players-championship,2017,8717,2017 Players Championship - 11,2017-05-20,139,Peter Wright,2554,Daryl Gurney,6,3,47.2,8
 players-championship,2017,8761,2017 Players Championship - 18,2017-08-06,142,Dave Chisnall,265,Richard North,6,5,36.9,11
 players-championship,2017,8767,2017 Players Championship - 20,2017-09-30,146,Mensur Suljovic,876,Stephen Bunting,6,4,45.57,1
 players-championship,2017,8757,2017 Players Championship - 15,2017-07-08,220,Darren Webster,2554,Daryl Gurney,6,1,49.08,1
+players-championship,2017,8713,2017 Players Championship - 7,2017-04-08,2554,Daryl Gurney,156,Kim Huybrechts,6,3,31.05,1
 players-championship,2017,8760,2017 Players Championship - 17,2017-08-05,11122,Kyle Anderson,32,Kevin Painter,6,2,29.89,1
 players-championship,2017,8707,2017 Players Championship - 1,2017-02-25,30836,Alan Norris,32041,Peter Jacques,6,1,45.01,2
 players-championship,2017,8771,2017 Players Championship - 22,2017-10-11,30859,Jonny Clayton,30857,James Wilson,6,1,43.02,1
@@ -1347,34 +1362,35 @@ players-championship,2016,8744,2016 Players Championship - 14,2016-09-20,19,Mich
 players-championship,2016,8733,2016 Players Championship - 3,2016-04-08,19,Michael van Gerwen,211,Benito van de Pas,6,3,26.95,15
 players-championship,2016,8749,2016 Players Championship - 19,2016-10-21,9,Simon Whitlock,11843,Chris Dobey,6,4,47.64,11
 players-championship,2016,8748,2016 Players Championship - 18,2016-10-01,9,Simon Whitlock,960,Ronny Huybrechts,6,5,47.58,10
-players-championship,2015,8050,2015 Players Championship 2,2015-03-15,22,James Wade,139,Peter Wright,6,5,31.94,9
+players-championship,2015,8067,2015 Players Championship 6,2015-05-01,19,Michael van Gerwen,22,James Wade,6,5,26.02,14
 players-championship,2015,8106,2015 Players Championship 18,2015-10-03,30836,Alan Norris,156,Kim Huybrechts,6,1,43.61,1
 players-championship,2015,8104,2015 Players Championship 16,2015-09-27,892,Jelle Klaasen,317,Raymond van Barneveld,6,4,30.94,3
 players-championship,2015,8089,2015 Players Championship 14,2015-07-05,892,Jelle Klaasen,76,Ian White,6,2,30.71,2
 players-championship,2015,8072,2015 Players Championship 8,2015-05-03,741,Keegan Brown,133,Adrian Lewis,6,3,22.49,1
-players-championship,2015,8073,2015 Players Championship 9,2015-05-16,332,Phil Taylor,4,Gary Anderson,6,4,54.75,42
+players-championship,2015,8073,2015 Players Championship 9,2015-05-16,332,Phil Taylor,4,Gary Anderson,6,4,54.75,45
 players-championship,2015,8081,2015 Players Championship 10,2015-05-17,228,Joe Murnan,142,Dave Chisnall,6,4,31.63,1
 players-championship,2015,8082,2015 Players Championship 11,2015-05-23,142,Dave Chisnall,76,Ian White,6,1,34.69,9
 players-championship,2015,8114,2015 Players Championship 19,2015-10-24,139,Peter Wright,211,Benito van de Pas,6,5,45.62,6
 players-championship,2015,8083,2015 Players Championship 12,2015-05-24,139,Peter Wright,892,Jelle Klaasen,6,1,45.2,5
 players-championship,2015,8068,2015 Players Championship 7,2015-05-02,139,Peter Wright,22,James Wade,6,5,45.14,4
-players-championship,2015,8066,2015 Players Championship 5,2015-04-12,133,Adrian Lewis,136,Brendan Dolan,6,5,30.22,7
-players-championship,2015,8059,2015 Players Championship 3,2015-04-10,133,Adrian Lewis,13,Robert Thornton,6,3,30.21,6
+players-championship,2015,8066,2015 Players Championship 5,2015-04-12,133,Adrian Lewis,136,Brendan Dolan,6,5,30.22,9
+players-championship,2015,8059,2015 Players Championship 3,2015-04-10,133,Adrian Lewis,13,Robert Thornton,6,3,30.21,8
 players-championship,2015,8105,2015 Players Championship 17,2015-10-02,76,Ian White,142,Dave Chisnall,6,5,45.13,4
 players-championship,2015,8103,2015 Players Championship 15,2015-09-26,25,Terry Jenkins,139,Peter Wright,6,4,,6
-players-championship,2015,8088,2015 Players Championship 13,2015-07-04,22,James Wade,156,Kim Huybrechts,6,5,32.24,10
-players-championship,2015,8067,2015 Players Championship 6,2015-05-01,19,Michael van Gerwen,22,James Wade,6,5,26.02,14
+players-championship,2015,8088,2015 Players Championship 13,2015-07-04,22,James Wade,156,Kim Huybrechts,6,5,32.24,11
+players-championship,2015,8050,2015 Players Championship 2,2015-03-15,22,James Wade,139,Peter Wright,6,5,31.94,10
 players-championship,2015,8060,2015 Players Championship 4,2015-04-11,19,Michael van Gerwen,133,Adrian Lewis,6,1,25.96,13
 players-championship,2015,8115,2015 Players Championship 20,2015-10-25,4,Gary Anderson,22,James Wade,6,2,44.84,16
 players-championship,2015,8043,2015 Players Championship 1,2015-03-14,4,Gary Anderson,22,James Wade,6,5,44.22,15
 players-championship,2014,1483,2014 Players Championship 3,2014-03-22,4,Gary Anderson,332,Phil Taylor,6,5,43.25,11
+players-championship,2014,1484,2014 Players Championship 4,2014-03-23,332,Phil Taylor,76,Ian White,6,0,53.61,44
 players-championship,2014,1489,2014 Players Championship 9,2014-05-24,139,Peter Wright,137,Justin Pipe,6,2,44.21,3
 players-championship,2014,1455,2014 Players Championship 15,2014-10-04,137,Justin Pipe,19,Michael van Gerwen,6,5,42.9,5
 players-championship,2014,1456,2014 Players Championship 16,2014-10-05,136,Brendan Dolan,4,Gary Anderson,6,2,41.17,4
 players-championship,2014,1485,2014 Players Championship 5,2014-04-12,136,Brendan Dolan,104,Michael Smith,6,0,40.69,3
 players-championship,2014,1462,2014 Players Championship 19,2014-11-22,76,Ian White,142,Dave Chisnall,6,2,44.27,3
 players-championship,2014,1490,2014 Players Championship 10,2014-05-25,25,Terry Jenkins,876,Stephen Bunting,6,3,,5
-players-championship,2014,1458,2014 Players Championship 17,2014-10-18,22,James Wade,156,Kim Huybrechts,6,5,31.53,8
+players-championship,2014,1458,2014 Players Championship 17,2014-10-18,22,James Wade,156,Kim Huybrechts,6,5,31.53,9
 players-championship,2014,1459,2014 Players Championship 18,2014-10-19,19,Michael van Gerwen,22,James Wade,6,2,25.48,12
 players-championship,2014,1451,2014 Players Championship 14,2014-09-14,19,Michael van Gerwen,104,Michael Smith,6,4,25.39,11
 players-championship,2014,1482,2014 Players Championship 2,2014-03-16,19,Michael van Gerwen,166,Dean Winstanley,6,1,24.89,10
@@ -1382,26 +1398,26 @@ players-championship,2014,1488,2014 Players Championship 8,2014-05-04,13,Robert 
 players-championship,2014,1487,2014 Players Championship 7,2014-05-03,13,Robert Thornton,741,Keegan Brown,6,5,46.8,7
 players-championship,2014,1486,2014 Players Championship 6,2014-04-13,13,Robert Thornton,76,Ian White,6,5,46.75,6
 players-championship,2014,1492,2014 Players Championship 12,2014-06-15,9,Simon Whitlock,22,James Wade,6,3,45.28,9
-players-championship,2014,1481,2014 Players Championship 1,2014-03-15,4,Gary Anderson,231,Andrew Gilding,6,5,43.23,10
 players-championship,2014,1463,2014 Players Championship 20,2014-11-23,4,Gary Anderson,139,Peter Wright,6,5,43.92,14
+players-championship,2014,1481,2014 Players Championship 1,2014-03-15,4,Gary Anderson,231,Andrew Gilding,6,5,43.23,10
 players-championship,2014,1450,2014 Players Championship 13,2014-09-13,4,Gary Anderson,141,Richie Burnett,6,5,43.73,13
 players-championship,2014,1491,2014 Players Championship 11,2014-06-14,4,Gary Anderson,13,Robert Thornton,6,2,43.48,12
-players-championship,2013,1264,2013 Players Championship 7,2013-09-14,142,Dave Chisnall,139,Peter Wright,6,5,33,7
+players-championship,2013,1302,2013 Players Championship 15,2013-11-23,142,Dave Chisnall,13,Robert Thornton,6,3,33.2,8
 players-championship,2013,1268,2013 Players Championship 10,2013-10-06,317,Raymond van Barneveld,139,Peter Wright,6,3,46.46,8
 players-championship,2013,8309,2013 Players Championship 12,2013-10-20,156,Kim Huybrechts,32,Kevin Painter,6,0,27.93,1
-players-championship,2013,1302,2013 Players Championship 15,2013-11-23,142,Dave Chisnall,13,Robert Thornton,6,3,33.2,8
+players-championship,2013,1264,2013 Players Championship 7,2013-09-14,142,Dave Chisnall,139,Peter Wright,6,5,33,7
 players-championship,2013,1157,2013 Players Championship 5,2013-06-22,139,Peter Wright,24,Wes Newton,6,1,43.29,2
 players-championship,2013,1303,2013 Players Championship 16,2013-11-24,136,Brendan Dolan,857,Jamie Robinson (Colchester),6,1,40.31,2
 players-championship,2013,1300,2013 Players Championship 13,2013-11-02,136,Brendan Dolan,271,Ricky Evans,6,3,40.25,1
-players-championship,2013,1267,2013 Players Championship 9,2013-10-05,133,Adrian Lewis,136,Brendan Dolan,6,4,28.7,5
+players-championship,2013,1267,2013 Players Championship 9,2013-10-05,133,Adrian Lewis,136,Brendan Dolan,6,4,28.7,7
 players-championship,2013,1301,2013 Players Championship 14,2013-11-03,76,Ian White,51,Andy Jenkins,6,3,43.21,2
 players-championship,2013,1265,2013 Players Championship 8,2013-09-15,76,Ian White,9,Simon Whitlock,6,3,43.08,1
 players-championship,2013,1158,2013 Players Championship 6,2013-06-23,19,Michael van Gerwen,33,Andy Hamilton,6,1,24.16,9
 players-championship,2013,1152,2013 Players Championship 2,2013-05-05,19,Michael van Gerwen,724,Stuart Kellett,6,1,24.03,8
 players-championship,2013,8411,2013 Players Championship 11,2013-10-19,13,Robert Thornton,10,Jamie Caven,6,5,46.26,5
 players-championship,2013,1151,2013 Players Championship 1,2013-05-04,13,Robert Thornton,960,Ronny Huybrechts,6,0,45.8,4
-players-championship,2013,1155,2013 Players Championship 4,2013-05-26,10,Jamie Caven,892,Jelle Klaasen,6,4,,5
-players-championship,2013,1154,2013 Players Championship 3,2013-05-25,10,Jamie Caven,5,Paul Nicholson,6,4,,4
+players-championship,2013,1155,2013 Players Championship 4,2013-05-26,10,Jamie Caven,892,Jelle Klaasen,6,4,,6
+players-championship,2013,1154,2013 Players Championship 3,2013-05-25,10,Jamie Caven,5,Paul Nicholson,6,4,,5
 players-championship,2012,102,2012 Players Championship 20,2012-11-25,19,Michael van Gerwen,332,Phil Taylor,6,5,23.59,7
 players-championship,2012,100,2012 Players Championship 18,2012-11-04,19,Michael van Gerwen,76,Ian White,6,5,23.53,6
 players-championship,2012,98,2012 Players Championship 16,2012-10-21,19,Michael van Gerwen,732,Nick Fullwell,6,3,23.49,5
@@ -1412,7 +1428,7 @@ players-championship,2012,81,2012 Players Championship 7,2012-06-16,18,Ronnie Ba
 players-championship,2012,97,2012 Players Championship 14,2012-10-07,13,Robert Thornton,4,Gary Anderson,6,5,45.23,3
 players-championship,2012,99,2012 Players Championship 17,2012-11-03,9,Simon Whitlock,68,Dennis Priestley,6,2,43.67,8
 players-championship,2012,92,2012 Players Championship 12,2012-09-16,9,Simon Whitlock,33,Andy Hamilton,6,4,43.54,7
-players-championship,2012,8782,2012 Players Championship 3,2012-03-10,332,Phil Taylor,24,Wes Newton,6,1,51.57,41
+players-championship,2012,8782,2012 Players Championship 3,2012-03-10,332,Phil Taylor,24,Wes Newton,6,1,51.57,43
 players-championship,2012,101,2012 Players Championship 19,2012-11-24,142,Dave Chisnall,332,Phil Taylor,6,3,32.2,6
 players-championship,2012,83,2012 Players Championship 9,2012-06-30,142,Dave Chisnall,18,Ronnie Baxter,6,4,31.8,5
 players-championship,2012,110,2012 Players Championship 6,2012-05-27,142,Dave Chisnall,137,Justin Pipe,6,4,31.7,4
@@ -1421,22 +1437,22 @@ players-championship,2012,25,2012 Players Championship 4,2012-03-11,142,Dave Chi
 players-championship,2012,941,2012 Players Championship 15,2012-10-20,139,Peter Wright,13,Robert Thornton,6,1,42.61,1
 players-championship,2012,8323,2012 Players Championship 1,2012-01-28,137,Justin Pipe,5,Paul Nicholson,6,0,40.22,4
 players-championship,2012,1133,2012 Players Championship 2,2012-01-29,104,Michael Smith,137,Justin Pipe,6,3,21.36,1
-players-championship,2012,84,2012 Players Championship 10,2012-07-01,37,Colin Lloyd,33,Andy Hamilton,6,5,38.9,9
-players-championship,2011,839,2011 Players Championship 24,2011-10-22,22,James Wade,137,Justin Pipe,6,3,28.54,6
+players-championship,2012,84,2012 Players Championship 10,2012-07-01,37,Colin Lloyd,33,Andy Hamilton,6,5,38.9,10
+players-championship,2011,839,2011 Players Championship 24,2011-10-22,22,James Wade,137,Justin Pipe,6,3,28.54,7
 players-championship,2011,826,2011 Players Championship 16,2011-08-28,18,Ronnie Baxter,32,Kevin Painter,6,2,,8
 players-championship,2011,160,2011 Players Championship 2,2011-01-30,18,Ronnie Baxter,148,Toni Alcinas,6,4,,7
 players-championship,2011,174,2011 Players Championship 8,2011-05-15,15,Vincent van der voort,332,Phil Taylor,6,5,35.41,3
-players-championship,2011,161,2011 Players Championship 3,2011-02-19,10,Jamie Caven,133,Adrian Lewis,6,2,,3
-players-championship,2011,177,2011 Players Championship 11,2011-06-11,5,Paul Nicholson,138,Steve Brown (Eng),6,4,32.09,3
-players-championship,2011,176,2011 Players Championship 10,2011-05-22,5,Paul Nicholson,25,Terry Jenkins,6,3,32.03,2
-players-championship,2011,167,2011 Players Championship 5,2011-03-26,5,Paul Nicholson,133,Adrian Lewis,6,4,31.88,1
+players-championship,2011,161,2011 Players Championship 3,2011-02-19,10,Jamie Caven,133,Adrian Lewis,6,2,,4
+players-championship,2011,177,2011 Players Championship 11,2011-06-11,5,Paul Nicholson,138,Steve Brown (Eng),6,4,32.09,4
+players-championship,2011,176,2011 Players Championship 10,2011-05-22,5,Paul Nicholson,25,Terry Jenkins,6,3,32.03,3
+players-championship,2011,167,2011 Players Championship 5,2011-03-26,5,Paul Nicholson,133,Adrian Lewis,6,4,31.88,2
 players-championship,2011,830,2011 Players Championship 19,2011-09-24,4,Gary Anderson,37,Colin Lloyd,6,2,40.76,9
 players-championship,2011,828,2011 Players Championship 18,2011-09-04,4,Gary Anderson,139,Peter Wright,6,2,40.7,8
 players-championship,2011,179,2011 Players Championship 13,2011-06-18,4,Gary Anderson,24,Wes Newton,6,5,40.49,6
 players-championship,2011,820,2011 Players Championship 14,2011-06-19,4,Gary Anderson,30,Andy Smith,6,3,40.49,7
-players-championship,2011,847,2011 Players Championship 31,2011-11-27,332,Phil Taylor,137,Justin Pipe,6,4,51.29,40
-players-championship,2011,846,2011 Players Championship 30,2011-11-26,332,Phil Taylor,18,Ronnie Baxter,6,1,51.29,39
-players-championship,2011,832,2011 Players Championship 21,2011-10-01,332,Phil Taylor,19,Michael van Gerwen,6,3,51.13,38
+players-championship,2011,847,2011 Players Championship 31,2011-11-27,332,Phil Taylor,137,Justin Pipe,6,4,51.29,42
+players-championship,2011,846,2011 Players Championship 30,2011-11-26,332,Phil Taylor,18,Ronnie Baxter,6,1,51.29,41
+players-championship,2011,832,2011 Players Championship 21,2011-10-01,332,Phil Taylor,19,Michael van Gerwen,6,3,51.13,40
 players-championship,2011,827,2011 Players Championship 17,2011-09-03,317,Raymond van Barneveld,36,John Part,6,2,44.37,7
 players-championship,2011,845,2011 Players Championship 29,2011-11-06,142,Dave Chisnall,137,Justin Pipe,6,4,31.15,1
 players-championship,2011,831,2011 Players Championship 20,2011-09-25,141,Richie Burnett,142,Dave Chisnall,6,4,44.63,1
@@ -1449,48 +1465,50 @@ players-championship,2011,162,2011 Players Championship 4,2011-02-20,36,John Par
 players-championship,2011,842,2011 Players Championship 27,2011-10-30,34,Mervyn King,24,Wes Newton,6,3,45.63,5
 players-championship,2011,159,2011 Players Championship 1,2011-01-29,34,Mervyn King,15,Vincent van der voort,6,1,44.88,4
 players-championship,2011,178,2011 Players Championship 12,2011-06-12,30,Andy Smith,142,Dave Chisnall,6,2,27.72,4
-players-championship,2011,840,2011 Players Championship 25,2011-10-23,27,Colin Osborne,77,James Richardson,6,2,36.34,3
-players-championship,2011,168,2011 Players Championship 6,2011-03-27,24,Wes Newton,5,Paul Nicholson,6,4,33.58,4
-players-championship,2011,841,2011 Players Championship 26,2011-10-29,22,James Wade,317,Raymond van Barneveld,6,2,28.56,7
+players-championship,2011,840,2011 Players Championship 25,2011-10-23,27,Colin Osborne,77,James Richardson,6,2,36.34,4
+players-championship,2011,168,2011 Players Championship 6,2011-03-27,24,Wes Newton,5,Paul Nicholson,6,4,33.58,5
 players-championship,2011,175,2011 Players Championship 9,2011-05-21,4,Gary Anderson,25,Terry Jenkins,6,3,40.41,5
-players-championship,2010,196,2010 Players Championship 9,2010-04-10,9,Simon Whitlock,4,Gary Anderson,6,4,41.1,1
-players-championship,2010,148,2010 Players Championship 36,2010-11-27,332,Phil Taylor,23,Mark Walsh,6,3,50.29,37
-players-championship,2010,154,2010 Players Championship 19 - US Open,2010-06-27,332,Phil Taylor,29,Denis Ovens,6,3,49.87,36
-players-championship,2010,205,2010 Players Championship 14,2010-05-16,332,Phil Taylor,9,Simon Whitlock,6,4,49.75,35
-players-championship,2010,192,2010 Players Championship 7,2010-03-13,332,Phil Taylor,39,Mark Dudbridge,6,0,49.58,34
-players-championship,2010,188,2010 Players Championship 4,2010-02-27,332,Phil Taylor,25,Terry Jenkins,6,1,49.54,33
+players-championship,2011,841,2011 Players Championship 26,2011-10-29,22,James Wade,317,Raymond van Barneveld,6,2,28.56,8
+players-championship,2010,136,2010 Players Championship 25,2010-09-04,133,Adrian Lewis,143,Steve Farmer,6,4,25.62,6
+players-championship,2010,148,2010 Players Championship 36,2010-11-27,332,Phil Taylor,23,Mark Walsh,6,3,50.29,39
+players-championship,2010,154,2010 Players Championship 19 - US Open,2010-06-27,332,Phil Taylor,29,Denis Ovens,6,3,49.87,38
+players-championship,2010,205,2010 Players Championship 14,2010-05-16,332,Phil Taylor,9,Simon Whitlock,6,4,49.75,37
+players-championship,2010,192,2010 Players Championship 7,2010-03-13,332,Phil Taylor,39,Mark Dudbridge,6,0,49.58,36
+players-championship,2010,188,2010 Players Championship 4,2010-02-27,332,Phil Taylor,25,Terry Jenkins,6,1,49.54,35
 players-championship,2010,139,2010 Players Championship 28,2010-09-19,143,Steve Farmer,32,Kevin Painter,6,4,,1
-players-championship,2010,136,2010 Players Championship 25,2010-09-04,133,Adrian Lewis,143,Steve Farmer,6,4,25.62,4
-players-championship,2010,191,2010 Players Championship 6,2010-03-07,133,Adrian Lewis,23,Mark Walsh,6,4,25.12,3
-players-championship,2010,8338,2010 Players Championship 22,2010-08-22,68,Dennis Priestley,140,Mark Hylton,6,3,,6
-players-championship,2010,137,2010 Players Championship 26,2010-09-05,37,Colin Lloyd,9,Simon Whitlock,6,4,37.08,8
-players-championship,2010,135,2010 Players Championship 24 - Canadian Masters 2010,2010-08-29,37,Colin Lloyd,10,Jamie Caven,6,1,37.06,7
-players-championship,2010,184,2010 Players Championship 1,2010-02-06,37,Colin Lloyd,28,Wayne Jones,6,2,36.5,6
+players-championship,2010,191,2010 Players Championship 6,2010-03-07,133,Adrian Lewis,23,Mark Walsh,6,4,25.12,5
+players-championship,2010,8338,2010 Players Championship 22,2010-08-22,68,Dennis Priestley,140,Mark Hylton,6,3,,7
+players-championship,2010,137,2010 Players Championship 26,2010-09-05,37,Colin Lloyd,9,Simon Whitlock,6,4,37.08,9
+players-championship,2010,135,2010 Players Championship 24 - Canadian Masters 2010,2010-08-29,37,Colin Lloyd,10,Jamie Caven,6,1,37.06,8
+players-championship,2010,184,2010 Players Championship 1,2010-02-06,37,Colin Lloyd,28,Wayne Jones,6,2,36.5,7
 players-championship,2010,186,2010 Players Championship 3,2010-02-20,34,Mervyn King,33,Andy Hamilton,6,3,43.94,3
 players-championship,2010,129,2010 Players Championship 18,2010-06-20,30,Andy Smith,35,Alan Tabern,6,4,26.74,3
 players-championship,2010,185,2010 Players Championship 2,2010-02-07,29,Denis Ovens,4,Gary Anderson,6,5,,2
-players-championship,2010,147,2010 Players Championship 35,2010-11-07,24,Wes Newton,14,Mark Webster,6,1,33.2,3
-players-championship,2010,146,2010 Players Championship 34,2010-11-06,24,Wes Newton,37,Colin Lloyd,6,2,33.19,2
-players-championship,2010,200,2010 Players Championship 11,2010-04-24,24,Wes Newton,30,Andy Smith,6,2,32.66,1
+players-championship,2010,147,2010 Players Championship 35,2010-11-07,24,Wes Newton,14,Mark Webster,6,1,33.2,4
+players-championship,2010,146,2010 Players Championship 34,2010-11-06,24,Wes Newton,37,Colin Lloyd,6,2,33.19,3
+players-championship,2010,200,2010 Players Championship 11,2010-04-24,24,Wes Newton,30,Andy Smith,6,2,32.66,2
 players-championship,2010,149,2010 Players Championship 37,2010-11-28,23,Mark Walsh,332,Phil Taylor,6,4,45.82,4
-players-championship,2010,138,2010 Players Championship 27,2010-09-18,22,James Wade,25,Terry Jenkins,6,4,27.45,5
+players-championship,2010,138,2010 Players Championship 27,2010-09-18,22,James Wade,25,Terry Jenkins,6,4,27.45,6
 players-championship,2010,208,2010 Players Championship 16,2010-06-13,18,Ronnie Baxter,29,Denis Ovens,6,5,,6
 players-championship,2010,194,2010 Players Championship 8,2010-03-20,17,Barrie Bates,29,Denis Ovens,6,5,40.42,2
 players-championship,2010,128,2010 Players Championship 17,2010-06-19,15,Vincent van der voort,28,Wayne Jones,6,5,34.5,2
 players-championship,2010,190,2010 Players Championship 5,2010-03-06,15,Vincent van der voort,28,Wayne Jones,6,2,34.21,1
 players-championship,2010,144,2010 Players Championship 32,2010-10-23,14,Mark Webster,141,Richie Burnett,6,4,27.2,1
 players-championship,2010,156,2010 Players Championship 21,2010-06-29,11,Co Stompe,22,James Wade,6,3,47.8,1
-players-championship,2010,141,2010 Players Championship 30,2010-10-03,10,Jamie Caven,18,Ronnie Baxter,6,5,,2
-players-championship,2010,134,2010 Players Championship 23,2010-08-28,10,Jamie Caven,19,Michael van Gerwen,6,4,,1
+players-championship,2010,141,2010 Players Championship 30,2010-10-03,10,Jamie Caven,18,Ronnie Baxter,6,5,,3
+players-championship,2010,134,2010 Players Championship 23,2010-08-28,10,Jamie Caven,19,Michael van Gerwen,6,4,,2
 players-championship,2010,145,2010 Players Championship 33,2010-10-24,9,Simon Whitlock,141,Richie Burnett,6,4,41.64,6
 players-championship,2010,140,2010 Players Championship 29,2010-10-02,9,Simon Whitlock,68,Dennis Priestley,6,1,41.58,5
 players-championship,2010,204,2010 Players Championship 13,2010-05-15,9,Simon Whitlock,20,Steve Beaton,6,4,41.2,4
 players-championship,2010,202,2010 Players Championship 12,2010-05-08,9,Simon Whitlock,33,Andy Hamilton,6,0,41.18,3
 players-championship,2010,198,2010 Players Championship 10,2010-04-17,9,Simon Whitlock,37,Colin Lloyd,6,4,41.12,2
+players-championship,2010,196,2010 Players Championship 9,2010-04-10,9,Simon Whitlock,4,Gary Anderson,6,4,41.1,1
 players-championship,2010,143,2010 Players Championship 31 - John McEvoy Gold Dart Classic,2010-10-17,4,Gary Anderson,69,Dennis Smith,6,1,39.82,4
 players-championship,2010,8370,2010 Players Championship 20,2010-06-28,4,Gary Anderson,9,Simon Whitlock,6,4,39.52,3
 players-championship,2010,207,2010 Players Championship 15,2010-06-12,4,Gary Anderson,23,Mark Walsh,6,1,39.47,2
 players-championship,2009,466,2009 Players Championship 14 - Wales,2009-05-09,4,Gary Anderson,34,Mervyn King,6,2,38.38,1
+players-championship,2009,487,2009 Players Championship 27 - Killarney,2009-10-18,332,Phil Taylor,5,Paul Nicholson,6,0,49.18,34
+players-championship,2009,485,2009 Players Championship 26 - Ireland,2009-10-04,332,Phil Taylor,24,Wes Newton,6,1,49.14,33
 players-championship,2009,461,2009 Players Championship 11 - Nuland,2009-04-05,332,Phil Taylor,4,Gary Anderson,6,2,48.64,32
 players-championship,2009,460,2009 Players Championship 10 - Nuland,2009-04-04,332,Phil Taylor,4,Gary Anderson,6,5,48.64,31
 players-championship,2009,456,2009 Players Championship 8 - South,2009-03-21,332,Phil Taylor,18,Ronnie Baxter,6,2,48.6,30
@@ -1498,25 +1516,35 @@ players-championship,2009,451,2009 Players Championship 5 - Germany,2009-03-01,3
 players-championship,2009,870,2009 Players Championship 4 - Germany,2009-02-28,332,Phil Taylor,133,Adrian Lewis,6,0,48.54,28
 players-championship,2009,902,2009 Players Championship 3 - Gibraltar,2009-01-18,332,Phil Taylor,39,Mark Dudbridge,6,1,48.43,27
 players-championship,2009,901,2009 Players Championship 2 - Gibraltar,2009-01-17,332,Phil Taylor,35,Alan Tabern,6,2,48.43,26
+players-championship,2009,484,2009 Players Championship 25 - Ireland,2009-10-03,133,Adrian Lewis,33,Andy Hamilton,6,4,24.7,4
+players-championship,2009,482,2009 Players Championship 23 - Austria,2009-09-05,133,Adrian Lewis,158,Carlos Rodriguez,6,4,24.62,3
+players-championship,2009,479,2009 Players Championship 21 - Canada,2009-08-16,68,Dennis Priestley,24,Wes Newton,6,4,,6
 players-championship,2009,454,2009 Players Championship 7 - North West,2009-03-14,68,Dennis Priestley,37,Colin Lloyd,6,1,,5
+players-championship,2009,480,2009 Players Championship 22 - Atlanta,2009-08-22,37,Colin Lloyd,22,James Wade,6,2,36.04,6
 players-championship,2009,472,2009 Players Championship 17 - Germany,2009-06-20,30,Andy Smith,37,Colin Lloyd,6,5,25.74,2
+players-championship,2009,492,2009 Players Championship 31 - Scotland,2009-11-08,27,Colin Osborne,19,Michael van Gerwen,6,4,34.39,3
 players-championship,2009,471,2009 Players Championship 16 - Barnsley,2009-06-14,27,Colin Osborne,4,Gary Anderson,6,2,33.99,2
 players-championship,2009,897,2009 Players Championship 1 - Bobby Bourn Memorial,2009-01-10,25,Terry Jenkins,39,Mark Dudbridge,6,3,,4
+players-championship,2009,491,2009 Players Championship 30 - Scotland,2009-11-07,24,Wes Newton,20,Steve Beaton,6,5,32.2,1
 players-championship,2009,473,2009 Players Championship 18 - Germany,2009-06-21,23,Mark Walsh,33,Andy Hamilton,6,5,44.38,3
 players-championship,2009,470,2009 Players Championship 15 - Barnsley,2009-06-13,23,Mark Walsh,10,Jamie Caven,6,4,44.36,2
 players-championship,2009,458,2009 Players Championship 9 - West Midlands,2009-03-28,23,Mark Walsh,332,Phil Taylor,6,4,44.15,1
+players-championship,2009,489,2009 Players Championship 29 - Nuland,2009-10-25,22,James Wade,136,Brendan Dolan,6,2,26.55,5
 players-championship,2009,464,2009 Players Championship 13 - East Midlands,2009-04-18,22,James Wade,37,Colin Lloyd,6,4,26.03,4
+players-championship,2009,488,2009 Players Championship 28 - Nuland,2009-10-24,20,Steve Beaton,24,Wes Newton,6,1,45.55,1
 players-championship,2009,462,2009 Players Championship 12 - South West,2009-04-11,19,Michael van Gerwen,15,Vincent van der voort,6,3,19.96,1
 players-championship,2009,475,2009 Players Championship 19 - Las Vegas,2009-06-30,18,Ronnie Baxter,332,Phil Taylor,6,2,,5
 players-championship,2009,452,2009 Players Championship 6 - Scotland,2009-03-07,13,Robert Thornton,68,Dennis Priestley,6,5,41.65,2
-players-championship,2008,427,2008 Players Championship 19 - Eindhoven,2008-08-31,332,Phil Taylor,25,Terry Jenkins,3,0,48.05,24
+players-championship,2009,483,2009 Players Championship 24 - Austria,2009-09-06,10,Jamie Caven,20,Steve Beaton,6,2,,1
+players-championship,2009,478,2009 Players Championship 20 - Australian Open,2009-08-09,5,Paul Nicholson,13,Robert Thornton,6,1,30.25,1
+players-championship,2008,411,2008 Players Championship 8 - Antwerp Darts Trophy,2008-04-12,332,Phil Taylor,30,Andy Smith,3,0,47.66,19
 players-championship,2008,428,2008 Players Championship 20 - Ireland Open Autumn Classic,2008-09-06,1337,Felix McBrearty,201,Chris Mason,3,1,,1
 players-championship,2008,432,2008 Players Championship 24 - Ireland,2008-10-04,332,Phil Taylor,22,James Wade,3,2,48.14,25
+players-championship,2008,427,2008 Players Championship 19 - Eindhoven,2008-08-31,332,Phil Taylor,25,Terry Jenkins,3,0,48.05,24
 players-championship,2008,426,2008 Players Championship 18 - Eindhoven,2008-08-30,332,Phil Taylor,22,James Wade,3,1,48.05,23
 players-championship,2008,421,2008 Players Championship 14 - Bobby Bourn Memorial Trophy,2008-07-19,332,Phil Taylor,18,Ronnie Baxter,3,0,47.93,22
 players-championship,2008,418,2008 Players Championship 13 - Las Vegas,2008-06-29,332,Phil Taylor,18,Ronnie Baxter,3,1,47.88,21
 players-championship,2008,416,2008 Players Championship 11 - Bristol,2008-06-14,332,Phil Taylor,35,Alan Tabern,3,0,47.84,20
-players-championship,2008,411,2008 Players Championship 8 - Antwerp Darts Trophy,2008-04-12,332,Phil Taylor,30,Andy Smith,3,0,47.66,19
 players-championship,2008,409,2008 Players Championship 7 - Midlands,2008-03-29,332,Phil Taylor,37,Colin Lloyd,3,0,47.62,18
 players-championship,2008,408,2008 Players Championship 6 - Germany,2008-03-23,332,Phil Taylor,28,Wayne Jones,3,1,47.61,17
 players-championship,2008,407,2008 Players Championship 5 - Germany,2008-03-22,332,Phil Taylor,317,Raymond van Barneveld,3,1,47.61,16
@@ -1540,7 +1568,7 @@ players-championship,2008,436,2008 Players Championship 27 - Scotland,2008-10-19
 players-championship,2008,968,2008 Players Championship 2 - Gibraltar,2008-01-20,22,James Wade,29,Denis Ovens,3,1,24.79,1
 players-championship,2008,430,2008 Players Championship 22 - Wales,2008-09-20,18,Ronnie Baxter,10,Jamie Caven,3,0,,4
 players-championship,2008,423,2008 Players Championship 15 - Australian Open,2008-08-10,13,Robert Thornton,5,Paul Nicholson,3,1,41.07,1
-players-championship,2007,384,2007 Players Championship 13 - Windy City Open,2007-09-16,18,Ronnie Baxter,22,James Wade,3,1,,3
+players-championship,2007,1336,2007 Players Championship 12 - Ireland Open Autumn Classic,2007-09-09,29,Denis Ovens,27,Colin Osborne,3,0,,1
 players-championship,2007,393,2007 Players Championship 18 - John McEvoy Classic,2007-11-04,892,Jelle Klaasen,15,Vincent van der voort,3,2,23.05,1
 players-championship,2007,395,2007 Players Championship 20 - Holland,2007-11-11,332,Phil Taylor,317,Raymond van Barneveld,3,2,47.24,14
 players-championship,2007,394,2007 Players Championship 19 - Holland,2007-11-10,332,Phil Taylor,201,Chris Mason,3,0,47.24,13
@@ -1550,37 +1578,37 @@ players-championship,2007,385,2007 Players Championship 14 - Wales,2007-09-22,31
 players-championship,2007,1362,2007 Players Championship 9 - Las Vegas,2007-07-01,317,Raymond van Barneveld,25,Terry Jenkins,3,2,40.2,4
 players-championship,2007,1067,2007 Players Championship 3 - Germany,2007-03-24,317,Raymond van Barneveld,18,Ronnie Baxter,3,1,39.93,3
 players-championship,2007,988,2007 Players Championship 1 - Gibraltar,2007-01-20,317,Raymond van Barneveld,133,Adrian Lewis,3,1,39.75,2
+players-championship,2007,1338,2007 Players Championship 7 - Hayling Island,2007-06-16,25,Terry Jenkins,24,Wes Newton,3,0,,2
+players-championship,2007,8483,2007 Players Championship 6 - Thialf Darts Trophy,2007-06-03,26,Roland Scholten,201,Chris Mason,3,1,,1
 players-championship,2007,1361,2007 Players Championship 5 - Open Holland Masters,2007-04-29,16,Peter Manley,22,James Wade,3,0,45.14,1
+players-championship,2007,384,2007 Players Championship 13 - Windy City Open,2007-09-16,18,Ronnie Baxter,22,James Wade,3,1,,3
+players-championship,2007,8863,2007 Players Championship 11 - Atlanta,2007-08-26,21,Wayne Mardle,22,James Wade,3,2,,2
+players-championship,2007,392,2007 Players Championship 17 - German Darts Trophy,2007-10-27,21,Wayne Mardle,22,James Wade,3,1,,3
+players-championship,2007,8482,2007 Players Championship 4 - Antwerp Darts Trophy,2007-04-15,25,Terry Jenkins,37,Colin Lloyd,3,1,,1
+players-championship,2007,1363,2007 Players Championship 8 - Hayling Island,2007-06-17,36,John Part,34,Mervyn King,3,1,40.97,1
 players-championship,2007,1062,2007 Players Championship 2 - Gibraltar,2007-01-21,33,Andy Hamilton,37,Colin Lloyd,3,1,39.85,1
 players-championship,2007,390,2007 Players Championship 16 - Scotland,2007-10-20,30,Andy Smith,22,James Wade,3,0,24.08,1
-players-championship,2007,1336,2007 Players Championship 12 - Ireland Open Autumn Classic,2007-09-09,29,Denis Ovens,27,Colin Osborne,3,0,,1
-players-championship,2007,8483,2007 Players Championship 6 - Thialf Darts Trophy,2007-06-03,26,Roland Scholten,201,Chris Mason,3,1,,1
-players-championship,2007,1338,2007 Players Championship 7 - Hayling Island,2007-06-16,25,Terry Jenkins,24,Wes Newton,3,0,,2
-players-championship,2007,8482,2007 Players Championship 4 - Antwerp Darts Trophy,2007-04-15,25,Terry Jenkins,37,Colin Lloyd,3,1,,1
-players-championship,2007,392,2007 Players Championship 17 - German Darts Trophy,2007-10-27,21,Wayne Mardle,22,James Wade,3,1,,3
-players-championship,2007,1363,2007 Players Championship 8 - Hayling Island,2007-06-17,36,John Part,34,Mervyn King,3,1,40.97,1
-players-championship,2007,8863,2007 Players Championship 11 - Atlanta,2007-08-26,21,Wayne Mardle,22,James Wade,3,2,,2
+players-championship,2006,1339,2006 Players Championship - Holland 1,2006-11-11,37,Colin Lloyd,167,Mick McGowan,3,0,33.26,4
 players-championship,2006,8470,2006 Players Championship - Hayling Island 1,2006-06-17,37,Colin Lloyd,17,Barrie Bates,3,1,32.86,3
 players-championship,2006,1375,2006 Players Championship - Holland 2,2006-11-12,17,Barrie Bates,332,Phil Taylor,3,2,37.07,1
+players-championship,2006,8462,2006 Players Championship - Bobby Bourn Memorial Trophy,2006-07-22,332,Phil Taylor,26,Roland Scholten,3,1,45.94,8
 players-championship,2006,1371,2006 Players Championship - Ireland,2006-10-21,332,Phil Taylor,29,Denis Ovens,3,0,46.19,10
 players-championship,2006,8475,2006 Players Championship - Wales,2006-09-23,332,Phil Taylor,22,James Wade,3,1,46.11,9
-players-championship,2006,8462,2006 Players Championship - Bobby Bourn Memorial Trophy,2006-07-22,332,Phil Taylor,26,Roland Scholten,3,1,45.94,8
 players-championship,2006,8471,2006 Players Championship - Hayling Island 2,2006-06-18,317,Raymond van Barneveld,133,Adrian Lewis,3,1,39.16,1
 players-championship,2006,8459,2006 Players Championship - Scotland,2006-11-04,133,Adrian Lewis,167,Mick McGowan,3,1,21.79,2
 players-championship,2006,8458,2006 Players Championship - Gibraltar,2006-01-21,68,Dennis Priestley,25,Terry Jenkins,3,2,,1
-players-championship,2006,1339,2006 Players Championship - Holland 1,2006-11-11,37,Colin Lloyd,167,Mick McGowan,3,0,33.26,4
-players-championship,2005,8510,2005 Players Championship - Scotland,2005-11-05,133,Adrian Lewis,167,Mick McGowan,3,0,20.79,1
-players-championship,2005,1074,2005 Players Championship - Isle of Wight 1,2005-06-18,18,Ronnie Baxter,26,Roland Scholten,3,2,,2
-players-championship,2005,8506,2005 Players Championship - Holland 2,2005-11-13,332,Phil Taylor,125,Steve Maish,3,0,45.25,7
 players-championship,2005,8514,2005 Players Championship - Holland 1,2005-11-12,332,Phil Taylor,37,Colin Lloyd,3,0,45.25,6
 players-championship,2005,8429,2005 Players Championship - Wales,2005-09-24,332,Phil Taylor,37,Colin Lloyd,3,2,45.11,4
 players-championship,2005,8412,2005 Players Championship - Ireland,2005-10-22,332,Phil Taylor,2027,Bob Anderson,3,2,45.19,5
 players-championship,2005,1076,2005 Players Championship - Bobby Bourn Memorial Trophy,2005-07-23,332,Phil Taylor,21,Wayne Mardle,3,0,44.94,3
 players-championship,2005,8532,2005 Players Championship - Isle of Wight 2,2005-06-19,37,Colin Lloyd,51,Andy Jenkins,3,1,31.87,2
+players-championship,2005,1074,2005 Players Championship - Isle of Wight 1,2005-06-18,18,Ronnie Baxter,26,Roland Scholten,3,2,,2
+players-championship,2005,8506,2005 Players Championship - Holland 2,2005-11-13,332,Phil Taylor,125,Steve Maish,3,0,45.25,7
+players-championship,2005,8510,2005 Players Championship - Scotland,2005-11-05,133,Adrian Lewis,167,Mick McGowan,3,0,20.79,1
 players-championship,2004,8388,2004 Players Championship - Holland,2004-11-06,18,Ronnie Baxter,30,Andy Smith,3,0,,1
-players-championship,2004,1127,2004 Players Championship - Bobby Bourn Memorial Trophy,2004-07-24,332,Phil Taylor,51,Andy Jenkins,3,0,43.95,2
-players-championship,2004,8387,2004 Players Championship - Scotland,2004-11-13,39,Mark Dudbridge,16,Peter Manley,3,1,31.84,1
 players-championship,2004,8541,2004 Players Championship - Ireland,2004-10-16,37,Colin Lloyd,332,Phil Taylor,1,0,31.19,1
+players-championship,2004,8387,2004 Players Championship - Scotland,2004-11-13,39,Mark Dudbridge,16,Peter Manley,3,1,31.84,1
+players-championship,2004,1127,2004 Players Championship - Bobby Bourn Memorial Trophy,2004-07-24,332,Phil Taylor,51,Andy Jenkins,3,0,43.95,2
 players-championship,2004,8389,2004 Players Championship - Wales,2004-09-25,21,Wayne Mardle,37,Colin Lloyd,3,2,,1
 players-championship,2003,8293,2003 Players Championship - Bobby Bourn Memorial Trophy,2003-07-26,332,Phil Taylor,36,John Part,7,2,42.95,1
 players-championship-finals,2026,10872,2026 Players Championship Finals,2026-11-29,11902,Martin Schindler,32895,Kevin Doets,11,8,30.29,1
@@ -1766,7 +1794,7 @@ qualifiers,2026,10827,2026 Euro Tour 3 (Wieze) East Europe Qualifier,2026-01-25,
 qualifiers,2026,10825,2026 Euro Tour 1 (Krakow) East Europe Qualifier,2026-01-24,192,Boris Krcmar,39583,Andras Borbely,6,5,46.37,6
 qualifiers,2026,10771,2026 ET10 Tour Card Holder Qualifier,2026-05-20,162,Mickey Mansell,33768,Alexander Merkx,6,4,52.72,1
 qualifiers,2026,10757,2026 ET6 Tour Card Holder Qualifier,2026-04-01,156,Kim Huybrechts,585,Max Hopp,6,4,40.37,3
-qualifiers,2025,10591,2025 European Tour 10 (Antwerp) Host Nation Qualifier,2025-08-28,1096,Francois Schweyen,36893,Michael De Meyer,6,1,35.81,2
+qualifiers,2025,10581,2025 European Tour 1 (Wieze) Host Nation Qualifier,2025-03-06,1096,Francois Schweyen,45768,Timo Ritter,6,1,35.33,1
 qualifiers,2025,10562,2025 UK & Ire Qualifying School Stage 2 Day 1,2025-01-09,43829,Tom Bissell,32078,Bradley Brooks,6,5,37.52,1
 qualifiers,2025,10578,2025 Euro Tour 8 (Leverkusen) East Europe Qualifier,2025-02-16,43412,Petr Krivka,35622,Benjamin Pratnemer,6,3,43.92,2
 qualifiers,2025,10569,2025 Euro Tour 3 (Riesa) East Europe Qualifier,2025-02-02,43412,Petr Krivka,195,Krzysztof Kciuk,6,3,43.88,1
@@ -1818,7 +1846,7 @@ qualifiers,2025,10508,2025 ET10 Tour Card Holder Qualifier,2025-06-20,11109,Chri
 qualifiers,2025,10561,2025 UK & Ire Qualifying School Stage 1 Day 3,2025-01-08,2405,Alex Williams,32087,Greg Ritchie,5,2,27.25,1
 qualifiers,2025,10427,2025 PDC UK Open Amateur Qualifier 1,2025-01-20,1729,Graham Usher,32843,Adam Mould,5,4,51.6,2
 qualifiers,2025,10580,2025 European Tour 5 (Graz) Host Nation Qualifier,2025-04-24,1124,Christian Goedl,39911,Dominik Haberl,6,5,45.1,1
-qualifiers,2025,10581,2025 European Tour 1 (Wieze) Host Nation Qualifier,2025-03-06,1096,Francois Schweyen,45768,Timo Ritter,6,1,35.33,1
+qualifiers,2025,10591,2025 European Tour 10 (Antwerp) Host Nation Qualifier,2025-08-28,1096,Francois Schweyen,36893,Michael De Meyer,6,1,35.81,2
 qualifiers,2025,10565,2025 UK & Ire Qualifying School Stage 2 Day 4,2025-01-12,358,Jim Long,44188,Kelvin O'Keefe,6,4,56.63,1
 qualifiers,2025,10483,2025 ET2 Tour Card Holder Qualifier,2025-02-12,271,Ricky Evans,146,Mensur Suljovic,6,2,34.54,1
 qualifiers,2025,10560,2025 UK & Ire Qualifying School Stage 1 Day 2,2025-01-07,230,Jamie Atkins,40100,David Sumner,5,1,36.7,1
@@ -1831,6 +1859,7 @@ qualifiers,2025,10503,2025 ET8 Tour Card Holder Qualifier,2025-05-14,156,Kim Huy
 qualifiers,2025,10544,2025 ET14 Tour Card Holder Qualifier,2025-09-11,153,William O'Connor,33630,Maik Kuivenhoven,6,2,39.16,3
 qualifiers,2025,10494,2025 ET5 Tour Card Holder Qualifier,2025-04-02,153,William O'Connor,892,Jelle Klaasen,6,2,38.72,2
 qualifiers,2025,10431,2025 Winmau World Masters (Preliminary),2025-01-29,153,William O'Connor,31027,Richard Veenstra,2,0,38.54,1
+qualifiers,2025,10595,2025 PDC UK Open Amateur Qual 4,2025-02-09,111,Paul Rowley,41354,Dan Outwin,5,0,61.69,1
 qualifiers,2025,10507,2025 ET9 Tour Card Holder Qualifier,2025-06-20,76,Ian White,162,Mickey Mansell,6,4,54.84,1
 qualifiers,2024,10373,2024 Euro Tour 3 (Riesa) East Europe Qualifier,2024-02-11,35217,Alexander Masek,31100,Patrik Kovacs,6,4,32.94,1
 qualifiers,2024,10353,2024 UK & Ire Qualifying School Stage 2 Day 2,2024-01-12,40297,Robert Grundy,34992,Dom Taylor,6,2,46.46,1
@@ -1842,8 +1871,8 @@ qualifiers,2024,10187,2024 Euro Tour 5 (Graz) East Europe Qualifier,2024-04-06,3
 qualifiers,2024,10374,2024 Euro Tour 4 (Sindelfingen) East Europe Qualifier,2024-02-11,36616,Romeo Grbavac,30992,Tytus Kanik,6,5,29.44,2
 qualifiers,2024,10371,2024 Euro Tour 1 (Wieze) East Europe Qualifier,2024-02-10,36616,Romeo Grbavac,38363,Dominik Moravcik,6,3,29.43,1
 qualifiers,2024,10329,2024 Euro Tour 7 (Rosmalen) East Europe Qualifier,2024-04-07,35181,Jiri Brejcha,31100,Patrik Kovacs,6,3,41.16,1
-qualifiers,2024,10379,2024 Euro Tour 11 (Budapest) East Europe Qualifier,2024-06-01,36287,Sebastian Bialecki,30992,Tytus Kanik,6,1,20.49,9
-qualifiers,2024,10378,2024 Euro Tour 10 (Antwerp) East Europe Qualifier,2024-06-01,36287,Sebastian Bialecki,39165,Nandor Pres,6,3,20.49,8
+qualifiers,2024,10378,2024 Euro Tour 10 (Antwerp) East Europe Qualifier,2024-06-01,36287,Sebastian Bialecki,39165,Nandor Pres,6,3,20.49,9
+qualifiers,2024,10379,2024 Euro Tour 11 (Budapest) East Europe Qualifier,2024-06-01,36287,Sebastian Bialecki,30992,Tytus Kanik,6,1,20.49,8
 qualifiers,2024,10313,2024 Euro Tour 6 (Kiel) East Europe Qualifier,2024-04-06,36287,Sebastian Bialecki,30992,Tytus Kanik,6,5,20.33,7
 qualifiers,2024,10376,2024 Euro Tour 8 (Leverkusen) East Europe Qualifier,2024-04-07,35622,Benjamin Pratnemer,42129,Damian Palaszewski,6,1,45.02,1
 qualifiers,2024,10359,2024 European Qualifying School Stage 2 Day 1,2024-01-11,35012,Martijn Dragt,36408,Chris Landman,6,5,35.63,1
@@ -1855,7 +1884,7 @@ qualifiers,2024,10362,2024 European Qualifying School Stage 2 Day 4,2024-01-14,3
 qualifiers,2024,10352,2024 UK & Ire Qualifying School Stage 2 Day 1,2024-01-11,1282,Steve Lennon,32865,William Borland,6,4,30.13,1
 qualifiers,2024,10360,2024 European Qualifying School Stage 2 Day 2,2024-01-12,892,Jelle Klaasen,33281,Benjamin Reus,6,5,39.24,1
 qualifiers,2024,10377,2024 Euro Tour 9 (Hildesheim) East Europe Qualifier,2024-05-31,195,Krzysztof Kciuk,36616,Romeo Grbavac,6,3,43.97,3
-qualifiers,2023,10149,2023 ET2 East Europe Qualifier,2023-02-11,35189,Filip Sebesta,30992,Tytus Kanik,5,2,27.74,2
+qualifiers,2023,10148,2023 ET1 East Europe Qualifier,2023-02-11,35189,Filip Sebesta,40395,Dawid Herberg,5,3,27.74,2
 qualifiers,2023,9974,2023 UK & Ire Qualifying School Stage 2 Day 4,2023-01-15,46,Adam Smith-Neale,570,Nick Kenny,6,4,29.21,2
 qualifiers,2023,9971,2023 UK & Ire Qualifying School Stage 2 Day 1,2023-01-12,55,Arron Monk,34992,Dom Taylor,6,3,32.74,2
 qualifiers,2023,10221,2023 East Europe World Championship Qualifier,2023-11-25,195,Krzysztof Kciuk,36287,Sebastian Bialecki,7,5,43.46,2
@@ -1873,7 +1902,7 @@ qualifiers,2023,10153,2023 ET6 (Leeuwarden) East Europe Qualifier,2023-04-15,338
 qualifiers,2023,10156,2023 ET9 (Sindelfingen) East Europe Qualifier,2023-04-16,33849,Roman Benecky,36700,Vitezslav Sedlak,5,3,23.24,2
 qualifiers,2023,9950,2023 European Qualifying School Stage 2 Day 1,2023-01-12,33998,Jeffrey Sparidaans,960,Ronny Huybrechts,6,2,29.34,1
 qualifiers,2023,10166,2023 German Super League Qualifier 4,2023-10-11,34980,Markus Kessler,154,Andree Welge,5,3,38.09,1
-qualifiers,2023,10148,2023 ET1 East Europe Qualifier,2023-02-11,35189,Filip Sebesta,40395,Dawid Herberg,5,3,27.74,1
+qualifiers,2023,10149,2023 ET2 East Europe Qualifier,2023-02-11,35189,Filip Sebesta,30992,Tytus Kanik,5,2,27.74,1
 qualifiers,2023,10150,2023 ET3 East Europe Qualifier,2023-02-12,36287,Sebastian Bialecki,38210,Gabor Jagicza,5,3,19.19,5
 qualifiers,2023,10160,2023 ET12 (Budapest) East Europe Qualifier,2023-06-04,36287,Sebastian Bialecki,36700,Vitezslav Sedlak,5,2,19.49,6
 qualifiers,2023,10152,2023 ET5 (Graz) East Europe Qualifier,2023-04-15,36700,Vitezslav Sedlak,30992,Tytus Kanik,5,4,32.19,1
@@ -1885,8 +1914,8 @@ qualifiers,2023,10165,2023 German Super League Qualifier 3,2023-10-11,41158,Paul
 qualifiers,2022,9745,2022 European Qualifying School Final Stage Day 4,2022-01-15,195,Krzysztof Kciuk,31212,Tony Martinez,6,3,41.6,1
 qualifiers,2022,9742,2022 UK & Ire Qualifying School Final Stage Day 4,2022-01-15,38552,Josh Rock,32097,Nathan Rafferty,6,3,20.76,1
 qualifiers,2022,9940,2022/23 EAST EUROPE World Championship Qualifier,2022-11-19,36287,Sebastian Bialecki,1124,Christian Goedl,7,4,18.95,4
-qualifiers,2022,9917,2022 ET9 (Trier) East European Qualifier,2022-04-24,36287,Sebastian Bialecki,33873,Michal Smejda,5,0,18.38,3
-qualifiers,2022,9916,2022 ET8 (Zwolle) East European Qualifier,2022-04-24,36287,Sebastian Bialecki,31100,Patrik Kovacs,5,0,18.38,2
+qualifiers,2022,9916,2022 ET8 (Zwolle) East European Qualifier,2022-04-24,36287,Sebastian Bialecki,31100,Patrik Kovacs,5,0,18.38,3
+qualifiers,2022,9917,2022 ET9 (Trier) East European Qualifier,2022-04-24,36287,Sebastian Bialecki,33873,Michal Smejda,5,0,18.38,2
 qualifiers,2022,9914,2022 ET6 (Prague) East European Qualifier,2022-04-23,36287,Sebastian Bialecki,31100,Patrik Kovacs,5,2,18.38,1
 qualifiers,2022,9744,2022 European Qualifying School Final Stage Day 3,2022-01-14,35013,Luc Peters,31213,Mario Vandenbogaerde,6,4,29.26,1
 qualifiers,2022,9726,2022 European Qualifying School Final Stage Day 1,2022-01-12,34583,Jose Justicia,31213,Mario Vandenbogaerde,6,0,33.02,1
@@ -1899,10 +1928,10 @@ qualifiers,2022,9927,2022 ET13 (Gibraltar) EAST EUROPEAN Qualifier,2022-06-26,27
 qualifiers,2022,9925,2022 ET11 (Jena) EAST EUROPEAN Qualifier,2022-06-25,2771,Karel Sedlacek,36287,Sebastian Bialecki,5,3,43.35,8
 qualifiers,2022,9924,2022 ET10 (Budapest) EAST EUROPEAN Qualifier,2022-06-25,2771,Karel Sedlacek,36287,Sebastian Bialecki,5,4,43.35,7
 qualifiers,2022,9915,2022 ET7 (Sindelfingen) East European Qualifier,2022-04-23,2771,Karel Sedlacek,31100,Patrik Kovacs,5,1,43.18,6
-qualifiers,2022,9841,2022 ET4 East European Qualifier,2022-03-06,2771,Karel Sedlacek,31100,Patrik Kovacs,5,4,43.05,5
-qualifiers,2022,9842,2022 ET5 East European Qualifier,2022-03-06,2771,Karel Sedlacek,38209,Peter Strbik,5,0,43.05,4
-qualifiers,2022,9840,2022 ET3 East European Qualifier,2022-03-05,2771,Karel Sedlacek,33849,Roman Benecky,5,2,43.04,3
-qualifiers,2022,9839,2022 ET2 East European Qualifier,2022-03-05,2771,Karel Sedlacek,31100,Patrik Kovacs,5,2,43.04,2
+qualifiers,2022,9842,2022 ET5 East European Qualifier,2022-03-06,2771,Karel Sedlacek,38209,Peter Strbik,5,0,43.05,5
+qualifiers,2022,9841,2022 ET4 East European Qualifier,2022-03-06,2771,Karel Sedlacek,31100,Patrik Kovacs,5,4,43.05,4
+qualifiers,2022,9839,2022 ET2 East European Qualifier,2022-03-05,2771,Karel Sedlacek,31100,Patrik Kovacs,5,2,43.04,3
+qualifiers,2022,9840,2022 ET3 East European Qualifier,2022-03-05,2771,Karel Sedlacek,33849,Roman Benecky,5,2,43.04,2
 qualifiers,2022,9941,2022/23 WEST EUROPE World Championship Qualifier,2022-11-26,470,Jimmy Hendriks,585,Max Hopp,7,2,28.69,1
 qualifiers,2022,9740,2022 UK & Ire Qualifying School Final Stage Day 2,2022-01-13,220,Darren Webster,135,Scott Waites,6,1,53.59,1
 qualifiers,2021,9583,2021 European Qualifying School Stage 2 Day 2,2021-02-15,32505,Geert Nentjes,30842,Boris Koltsov,6,5,22.45,1
@@ -1957,22 +1986,22 @@ qualifiers,2015,8036,2015 UK Open - Qualifier 5,2015-02-21,104,Michael Smith,133
 qualifiers,2015,8035,2015 UK Open - Qualifier 4,2015-02-20,19,Michael van Gerwen,892,Jelle Klaasen,6,5,25.82,10
 qualifiers,2015,8032,2015 UK Open - Qualifier 3,2015-02-08,19,Michael van Gerwen,22,James Wade,6,1,25.79,9
 qualifiers,2015,8031,2015 UK Open - Qualifier 2,2015-02-07,19,Michael van Gerwen,15,Vincent van der voort,6,1,25.79,8
-qualifiers,2014,1472,2014 UK Open - Qualifier 3,2014-02-09,332,Phil Taylor,133,Adrian Lewis,6,2,53.49,12
-qualifiers,2014,1534,2014/2015 PDC World Championship Qualifier,2014-12-01,11429,Jason Hogg,206,Scott MacKenzie,5,2,32.51,1
-qualifiers,2014,1473,2014 UK Open - Qualifier 4,2014-02-21,136,Brendan Dolan,241,Jamie Lewis,6,1,40.56,1
 qualifiers,2014,1470,2014 UK Open - Qualifier 1,2014-02-07,33,Andy Hamilton,133,Adrian Lewis,6,2,46.9,1
 qualifiers,2014,1475,2014 UK Open - Qualifier 6,2014-02-23,19,Michael van Gerwen,104,Michael Smith,6,0,24.83,7
 qualifiers,2014,1474,2014 UK Open - Qualifier 5,2014-02-22,4,Gary Anderson,13,Robert Thornton,6,2,43.17,4
+qualifiers,2014,1534,2014/2015 PDC World Championship Qualifier,2014-12-01,11429,Jason Hogg,206,Scott MacKenzie,5,2,32.51,1
+qualifiers,2014,1473,2014 UK Open - Qualifier 4,2014-02-21,136,Brendan Dolan,241,Jamie Lewis,6,1,40.56,1
+qualifiers,2014,1472,2014 UK Open - Qualifier 3,2014-02-09,332,Phil Taylor,133,Adrian Lewis,6,2,53.49,12
 qualifiers,2014,1471,2014 UK Open - Qualifier 2,2014-02-08,876,Stephen Bunting,231,Andrew Gilding,6,5,28.84,1
+qualifiers,2013,1123,2013 UK Open - Qualifier 4,2013-03-17,13,Robert Thornton,10,Jamie Caven,6,4,45.67,2
+qualifiers,2013,1124,2013 UK Open - Qualifier 5,2013-04-13,9,Simon Whitlock,19,Michael van Gerwen,6,1,44.11,1
+qualifiers,2013,1087,2013 UK Open - Qualifier 1,2013-02-23,19,Michael van Gerwen,142,Dave Chisnall,6,2,23.83,2
 qualifiers,2013,1148,2013 UK Open - Qualifier 7,2013-04-27,156,Kim Huybrechts,36,John Part,6,2,27.44,1
 qualifiers,2013,1373,2013/2014 PDC World Championship Qualifier,2013-11-25,100,Matt Clark,707,Ian Moss,5,0,45.64,1
 qualifiers,2013,1149,2013 UK Open - Qualifier 8,2013-04-28,19,Michael van Gerwen,34,Mervyn King,6,0,24.01,6
 qualifiers,2013,1125,2013 UK Open - Qualifier 6,2013-04-14,19,Michael van Gerwen,156,Kim Huybrechts,6,5,23.97,5
 qualifiers,2013,1122,2013 UK Open - Qualifier 3,2013-03-16,19,Michael van Gerwen,104,Michael Smith,6,2,23.89,4
 qualifiers,2013,1088,2013 UK Open - Qualifier 2,2013-02-24,19,Michael van Gerwen,136,Brendan Dolan,6,2,23.84,3
-qualifiers,2013,1087,2013 UK Open - Qualifier 1,2013-02-23,19,Michael van Gerwen,142,Dave Chisnall,6,2,23.83,2
-qualifiers,2013,1123,2013 UK Open - Qualifier 4,2013-03-17,13,Robert Thornton,10,Jamie Caven,6,4,45.67,2
-qualifiers,2013,1124,2013 UK Open - Qualifier 5,2013-04-13,9,Simon Whitlock,19,Michael van Gerwen,6,1,44.11,1
 qualifiers,2012,1023,2012/2013 PDC World Championship Qualifier,2012-11-26,724,Stuart Kellett,200,John Bowles,5,1,31.29,1
 qualifiers,2012,104,2012 UK Open - Qualifier 4,2012-03-25,332,Phil Taylor,69,Dennis Smith,6,3,51.61,11
 qualifiers,2012,8783,2012 UK Open - Qualifier 3,2012-03-24,332,Phil Taylor,136,Brendan Dolan,6,2,51.61,10
@@ -1983,51 +2012,51 @@ qualifiers,2012,107,2012 UK Open - Qualifier 7,2012-05-05,25,Terry Jenkins,33,An
 qualifiers,2012,108,2012 UK Open - Qualifier 8,2012-05-06,24,Wes Newton,137,Justin Pipe,6,2,34.69,3
 qualifiers,2012,17,2012 UK Open - Qualifier 1,2012-02-11,24,Wes Newton,156,Kim Huybrechts,6,3,34.46,2
 qualifiers,2012,18,2012 UK Open - Qualifier 2,2012-02-12,19,Michael van Gerwen,142,Dave Chisnall,6,1,22.8,1
-qualifiers,2011,166,2011 UK Open - Qualifier 4,2011-03-13,15,Vincent van der voort,317,Raymond van Barneveld,6,4,35.23,1
-qualifiers,2011,172,2011 UK Open - Qualifier 8,2011-05-01,332,Phil Taylor,27,Colin Osborne,6,3,50.71,9
+qualifiers,2011,169,2011 UK Open - Qualifier 5,2011-04-16,4,Gary Anderson,332,Phil Taylor,6,4,40.31,2
 qualifiers,2011,170,2011 UK Open - Qualifier 6,2011-04-17,332,Phil Taylor,81,Joe Cullen,6,1,50.67,8
 qualifiers,2011,843,2011 Grand Slam Wildcard Qualifier,2011-11-04,144,Nigel Heydon,147,Magnus Caris,6,4,,1
 qualifiers,2011,163,2011 UK Open - Qualifier 1,2011-02-26,138,Steve Brown (Eng),76,Ian White,6,3,30.09,1
 qualifiers,2011,165,2011 UK Open - Qualifier 3,2011-03-12,133,Adrian Lewis,13,Robert Thornton,6,4,26.14,2
 qualifiers,2011,164,2011 UK Open - Qualifier 2,2011-02-27,104,Michael Smith,142,Dave Chisnall,6,5,20.44,1
 qualifiers,2011,8682,2011/2012 PDC World Championship Qualifier,2011-11-28,55,Arron Monk,81,Joe Cullen,5,3,21.62,1
+qualifiers,2011,166,2011 UK Open - Qualifier 4,2011-03-13,15,Vincent van der voort,317,Raymond van Barneveld,6,4,35.23,1
 qualifiers,2011,171,2011 UK Open - Qualifier 7,2011-04-30,4,Gary Anderson,332,Phil Taylor,6,2,40.35,3
-qualifiers,2011,169,2011 UK Open - Qualifier 5,2011-04-16,4,Gary Anderson,332,Phil Taylor,6,4,40.31,2
-qualifiers,2010,199,2010 UK Open - Qualifier 6,2010-04-18,332,Phil Taylor,139,Peter Wright,6,2,49.68,7
-qualifiers,2010,187,2010 UK Open - Qualifier 1,2010-02-21,34,Mervyn King,9,Simon Whitlock,6,1,43.94,1
-qualifiers,2010,197,2010 UK Open - Qualifier 5,2010-04-11,23,Mark Walsh,36,John Part,6,3,45.19,3
-qualifiers,2010,189,2010 UK Open - Qualifier 2,2010-02-28,23,Mark Walsh,332,Phil Taylor,6,2,45.07,2
-qualifiers,2010,203,2010 UK Open - Qualifier 8,2010-05-09,22,James Wade,4,Gary Anderson,6,2,27.09,3
-qualifiers,2010,195,2010 UK Open - Qualifier 4,2010-03-21,4,Gary Anderson,24,Wes Newton,6,5,39.24,1
+qualifiers,2011,172,2011 UK Open - Qualifier 8,2011-05-01,332,Phil Taylor,27,Colin Osborne,6,3,50.71,9
 qualifiers,2010,193,2010 UK Open - Qualifier 3,2010-03-14,332,Phil Taylor,10,Jamie Caven,6,0,49.58,6
-qualifiers,2010,964,2010/2011 PDC World Championship Qualifier,2010-11-29,48,Alex Roy,101,Matt Padgett,5,1,,1
+qualifiers,2010,199,2010 UK Open - Qualifier 6,2010-04-18,332,Phil Taylor,139,Peter Wright,6,2,49.68,7
+qualifiers,2010,197,2010 UK Open - Qualifier 5,2010-04-11,23,Mark Walsh,36,John Part,6,3,45.19,3
+qualifiers,2010,195,2010 UK Open - Qualifier 4,2010-03-21,4,Gary Anderson,24,Wes Newton,6,5,39.24,1
+qualifiers,2010,189,2010 UK Open - Qualifier 2,2010-02-28,23,Mark Walsh,332,Phil Taylor,6,2,45.07,2
+qualifiers,2010,187,2010 UK Open - Qualifier 1,2010-02-21,34,Mervyn King,9,Simon Whitlock,6,1,43.94,1
+qualifiers,2010,203,2010 UK Open - Qualifier 8,2010-05-09,22,James Wade,4,Gary Anderson,6,2,27.09,3
 qualifiers,2010,201,2010 UK Open - Qualifier 7,2010-04-25,37,Colin Lloyd,27,Colin Osborne,6,3,36.71,4
-qualifiers,2009,898,2009 UK Open - Qualifier 1 - North-East,2009-01-11,37,Colin Lloyd,27,Colin Osborne,6,1,35.43,3
+qualifiers,2010,964,2010/2011 PDC World Championship Qualifier,2010-11-29,48,Alex Roy,101,Matt Padgett,5,1,,1
+qualifiers,2009,951,2009 Grand Slam Wildcard Qualifier,2009-11-06,125,Steve Maish,55,Arron Monk,5,3,,1
 qualifiers,2009,453,2009 UK Open - Qualifier 2 - Scotland,2009-03-08,13,Robert Thornton,68,Dennis Priestley,6,2,41.65,1
 qualifiers,2009,467,2009 UK Open Qualifier 8 - Wales,2009-05-10,10,Jamie Caven,35,Alan Tabern,6,5,,1
+qualifiers,2009,898,2009 UK Open - Qualifier 1 - North-East,2009-01-11,37,Colin Lloyd,27,Colin Osborne,6,1,35.43,3
 qualifiers,2009,465,2009 UK Open Qualifier 7 - East Midlands,2009-04-19,23,Mark Walsh,317,Raymond van Barneveld,6,5,44.21,1
-qualifiers,2009,455,2009 UK Open - Qualifier 3 - North West,2009-03-15,22,James Wade,89,Kevin McDine,6,3,25.94,2
-qualifiers,2009,457,2009 UK Open Qualifier 4 - South,2009-03-22,332,Phil Taylor,25,Terry Jenkins,6,4,48.61,3
 qualifiers,2009,463,2009 UK Open Qualifier 6 - South West,2009-04-12,332,Phil Taylor,33,Andy Hamilton,6,0,48.66,5
+qualifiers,2009,455,2009 UK Open - Qualifier 3 - North West,2009-03-15,22,James Wade,89,Kevin McDine,6,3,25.94,2
 qualifiers,2009,459,2009 UK Open - Qualifier 5 - West Midlands,2009-03-29,332,Phil Taylor,28,Wayne Jones,6,5,48.62,4
+qualifiers,2009,457,2009 UK Open Qualifier 4 - South,2009-03-22,332,Phil Taylor,25,Terry Jenkins,6,4,48.61,3
+qualifiers,2008,406,2007/2008 UK Open - North West Qualifier,2008-03-16,332,Phil Taylor,133,Adrian Lewis,8,7,47.59,1
 qualifiers,2008,404,2007/2008 UK Open - Southern Qualifier,2008-03-02,37,Colin Lloyd,332,Phil Taylor,8,6,34.57,2
 qualifiers,2008,974,2008 Grand Slam - Wildcard Qualifier,2008-10-17,24,Wes Newton,1580,Colin McGarry,5,3,31.14,1
 qualifiers,2008,8436,2007/2008 UK Open - North East Qualifier,2008-01-13,27,Colin Osborne,29,Denis Ovens,8,6,32.57,1
 qualifiers,2008,402,2007/2008 UK Open - South West Qualifier,2008-02-10,37,Colin Lloyd,33,Andy Hamilton,8,6,34.51,1
 qualifiers,2008,410,2007/2008 UK Open - Midlands Qualifier,2008-03-30,332,Phil Taylor,136,Brendan Dolan,8,0,47.63,2
-qualifiers,2008,406,2007/2008 UK Open - North West Qualifier,2008-03-16,332,Phil Taylor,133,Adrian Lewis,8,7,47.59,1
-qualifiers,2007,388,2007/2008 UK Open - Irish Qualifier,2007-10-07,317,Raymond van Barneveld,89,Kevin McDine,8,2,40.47,1
 qualifiers,2007,391,2007/2008 UK Open - Scotland Qualifier,2007-10-21,22,James Wade,18,Ronnie Baxter,8,2,24.54,1
-qualifiers,2004,8408,2004 Las Vegas Desert Classic - Qualifier 2,2004-06-29,252,Paul Williams,1579,Sean Palfrey,4,3,35.68,1
+qualifiers,2007,388,2007/2008 UK Open - Irish Qualifier,2007-10-07,317,Raymond van Barneveld,89,Kevin McDine,8,2,40.47,1
 qualifiers,2004,8410,2004 Las Vegas Desert Classic - Qualifier 4,2004-06-30,133,Adrian Lewis,11272,Robbie Widdows,4,0,19.44,1
 qualifiers,2004,8390,2004 Las Vegas Desert Classic - Qualifier 1,2004-06-29,39,Mark Dudbridge,340,Lionel Sams,4,2,31.46,1
 qualifiers,2004,8409,2004 Las Vegas Desert Classic - Qualifier 3,2004-06-30,20,Steve Beaton,23,Mark Walsh,4,0,40.24,1
+qualifiers,2004,8408,2004 Las Vegas Desert Classic - Qualifier 2,2004-06-29,252,Paul Williams,1579,Sean Palfrey,4,3,35.68,1
 uk-matchplay,1996,1318,1996 UK Matchplay (Quadro board),1996-03-10,332,Phil Taylor,68,Dennis Priestley,6,2,35.57,1
 uk-matchplay,1995,1333,1995 UK Matchplay (Quadro Board),1995-03-05,1490,Alan Warriner-Little,10971,Rod Harrington,6,4,,1
 uk-matchplay,1994,8301,1994 UK Matchplay (Quadro Board),1994-04-10,68,Dennis Priestley,2027,Bob Anderson,7,5,,2
 uk-matchplay,1993,1334,1993 UK Matchplay (Quadro Board),1993-03-13,68,Dennis Priestley,11562,John (Jocky) Wilson,6,1,,1
 uk-open,2026,10859,2026 UK Open,2026-03-08,40676,Luke Littler,22,James Wade,11,7,19.13,2
-uk-open,2025,10595,2025 PDC UK Open Amateur Qual 4,2025-02-09,111,Paul Rowley,41354,Dan Outwin,5,0,61.69,1
 uk-open,2025,10413,2025 UK Open,2025-03-02,40676,Luke Littler,22,James Wade,11,2,18.11,1
 uk-open,2024,10258,2024 UK Open,2024-03-03,34245,Dimitri Van den Bergh,32102,Luke Humphries,11,10,29.65,1
 uk-open,2023,10120,2023 UK Open,2023-03-05,231,Andrew Gilding,19,Michael van Gerwen,11,10,52.24,1
@@ -2046,96 +2075,99 @@ uk-open,2011,76,2011 UK Open Finals,2011-06-05,22,James Wade,24,Wes Newton,11,8,
 uk-open,2010,206,2010 UK Open Finals,2010-06-06,332,Phil Taylor,4,Gary Anderson,11,5,49.81,11
 uk-open,2009,469,2009 UK Open Finals,2009-06-07,332,Phil Taylor,27,Colin Osborne,11,6,48.82,10
 uk-open,2008,415,2007/2008 UK Open Finals,2008-06-08,22,James Wade,72,Gary Mawson,11,7,25.17,3
+uk-open,2007,1068,2006/2007 UK Open - Midlands Regional Final,2007-04-01,33,Andy Hamilton,22,James Wade,2,0,40.04,1
 uk-open,2007,8467,2007/2008 UK Open - Welsh Regional Final,2007-09-23,22,James Wade,317,Raymond van Barneveld,8,7,24.47,2
 uk-open,2007,1066,2006/2007 UK Open - North West Regional Final,2007-03-18,22,James Wade,25,Terry Jenkins,2,0,23.95,1
-uk-open,2007,987,2006/2007 UK Open - North East Regional Final,2007-01-06,317,Raymond van Barneveld,26,Roland Scholten,3,0,39.72,5
 uk-open,2007,1063,2006/2007 UK Open - South West Regional Final,2007-02-11,68,Dennis Priestley,22,James Wade,2,0,,1
-uk-open,2007,1068,2006/2007 UK Open - Midlands Regional Final,2007-04-01,33,Andy Hamilton,22,James Wade,2,0,40.04,1
+uk-open,2007,987,2006/2007 UK Open - North East Regional Final,2007-01-06,317,Raymond van Barneveld,26,Roland Scholten,3,0,39.72,5
 uk-open,2007,1029,2006/2007 UK Open Finals,2007-06-10,317,Raymond van Barneveld,15,Vincent van der voort,16,8,40.14,6
 uk-open,2007,1065,2006/2007 UK Open - Southern Regional Final,2007-03-04,332,Phil Taylor,21,Wayne Mardle,2,0,46.55,9
+uk-open,2006,1335,2005/2006 UK Open Finals,2006-06-11,317,Raymond van Barneveld,17,Barrie Bates,13,7,39.14,2
 uk-open,2006,8502,2006/2007 UK Open - Irish Regional Final,2006-10-22,317,Raymond van Barneveld,37,Colin Lloyd,2,1,39.51,3
 uk-open,2006,8473,2006/2007 UK Open - Scottish Regional Final,2006-11-05,317,Raymond van Barneveld,17,Barrie Bates,2,0,39.55,4
 uk-open,2006,8503,2006/2007 UK Open - Welsh Regional Final,2006-09-24,332,Phil Taylor,133,Adrian Lewis,2,1,46.11,8
 uk-open,2006,8492,2005/2006 UK Open - North West Regional Final,2006-03-19,35,Alan Tabern,125,Steve Maish,2,0,39.48,1
-uk-open,2006,8488,2005/2006 UK Open - South West Regional Final,2006-02-12,39,Mark Dudbridge,68,Dennis Priestley,2,0,33.09,2
 uk-open,2006,8487,2005/2006 UK Open - North East Regional Final,2006-01-08,32,Kevin Painter,37,Colin Lloyd,2,0,38.49,2
+uk-open,2006,8488,2005/2006 UK Open - South West Regional Final,2006-02-12,39,Mark Dudbridge,68,Dennis Priestley,2,0,33.09,2
 uk-open,2006,8496,2005/2006 UK Open - Southern Regional Final,2006-03-05,201,Chris Mason,17,Barrie Bates,2,1,,1
 uk-open,2006,8517,2005/2006 UK Open - Midlands Regional Final,2006-04-09,317,Raymond van Barneveld,18,Ronnie Baxter,2,0,38.97,1
-uk-open,2006,1335,2005/2006 UK Open Finals,2006-06-11,317,Raymond van Barneveld,17,Barrie Bates,13,7,39.14,2
-uk-open,2005,8534,2004/2005 UK Open - Southern Regional Final,2005-03-06,29,Denis Ovens,39,Mark Dudbridge,2,1,,1
-uk-open,2005,8422,2005/2006 UK Open - Scottish Regional Final,2005-11-06,133,Adrian Lewis,37,Colin Lloyd,2,0,20.79,1
 uk-open,2005,8456,2005/2006 UK Open - Welsh Regional Final,2005-09-25,23,Mark Walsh,332,Phil Taylor,2,1,40.64,1
+uk-open,2005,8422,2005/2006 UK Open - Scottish Regional Final,2005-11-06,133,Adrian Lewis,37,Colin Lloyd,2,0,20.79,1
+uk-open,2005,8534,2004/2005 UK Open - Southern Regional Final,2005-03-06,29,Denis Ovens,39,Mark Dudbridge,2,1,,1
 uk-open,2005,8420,2004/2005 UK Open - South West Regional Final,2005-02-06,30,Andy Smith,51,Andy Jenkins,2,0,21.38,2
 uk-open,2005,8413,2005/2006 UK Open - Irish Regional Final,2005-10-23,37,Colin Lloyd,30,Andy Smith,2,1,32.21,1
 uk-open,2005,8428,2004/2005 UK Open - North West Regional Final,2005-03-20,48,Alex Roy,18,Ronnie Baxter,2,1,,1
 uk-open,2005,8425,2004/2005 UK Open - Midlands Regional Final,2005-04-10,79,Jimmy Mann,23,Mark Walsh,2,0,,1
 uk-open,2005,8421,2004/2005 UK Open - North East Regional Final,2005-01-19,124,Steve Hine,2027,Bob Anderson,2,0,35.75,1
 uk-open,2005,8351,2004/2005 UK Open Finals,2005-06-12,332,Phil Taylor,23,Mark Walsh,13,7,44.83,7
+uk-open,2004,8542,2003/2004 UK Open - Scottish Regional Final,2004-01-24,125,Steve Maish,32240,Steve Parsons,,,,1
 uk-open,2004,8393,2003/2004 UK Open - South West Regional Final,2004-02-15,32,Kevin Painter,26,Roland Scholten,2,0,36.6,1
 uk-open,2004,8396,2004/2005 UK Open - Scottish Regional Final,2004-11-12,30,Andy Smith,4,Gary Anderson,2,1,21.14,1
 uk-open,2004,1170,2003/2004 UK Open Finals,2004-06-06,26,Roland Scholten,36,John Part,11,6,,1
 uk-open,2004,8294,2003/2004 UK Open - Midlands Regional Final,2004-04-04,21,Wayne Mardle,51,Andy Jenkins,2,1,,1
-uk-open,2004,8542,2003/2004 UK Open - Scottish Regional Final,2004-01-24,125,Steve Maish,32240,Steve Parsons,,,,1
 uk-open,2004,8386,2004/2005 UK Open - Welsh Regional Final,2004-09-26,332,Phil Taylor,1611,Tommy Wilson,2,0,44.12,5
 uk-open,2004,8546,2004/2005 UK Open - Irish Regional Final,2004-10-17,332,Phil Taylor,23,Mark Walsh,,,44.18,6
 uk-open,2004,8398,2003/2004 UK Open - North West Regional Final,2004-03-21,786,Mark Robinson,39,Mark Dudbridge,2,0,40.37,1
 uk-open,2004,8550,2003/2004 UK Open - North East Regional Final,2004-01-11,1532,Alan Caves,68,Dennis Priestley,,,,1
+uk-open,2003,8562,2003/2004 UK Open - Irish Regional Final,2003-10-19,18,Ronnie Baxter,69,Dennis Smith,,,,1
 uk-open,2003,8559,2003/2004 UK Open - Welsh Regional Final,2003-11-09,16,Peter Manley,220,Darren Webster,,,41.68,4
 uk-open,2003,8383,2002/2003 UK Open - Midlands Regional Final,2003-04-13,16,Peter Manley,26,Roland Scholten,2,0,41.1,3
 uk-open,2003,8382,2002/2003 UK Open - North East Regional Final,2003-01-12,16,Peter Manley,28,Wayne Jones,2,0,40.85,2
+uk-open,2003,8561,2003/2004 UK Open - Southern Regional Final,2003-11-30,332,Phil Taylor,16,Peter Manley,,,43.3,4
 uk-open,2003,1168,2002/2003 UK Open Finals,2003-06-01,332,Phil Taylor,863,Shayne Burgess,18,8,42.8,3
 uk-open,2003,8568,2002/2003 UK Open - North West Regional Final,2003-03-23,39,Mark Dudbridge,2027,Bob Anderson,2,0,30.19,1
 uk-open,2003,8569,2002/2003 UK Open - South West Regional Final,2003-02-15,36,John Part,39,Mark Dudbridge,2,0,36.63,1
-uk-open,2003,8562,2003/2004 UK Open - Irish Regional Final,2003-10-19,18,Ronnie Baxter,69,Dennis Smith,,,,1
-uk-open,2003,8561,2003/2004 UK Open - Southern Regional Final,2003-11-30,332,Phil Taylor,16,Peter Manley,,,43.3,4
 uk-open,2002,8375,2002/2003 UK Open - Irish Regional Final,2002-10-20,332,Phil Taylor,21,Wayne Mardle,2,1,42.18,2
 uk-open,2002,8589,2002/2003 UK Open - Welsh Regional Final,2002-07-20,332,Phil Taylor,26,Roland Scholten,2,0,41.93,1
 uk-open,2002,8586,2002/2003 UK Open - Southern Regional Final,2002-12-01,51,Andy Jenkins,37,Colin Lloyd,2,1,31.73,1
 uk-open,2002,8376,2002/2003 UK Open - Scottish Regional Final,2002-09-08,16,Peter Manley,26,Roland Scholten,2,1,40.51,1
-unclassified-pdc-event,2010,153,2010 World Cricket Championship,2010-06-26,332,Phil Taylor,23,Mark Walsh,3,2,49.87,9
+unclassified-pdc-event,2010,153,2010 World Cricket Championship,2010-06-26,332,Phil Taylor,23,Mark Walsh,3,2,49.87,10
+unclassified-pdc-event,2009,869,2009 Jocky Wilson Cup,2009-12-05,31154,Taylor/Wade (ENG),11237,Anderson/Thornton (SCO),6,0,,1
+unclassified-pdc-event,2009,493,2009 German Darts Championship,2009-11-29,332,Phil Taylor,34,Mervyn King,11,4,49.3,9
+unclassified-pdc-event,2007,1064,2007 Masters of Darts,2007-02-18,317,Raymond van Barneveld,16,Peter Manley,7,0,39.83,1
 unclassified-pdc-event,2007,8788,2007 South African Masters,2007-09-30,332,Phil Taylor,317,Raymond van Barneveld,8,6,47.13,8
 unclassified-pdc-event,2007,8451,2007 International Darts League,2007-05-13,4,Gary Anderson,14,Mark Webster,13,9,36.39,1
-unclassified-pdc-event,2007,1064,2007 Masters of Darts,2007-02-18,317,Raymond van Barneveld,16,Peter Manley,7,0,39.83,1
 unclassified-pdc-event,2005,8527,2005 Wentworth,2005-06-05,396,Brian Roach,32136,Greg Hyslop,,,,1
 unclassified-pdc-event,2005,8526,2005 Castle Hill,2005-08-28,9,Simon Whitlock,396,Brian Roach,,,36.49,2
 unclassified-pdc-event,2005,8427,2005 Masters of Darts,2005-02-13,332,Phil Taylor,660,Andy Fordham,7,1,44.5,7
 unclassified-pdc-event,2005,8531,2005 West Leagues,2005-03-06,345,Barry Jouannet Jnr,396,Brian Roach,,,,1
-unclassified-pdc-event,2004,1136,2004 China Telecom Cup,2004-12-12,332,Phil Taylor,32,Kevin Painter,5,0,44.33,6
 unclassified-pdc-event,2004,8394,2004 Wattle Time Memorial Tournament,2004-09-02,9,Simon Whitlock,31274,Phil Heath,7,1,35.5,1
 unclassified-pdc-event,2004,8397,2004 Champion vs Champion,2004-11-21,332,Phil Taylor,660,Andy Fordham,5,2,44.27,5
+unclassified-pdc-event,2004,1136,2004 China Telecom Cup,2004-12-12,332,Phil Taylor,32,Kevin Painter,5,0,44.33,6
 unclassified-pdc-event,2003,8563,2003 Golden Harvest North American Cup,2003-05-23,332,Phil Taylor,51,Andy Jenkins,,,42.77,4
 unclassified-pdc-event,2002,8594,2002 PDC Nations Cup Singles,2002-06-30,36,John Part,51,Andy Jenkins,,,36,2
 unclassified-pdc-event,2002,8597,2002 Cleveland Darts Extravaganza,2002-09-01,36,John Part,18,Ronnie Baxter,,,36.18,3
-unclassified-pdc-event,2001,8609,2001 Cleveland Darts Extravaganza,2001-09-08,1199,Dan Olson,2699,Jeff Borland,,,38.64,1
 unclassified-pdc-event,2001,8615,2001 Blueberry Hill,2001-04-29,36,John Part,2365,Steve Brown (US),,,34.83,1
+unclassified-pdc-event,2001,8609,2001 Cleveland Darts Extravaganza,2001-09-08,1199,Dan Olson,2699,Jeff Borland,,,38.64,1
 unclassified-pdc-event,1999,8307,1999 Champion vs Champion,1999-11-07,332,Phil Taylor,317,Raymond van Barneveld,21,10,39.23,3
 unclassified-pdc-event,1999,8657,1999 Cleveland Darts Extravaganza,1999-06-30,1490,Alan Warriner-Little,2365,Steve Brown (US),,,,1
 unclassified-pdc-event,1998,8668,1998 Calgary Golden Harvest,1998-06-30,10971,Rod Harrington,2365,Steve Brown (US),,,,1
 unclassified-pdc-event,1997,8311,1997 Battle of the Champions,1997-06-29,332,Phil Taylor,141,Richie Burnett,4,1,36.88,1
 unclassified-pdc-event,1997,1319,1997 News of The World/ Big D Darts Championship,1997-07-07,332,Phil Taylor,76,Ian White,2,0,36.9,2
-united-states-pdc-sanctioned,2004,8555,2004 Blueberry Hill,2004-04-25,11481,Ricky Villenueva,32134,Todd Bunch,,,,1
 united-states-pdc-sanctioned,2004,8403,2004 Golden Harvest North American Cup,2004-05-23,36,John Part,24,Wes Newton,4,0,37.9,2
+united-states-pdc-sanctioned,2004,8555,2004 Blueberry Hill,2004-04-25,11481,Ricky Villenueva,32134,Todd Bunch,,,,1
 united-states-pdc-sanctioned,2002,8579,2002 Blueberry Hill,2002-04-28,36,John Part,225,Paul Lim,,,35.83,1
 united-states-pdc-sanctioned,2001,8606,2001 Golden Harvest North American Cup,2001-05-20,332,Phil Taylor,660,Andy Fordham,4,0,40.77,2
 united-states-pdc-sanctioned,2000,8635,2000 Golden Harvest North American Cup,2000-05-21,332,Phil Taylor,243,Dave Askew,4,3,39.77,1
 unknown,2015,9416,Tom Kirby Memorial Irish Matchplay 2015,2015-10-03,167,Mick McGowan,31011,Tom Biggane,6,5,,1
 unknown,2014,9415,Tom Kirby Memorial Irish Matchplay Final 2014,2014-10-04,2554,Daryl Gurney,1951,Radek Szaganski,6,2,28.54,1
+us-open,2009,481,2009 US Open,2009-08-23,68,Dennis Priestley,33,Andy Hamilton,6,3,,1
 us-open,2008,414,2008 US Open,2008-05-18,332,Phil Taylor,37,Colin Lloyd,3,0,47.76,2
 us-open,2007,1027,2007 US Open,2007-05-20,332,Phil Taylor,317,Raymond van Barneveld,4,1,46.77,1
-womens-series,2026,10728,2026 Women's Series 10,2026-05-16,36640,Beau Greaves,35156,Karolina Ratajska,5,1,22.35,54
+womens-series,2026,10727,2026 Women's Series 9,2026-05-16,36640,Beau Greaves,31025,Trina Gulliver,5,1,22.35,54
 womens-series,2026,10734,2026 Women's Series 16,2026-06-21,37016,Eleanor Cairns,40694,Angela Kirkwood,5,4,22.18,1
 womens-series,2026,10730,2026 Women's Series 12,2026-05-17,37010,Vicky Pruim,42633,Gemma Hayter,5,2,52.22,1
 womens-series,2026,10741,2026 Women's Series 23,2026-10-11,36640,Beau Greaves,41314,Jade Gofford,5,3,22.75,63
 womens-series,2026,10742,2026 Women's Series 24,2026-10-11,36640,Beau Greaves,39126,Aurora Fochesato,5,2,22.75,62
-womens-series,2026,10740,2026 Women's Series 22,2026-10-10,36640,Beau Greaves,42633,Gemma Hayter,5,3,22.75,61
-womens-series,2026,10739,2026 Women's Series 21,2026-10-10,36640,Beau Greaves,37010,Vicky Pruim,5,3,22.75,60
+womens-series,2026,10739,2026 Women's Series 21,2026-10-10,36640,Beau Greaves,37010,Vicky Pruim,5,3,22.75,61
+womens-series,2026,10740,2026 Women's Series 22,2026-10-10,36640,Beau Greaves,42633,Gemma Hayter,5,3,22.75,60
 womens-series,2026,10738,2026 Women's Series 20,2026-08-23,36640,Beau Greaves,35626,Aileen de Graaf,5,0,22.62,59
 womens-series,2026,10737,2026 Women's Series 19,2026-08-23,36640,Beau Greaves,31491,Lisa Ashton,5,3,22.62,58
-womens-series,2026,10731,2026 Women's Series 13,2026-06-20,36640,Beau Greaves,37010,Vicky Pruim,5,0,22.44,57
-womens-series,2026,10732,2026 Women's Series 14,2026-06-20,36640,Beau Greaves,35156,Karolina Ratajska,5,1,22.44,56
-womens-series,2026,10727,2026 Women's Series 9,2026-05-16,36640,Beau Greaves,31025,Trina Gulliver,5,1,22.35,55
-womens-series,2026,10725,2026 Women's Series 7,2026-03-22,36640,Beau Greaves,31493,Fallon Sherrock,5,4,22.2,53
-womens-series,2026,10726,2026 Women's Series 8,2026-03-22,36640,Beau Greaves,37064,Rhian O'Sullivan,5,1,22.2,52
+womens-series,2026,10732,2026 Women's Series 14,2026-06-20,36640,Beau Greaves,35156,Karolina Ratajska,5,1,22.44,57
+womens-series,2026,10731,2026 Women's Series 13,2026-06-20,36640,Beau Greaves,37010,Vicky Pruim,5,0,22.44,56
+womens-series,2026,10728,2026 Women's Series 10,2026-05-16,36640,Beau Greaves,35156,Karolina Ratajska,5,1,22.35,55
+womens-series,2026,10726,2026 Women's Series 8,2026-03-22,36640,Beau Greaves,37064,Rhian O'Sullivan,5,1,22.2,53
+womens-series,2026,10725,2026 Women's Series 7,2026-03-22,36640,Beau Greaves,31493,Fallon Sherrock,5,4,22.2,52
 womens-series,2026,10724,2026 Women's Series 6,2026-03-21,36640,Beau Greaves,42633,Gemma Hayter,5,0,22.2,51
 womens-series,2026,10721,2026 Women's Series 3,2026-02-08,36640,Beau Greaves,31493,Fallon Sherrock,5,1,22.08,50
 womens-series,2026,10722,2026 Women's Series 4,2026-02-08,36640,Beau Greaves,31491,Lisa Ashton,5,0,22.08,49
@@ -2148,12 +2180,12 @@ womens-series,2026,10723,2026 Women's Series 5,2026-03-21,31491,Lisa Ashton,3149
 womens-series,2026,10729,2026 Women's Series 11,2026-05-17,258,Deta Hedman,40679,Kirsi Viinikainen,5,3,66.51,2
 womens-series,2025,10512,2025 Womens Series 2,2025-02-15,31493,Fallon Sherrock,36640,Beau Greaves,5,3,30.63,20
 womens-series,2025,10516,2025 Womens Series 5,2025-03-08,40679,Kirsi Viinikainen,31493,Fallon Sherrock,5,2,52.6,1
-womens-series,2025,10520,2025 Womens Series 9,2025-04-12,39296,Noa-Lynn van Leuven,387,Stefanie Lueck,5,0,28.54,6
-womens-series,2025,10521,2025 Womens Series 10,2025-04-12,39296,Noa-Lynn van Leuven,37064,Rhian O'Sullivan,5,1,28.54,5
-womens-series,2025,10538,2025 Womens Series 24,2025-10-19,36640,Beau Greaves,39296,Noa-Lynn van Leuven,5,3,21.78,46
-womens-series,2025,10536,2025 Womens Series 23,2025-10-19,36640,Beau Greaves,42633,Gemma Hayter,5,0,21.78,45
-womens-series,2025,10534,2025 Womens Series 21,2025-10-18,36640,Beau Greaves,31493,Fallon Sherrock,5,4,21.77,44
-womens-series,2025,10535,2025 Womens Series 22,2025-10-18,36640,Beau Greaves,31493,Fallon Sherrock,5,4,21.77,43
+womens-series,2025,10521,2025 Womens Series 10,2025-04-12,39296,Noa-Lynn van Leuven,37064,Rhian O'Sullivan,5,1,28.54,6
+womens-series,2025,10520,2025 Womens Series 9,2025-04-12,39296,Noa-Lynn van Leuven,387,Stefanie Lueck,5,0,28.54,5
+womens-series,2025,10536,2025 Womens Series 23,2025-10-19,36640,Beau Greaves,42633,Gemma Hayter,5,0,21.78,46
+womens-series,2025,10538,2025 Womens Series 24,2025-10-19,36640,Beau Greaves,39296,Noa-Lynn van Leuven,5,3,21.78,45
+womens-series,2025,10535,2025 Womens Series 22,2025-10-18,36640,Beau Greaves,31493,Fallon Sherrock,5,4,21.77,44
+womens-series,2025,10534,2025 Womens Series 21,2025-10-18,36640,Beau Greaves,31493,Fallon Sherrock,5,4,21.77,43
 womens-series,2025,10531,2025 Womens Series 19,2025-08-24,36640,Beau Greaves,31493,Fallon Sherrock,5,1,21.62,42
 womens-series,2025,10532,2025 Womens Series 20,2025-08-24,36640,Beau Greaves,31491,Lisa Ashton,5,3,21.62,41
 womens-series,2025,10528,2025 Womens Series 17,2025-08-23,36640,Beau Greaves,31493,Fallon Sherrock,5,3,21.62,40
@@ -2161,18 +2193,17 @@ womens-series,2025,10529,2025 Womens Series 18,2025-08-23,36640,Beau Greaves,356
 womens-series,2025,10511,2025 Womens Series 1,2025-02-15,31491,Lisa Ashton,42633,Gemma Hayter,5,2,54.47,19
 womens-series,2025,10526,2025 Womens Series 15,2025-06-08,36640,Beau Greaves,37064,Rhian O'Sullivan,5,2,21.41,38
 womens-series,2025,10527,2025 Womens Series 16,2025-06-08,36640,Beau Greaves,31491,Lisa Ashton,5,1,21.41,37
-womens-series,2025,10524,2025 Womens Series 13,2025-06-07,36640,Beau Greaves,31493,Fallon Sherrock,5,2,21.41,36
-womens-series,2025,10525,2025 Womens Series 14,2025-06-07,36640,Beau Greaves,2177,Lorraine Winstanley,5,4,21.41,35
+womens-series,2025,10525,2025 Womens Series 14,2025-06-07,36640,Beau Greaves,2177,Lorraine Winstanley,5,4,21.41,36
+womens-series,2025,10524,2025 Womens Series 13,2025-06-07,36640,Beau Greaves,31493,Fallon Sherrock,5,2,21.41,35
 womens-series,2025,10523,2025 Womens Series 12,2025-04-13,36640,Beau Greaves,37070,Robyn Byrne,5,0,21.26,34
-womens-series,2025,10518,2025 Womens Series 7,2025-03-09,36640,Beau Greaves,31569,Katie Sheldon,5,0,21.16,33
-womens-series,2025,10519,2025 Womens Series 8,2025-03-09,36640,Beau Greaves,37070,Robyn Byrne,5,1,21.16,32
+womens-series,2025,10519,2025 Womens Series 8,2025-03-09,36640,Beau Greaves,37070,Robyn Byrne,5,1,21.16,33
+womens-series,2025,10518,2025 Womens Series 7,2025-03-09,36640,Beau Greaves,31569,Katie Sheldon,5,0,21.16,32
 womens-series,2025,10517,2025 Womens Series 6,2025-03-08,36640,Beau Greaves,31491,Lisa Ashton,5,1,21.16,31
-womens-series,2025,10514,2025 Womens Series 3,2025-02-16,36640,Beau Greaves,37070,Robyn Byrne,5,1,21.11,30
-womens-series,2025,10515,2025 Womens Series 4,2025-02-16,36640,Beau Greaves,42633,Gemma Hayter,5,4,21.11,29
+womens-series,2025,10515,2025 Womens Series 4,2025-02-16,36640,Beau Greaves,42633,Gemma Hayter,5,4,21.11,30
+womens-series,2025,10514,2025 Womens Series 3,2025-02-16,36640,Beau Greaves,37070,Robyn Byrne,5,1,21.11,29
 womens-series,2025,10522,2025 Womens Series 11,2025-04-13,31493,Fallon Sherrock,31491,Lisa Ashton,5,0,30.78,21
 womens-series,2024,10348,2024 Womens Series 24,2024-10-20,40694,Angela Kirkwood,191,Anastasia Dobromyslova,5,4,47.24,1
-womens-series,2024,10336,2024 Womens Series 12,2024-06-16,31491,Lisa Ashton,36640,Beau Greaves,5,1,53.8,17
-womens-series,2024,10335,2024 Womens Series 11,2024-06-16,31491,Lisa Ashton,35626,Aileen de Graaf,5,1,53.8,18
+womens-series,2024,10336,2024 Womens Series 12,2024-06-16,31491,Lisa Ashton,36640,Beau Greaves,5,1,53.8,18
 womens-series,2024,10324,2024 Womens Series 1,2024-03-23,31493,Fallon Sherrock,36640,Beau Greaves,5,4,29.72,17
 womens-series,2024,10327,2024 Womens Series 4,2024-03-24,31493,Fallon Sherrock,36640,Beau Greaves,5,1,29.73,18
 womens-series,2024,10347,2024 Womens Series 23,2024-10-20,31493,Fallon Sherrock,35257,Mikuru Suzuki,5,2,30.3,19
@@ -2192,35 +2223,41 @@ womens-series,2024,10325,2024 Womens Series 2,2024-03-23,39296,Noa-Lynn van Leuv
 womens-series,2024,10328,2024 Womens Series 5,2024-04-20,39296,Noa-Lynn van Leuven,36640,Beau Greaves,5,4,27.56,2
 womens-series,2024,10339,2024 Womens Series 15,2024-08-11,39296,Noa-Lynn van Leuven,36640,Beau Greaves,5,4,27.87,3
 womens-series,2024,10345,2024 Womens Series 21,2024-10-19,39296,Noa-Lynn van Leuven,36640,Beau Greaves,5,3,28.06,4
+womens-series,2024,10335,2024 Womens Series 11,2024-06-16,31491,Lisa Ashton,35626,Aileen de Graaf,5,1,53.8,17
 womens-series,2024,10334,2024 Womens Series 10,2024-06-15,42633,Gemma Hayter,37064,Rhian O'Sullivan,5,3,30.95,1
 womens-series,2024,10343,2024 Womens Series 19,2024-09-08,42633,Gemma Hayter,35257,Mikuru Suzuki,5,1,31.18,2
-womens-series,2023,10074,2023 Womens Series 18,2023-09-16,31491,Lisa Ashton,191,Anastasia Dobromyslova,5,0,53.05,16
-womens-series,2023,10044,2023 Womens Series 7,2023-05-14,37070,Robyn Byrne,35670,Laura Turner,5,1,25.97,1
-womens-series,2023,10073,2023 Womens Series 17,2023-09-16,35257,Mikuru Suzuki,31491,Lisa Ashton,5,1,41.61,5
-womens-series,2023,10045,2023 Womens Series 8,2023-05-14,35257,Mikuru Suzuki,39296,Noa-Lynn van Leuven,5,3,41.27,4
-womens-series,2023,9961,2023 Womens Series 3,2023-02-26,35257,Mikuru Suzuki,37064,Rhian O'Sullivan,5,1,41.06,3
-womens-series,2023,10079,2023 Womens Series 23,2023-10-15,31493,Fallon Sherrock,37064,Rhian O'Sullivan,5,3,29.29,16
-womens-series,2023,10043,2023 Womens Series 6,2023-05-13,37064,Rhian O'Sullivan,36640,Beau Greaves,5,3,42.31,1
-womens-series,2023,10075,2023 Womens Series 19,2023-09-17,36640,Beau Greaves,191,Anastasia Dobromyslova,5,2,19.69,20
-womens-series,2023,10063,2023 Womens Series 16,2023-07-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,4,19.55,19
-womens-series,2023,10062,2023 Womens Series 15,2023-07-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,0,19.55,18
-womens-series,2023,10061,2023 Womens Series 14,2023-07-29,36640,Beau Greaves,31493,Fallon Sherrock,5,1,19.55,17
-womens-series,2023,10060,2023 Womens Series 13,2023-07-29,36640,Beau Greaves,31491,Lisa Ashton,5,2,19.55,16
-womens-series,2023,10054,2023 Womens Series 12,2023-06-25,36640,Beau Greaves,39296,Noa-Lynn van Leuven,5,0,19.46,15
-womens-series,2023,10053,2023 Womens Series 11,2023-06-25,36640,Beau Greaves,31493,Fallon Sherrock,5,4,19.46,14
-womens-series,2023,10051,2023 Womens Series 9,2023-06-24,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,19.46,13
-womens-series,2023,10042,2023 Womens Series 5,2023-05-13,36640,Beau Greaves,31493,Fallon Sherrock,5,2,19.34,12
-womens-series,2023,9962,2023 Womens Series 4,2023-02-26,36640,Beau Greaves,37070,Robyn Byrne,5,0,19.13,11
 womens-series,2023,10080,2023 Womens Series 24,2023-10-15,36004,Natalie Gilbert,2177,Lorraine Winstanley,5,3,40.28,1
 womens-series,2023,9960,2023 Womens Series 2,2023-02-25,36640,Beau Greaves,38165,Kim Holden,5,0,19.13,9
 womens-series,2023,9959,2023 Womens Series 1,2023-02-25,36640,Beau Greaves,35257,Mikuru Suzuki,5,3,19.13,10
-womens-series,2023,10077,2023 Womens Series 21,2023-10-14,31493,Fallon Sherrock,37010,Vicky Pruim,5,0,29.28,15
-womens-series,2023,10078,2023 Womens Series 22,2023-10-14,31493,Fallon Sherrock,39912,Aoife McCormack,5,0,29.28,14
-womens-series,2023,10076,2023 Womens Series 20,2023-09-17,31493,Fallon Sherrock,36640,Beau Greaves,5,4,29.21,13
+womens-series,2023,9962,2023 Womens Series 4,2023-02-26,36640,Beau Greaves,37070,Robyn Byrne,5,0,19.13,11
+womens-series,2023,10079,2023 Womens Series 23,2023-10-15,31493,Fallon Sherrock,37064,Rhian O'Sullivan,5,3,29.29,16
+womens-series,2023,10042,2023 Womens Series 5,2023-05-13,36640,Beau Greaves,31493,Fallon Sherrock,5,2,19.34,12
+womens-series,2023,10051,2023 Womens Series 9,2023-06-24,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,19.46,13
+womens-series,2023,10053,2023 Womens Series 11,2023-06-25,36640,Beau Greaves,31493,Fallon Sherrock,5,4,19.46,14
 womens-series,2023,10052,2023 Womens Series 10,2023-06-24,31493,Fallon Sherrock,37070,Robyn Byrne,5,2,28.98,12
+womens-series,2023,10054,2023 Womens Series 12,2023-06-25,36640,Beau Greaves,39296,Noa-Lynn van Leuven,5,0,19.46,15
+womens-series,2023,10060,2023 Womens Series 13,2023-07-29,36640,Beau Greaves,31491,Lisa Ashton,5,2,19.55,16
+womens-series,2023,10061,2023 Womens Series 14,2023-07-29,36640,Beau Greaves,31493,Fallon Sherrock,5,1,19.55,17
+womens-series,2023,10076,2023 Womens Series 20,2023-09-17,31493,Fallon Sherrock,36640,Beau Greaves,5,4,29.21,13
+womens-series,2023,10077,2023 Womens Series 21,2023-10-14,31493,Fallon Sherrock,37010,Vicky Pruim,5,0,29.28,14
+womens-series,2023,10078,2023 Womens Series 22,2023-10-14,31493,Fallon Sherrock,39912,Aoife McCormack,5,0,29.28,15
+womens-series,2023,10044,2023 Womens Series 7,2023-05-14,37070,Robyn Byrne,35670,Laura Turner,5,1,25.97,1
+womens-series,2023,10063,2023 Womens Series 16,2023-07-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,4,19.55,19
+womens-series,2023,10043,2023 Womens Series 6,2023-05-13,37064,Rhian O'Sullivan,36640,Beau Greaves,5,3,42.31,1
+womens-series,2023,10075,2023 Womens Series 19,2023-09-17,36640,Beau Greaves,191,Anastasia Dobromyslova,5,2,19.69,20
+womens-series,2023,10062,2023 Womens Series 15,2023-07-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,0,19.55,18
+womens-series,2023,10074,2023 Womens Series 18,2023-09-16,31491,Lisa Ashton,191,Anastasia Dobromyslova,5,0,53.05,16
+womens-series,2023,9961,2023 Womens Series 3,2023-02-26,35257,Mikuru Suzuki,37064,Rhian O'Sullivan,5,1,41.06,3
+womens-series,2023,10045,2023 Womens Series 8,2023-05-14,35257,Mikuru Suzuki,39296,Noa-Lynn van Leuven,5,3,41.27,4
+womens-series,2023,10073,2023 Womens Series 17,2023-09-16,35257,Mikuru Suzuki,31491,Lisa Ashton,5,1,41.61,5
 womens-series,2022,9807,2022 Women's Series 8,2022-05-01,31491,Lisa Ashton,31569,Katie Sheldon,5,2,51.68,13
-womens-series,2022,9812,2022 Women's Series 13,2022-08-27,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,18.63,2
-womens-series,2022,9813,2022 Women's Series 14,2022-08-27,36640,Beau Greaves,35257,Mikuru Suzuki,5,2,18.63,1
+womens-series,2022,9818,2022 Women's Series 19,2022-10-30,36640,Beau Greaves,31493,Fallon Sherrock,5,3,18.81,8
+womens-series,2022,9819,2022 Women's Series 20,2022-10-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,18.81,7
+womens-series,2022,9817,2022 Women's Series 18,2022-10-29,36640,Beau Greaves,31491,Lisa Ashton,5,4,18.8,6
+womens-series,2022,9816,2022 Women's Series 17,2022-10-29,36640,Beau Greaves,35257,Mikuru Suzuki,5,3,18.8,5
+womens-series,2022,9815,2022 Women's Series 16,2022-08-28,36640,Beau Greaves,35626,Aileen de Graaf,5,3,18.63,4
+womens-series,2022,9814,2022 Women's Series 15,2022-08-28,36640,Beau Greaves,35257,Mikuru Suzuki,5,3,18.63,3
+womens-series,2022,9813,2022 Women's Series 14,2022-08-27,36640,Beau Greaves,35257,Mikuru Suzuki,5,2,18.63,2
 womens-series,2022,9810,2022 Women's Series 11,2022-06-26,31493,Fallon Sherrock,36004,Natalie Gilbert,5,3,27.98,11
 womens-series,2022,9806,2022 Women's Series 7,2022-05-01,31493,Fallon Sherrock,31491,Lisa Ashton,5,1,27.83,10
 womens-series,2022,9802,2022 Women's Series 3,2022-03-13,31493,Fallon Sherrock,37028,Jo Locke,5,3,27.7,9
@@ -2228,35 +2265,30 @@ womens-series,2022,9811,2022 Women's Series 12,2022-06-26,31491,Lisa Ashton,3562
 womens-series,2022,9808,2022 Women's Series 9,2022-06-25,31491,Lisa Ashton,35626,Aileen de Graaf,5,1,51.83,14
 womens-series,2022,9805,2022 Women's Series 6,2022-04-30,31491,Lisa Ashton,35670,Laura Turner,5,2,51.67,12
 womens-series,2022,9803,2022 Women's Series 4,2022-03-13,31491,Lisa Ashton,31493,Fallon Sherrock,5,4,51.54,11
-womens-series,2022,9800,2022 Women's Series 1,2022-03-12,31491,Lisa Ashton,39119,Rhian Griffiths,5,2,51.54,10
-womens-series,2022,9801,2022 Women's Series 2,2022-03-12,31491,Lisa Ashton,37070,Robyn Byrne,5,3,51.54,9
-womens-series,2022,9814,2022 Women's Series 15,2022-08-28,36640,Beau Greaves,35257,Mikuru Suzuki,5,3,18.63,3
+womens-series,2022,9801,2022 Women's Series 2,2022-03-12,31491,Lisa Ashton,37070,Robyn Byrne,5,3,51.54,10
+womens-series,2022,9800,2022 Women's Series 1,2022-03-12,31491,Lisa Ashton,39119,Rhian Griffiths,5,2,51.54,9
 womens-series,2022,9804,2022 Women's Series 5,2022-04-30,31025,Trina Gulliver,35670,Laura Turner,5,1,52.41,1
 womens-series,2022,9809,2022 Women's Series 10,2022-06-25,2177,Lorraine Winstanley,37064,Rhian O'Sullivan,5,4,46.66,1
-womens-series,2022,9818,2022 Women's Series 19,2022-10-30,36640,Beau Greaves,31493,Fallon Sherrock,5,3,18.81,8
-womens-series,2022,9819,2022 Women's Series 20,2022-10-30,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,18.81,7
-womens-series,2022,9817,2022 Women's Series 18,2022-10-29,36640,Beau Greaves,31491,Lisa Ashton,5,4,18.8,6
-womens-series,2022,9816,2022 Women's Series 17,2022-10-29,36640,Beau Greaves,35257,Mikuru Suzuki,5,3,18.8,5
-womens-series,2022,9815,2022 Women's Series 16,2022-08-28,36640,Beau Greaves,35626,Aileen de Graaf,5,3,18.63,4
-womens-series,2021,9702,2021 Women's Series 10,2021-10-24,31491,Lisa Ashton,191,Anastasia Dobromyslova,5,0,51.16,8
+womens-series,2022,9812,2022 Women's Series 13,2022-08-27,36640,Beau Greaves,35257,Mikuru Suzuki,5,1,18.63,1
 womens-series,2021,9695,2021 Women's Series 3,2021-09-25,31493,Fallon Sherrock,258,Deta Hedman,5,3,27.23,3
-womens-series,2021,9694,2021 Women's Series 2,2021-09-25,31493,Fallon Sherrock,2520,Corrine Hammond,5,2,27.23,4
+womens-series,2021,9702,2021 Women's Series 10,2021-10-24,31491,Lisa Ashton,191,Anastasia Dobromyslova,5,0,51.16,8
 womens-series,2021,9700,2021 Women's Series 8,2021-10-23,31491,Lisa Ashton,31493,Fallon Sherrock,5,3,51.16,7
 womens-series,2021,9696,2021 Women's Series 4,2021-09-26,31491,Lisa Ashton,31493,Fallon Sherrock,5,4,51.08,6
 womens-series,2021,9697,2021 Women's Series 5,2021-09-26,31491,Lisa Ashton,31493,Fallon Sherrock,5,2,51.08,5
+womens-series,2021,9694,2021 Women's Series 2,2021-09-25,31493,Fallon Sherrock,2520,Corrine Hammond,5,2,27.23,4
+womens-series,2021,9698,2021 Women's Series 6,2021-09-26,31493,Fallon Sherrock,31491,Lisa Ashton,5,0,27.24,5
+womens-series,2021,9699,2021 Women's Series 7,2021-10-23,31493,Fallon Sherrock,35257,Mikuru Suzuki,5,0,27.31,6
 womens-series,2021,9693,2021 Women's Series 1,2021-09-25,31491,Lisa Ashton,37064,Rhian O'Sullivan,5,3,51.08,4
 womens-series,2021,9704,2021 Women's Series 12,2021-10-24,35257,Mikuru Suzuki,31491,Lisa Ashton,5,3,39.72,2
 womens-series,2021,9703,2021 Women's Series 11,2021-10-24,31493,Fallon Sherrock,258,Deta Hedman,5,1,27.31,8
 womens-series,2021,9701,2021 Women's Series 9,2021-10-23,31493,Fallon Sherrock,31491,Lisa Ashton,5,2,27.31,7
-womens-series,2021,9699,2021 Women's Series 7,2021-10-23,31493,Fallon Sherrock,35257,Mikuru Suzuki,5,0,27.31,6
-womens-series,2021,9698,2021 Women's Series 6,2021-09-26,31493,Fallon Sherrock,31491,Lisa Ashton,5,0,27.24,5
-womens-series,2020,9547,2020 Women's Series - 3,2020-10-18,31491,Lisa Ashton,258,Deta Hedman,6,3,50.14,3
-womens-series,2020,9544,2020 Women's GSOD Qualifier,2020-10-16,31491,Lisa Ashton,2520,Corrine Hammond,5,0,50.14,1
-womens-series,2020,9545,2020 Women's Series - 1,2020-10-17,31491,Lisa Ashton,31493,Fallon Sherrock,6,3,50.14,2
-womens-series,2020,9548,2020 Women's Series - 4,2020-10-18,31493,Fallon Sherrock,2520,Corrine Hammond,6,2,26.3,2
 womens-series,2020,9546,2020 Women's Series - 2,2020-10-17,258,Deta Hedman,35626,Aileen de Graaf,6,5,60.93,1
-womens-series,2019,9310,2019/20 World Championship UK & Ireland Women's Qualifier,2019-11-25,31493,Fallon Sherrock,36004,Natalie Gilbert,6,3,25.4,1
+womens-series,2020,9544,2020 Women's GSOD Qualifier,2020-10-16,31491,Lisa Ashton,2520,Corrine Hammond,5,0,50.14,1
+womens-series,2020,9548,2020 Women's Series - 4,2020-10-18,31493,Fallon Sherrock,2520,Corrine Hammond,6,2,26.3,2
+womens-series,2020,9547,2020 Women's Series - 3,2020-10-18,31491,Lisa Ashton,258,Deta Hedman,6,3,50.14,3
+womens-series,2020,9545,2020 Women's Series - 1,2020-10-17,31491,Lisa Ashton,31493,Fallon Sherrock,6,3,50.14,2
 womens-series,2019,9309,2019/20 World Championship Rest of the World Women's Qualifier,2019-11-16,35257,Mikuru Suzuki,35947,Kasumi Sato,6,3,37.78,1
+womens-series,2019,9310,2019/20 World Championship UK & Ireland Women's Qualifier,2019-11-25,31493,Fallon Sherrock,36004,Natalie Gilbert,6,3,25.4,1
 womens-series,2010,8627,2010 Womens World Championship Final,2010-07-24,159,Stacy Bromberg,175,Tricia Wright,6,5,,1
 womens-world-matchplay,2026,10865,2026 Women's World Matchplay,2026-07-26,36640,Beau Greaves,31493,Fallon Sherrock,6,5,22.54,3
 womens-world-matchplay,2025,10633,2025 Women's World Matchplay,2025-07-27,31491,Lisa Ashton,31493,Fallon Sherrock,6,5,54.92,1
@@ -2276,9 +2308,10 @@ world-championship,2016,8263,2016/2017 PDC World Championship,2017-01-02,19,Mich
 world-championship,2015,8121,2015/2016 PDC World Championship,2016-01-03,4,Gary Anderson,133,Adrian Lewis,7,5,45.03,2
 world-championship,2014,1537,2014/2015 PDC World Championship,2015-01-04,4,Gary Anderson,332,Phil Taylor,7,6,44.04,1
 world-championship,2013,1377,2013/2014 PDC World Championship,2014-01-01,19,Michael van Gerwen,139,Peter Wright,7,4,24.69,1
-world-championship,2012,1043,2012/2013 PDC World Championship,2013-01-01,332,Phil Taylor,19,Michael van Gerwen,7,4,52.39,13
+world-championship,2012,1043,2012/2013 PDC World Championship,2013-01-01,332,Phil Taylor,19,Michael van Gerwen,7,4,52.39,14
 world-championship,2011,10,2011/2012 PDC World Championship,2012-01-02,133,Adrian Lewis,33,Andy Hamilton,7,3,26.95,2
 world-championship,2010,36,2010/2011 PDC World Championship,2011-01-03,133,Adrian Lewis,4,Gary Anderson,7,5,25.95,1
+world-championship,2009,494,2009/2010 PDC World Championship,2010-01-03,332,Phil Taylor,9,Simon Whitlock,7,3,49.39,13
 world-championship,2008,444,2008/2009 PDC World Championship,2009-01-04,332,Phil Taylor,317,Raymond van Barneveld,7,1,48.39,12
 world-championship,2007,398,2007/2008 PDC World Championship,2008-01-01,36,John Part,12,Kirk Shepherd,7,2,41.51,2
 world-championship,2006,1053,2006/2007 PDC World Championship,2007-01-01,317,Raymond van Barneveld,332,Phil Taylor,7,6,39.7,1
@@ -2295,22 +2328,22 @@ world-championship,1996,1259,1996/1997 PDC World Championship,1997-01-05,332,Phi
 world-championship,1995,1257,1995/1996 PDC World Championship,1996-01-01,332,Phil Taylor,68,Dennis Priestley,6,4,35.38,2
 world-championship,1994,1256,1994/1995 PDC World Championship,1995-01-02,332,Phil Taylor,10971,Rod Harrington,6,2,34.39,1
 world-championship,1993,8626,1993/1994 PDC World Championship,1994-01-02,68,Dennis Priestley,332,Phil Taylor,6,1,,1
-world-cup,2026,10861,2026 World Cup of Darts,2026-06-14,40676,Luke Littler,33091,Gian van Veen,1,0,19.39,1
-world-cup,2025,10625,2025 World Cup of Darts,2025-06-15,38552,Josh Rock,11788,Gerwyn Price,1,0,24.17,1
-world-cup,2024,10259,2024 World Cup of Darts,2024-06-30,104,Michael Smith,146,Mensur Suljovic,1,0,33.78,1
-world-cup,2023,10110,2023 World Cup of Darts,2023-06-18,11788,Gerwyn Price,139,Peter Wright,1,0,38.28,2
-world-cup,2022,9921,2022 Cazoo World Cup of Darts,2022-06-19,9,Simon Whitlock,11788,Gerwyn Price,1,0,53.3,1
-world-cup,2021,9619,2021 Cazoo World Cup of Darts,2021-09-12,83,John Henderson,146,Mensur Suljovic,1,0,48.36,1
-world-cup,2020,9387,2020 BetVictor World Cup of Darts,2020-11-08,11788,Gerwyn Price,31041,Rob Cross,1,0,35.67,1
-world-cup,2019,9163,2019 World Cup of Darts,2019-06-09,139,Peter Wright,153,William O'Connor,1,0,49.25,1
-world-cup,2018,8831,2018 World Cup of Darts,2018-06-03,317,Raymond van Barneveld,139,Peter Wright,1,0,51.12,3
-world-cup,2017,8705,2017 World Cup of Darts,2017-06-04,317,Raymond van Barneveld,11788,Gerwyn Price,1,0,50.12,2
-world-cup,2016,8250,2016 World Cup of Darts,2016-06-05,133,Adrian Lewis,317,Raymond van Barneveld,1,0,31.37,4
-world-cup,2015,8080,2015 World Cup of Darts,2015-06-14,133,Adrian Lewis,139,Peter Wright,1,0,30.39,3
-world-cup,2014,1436,2014 World Cup of Darts,2014-06-08,317,Raymond van Barneveld,133,Adrian Lewis,1,0,47.13,1
-world-cup,2013,1080,2013 World Cup of Darts,2013-02-03,133,Adrian Lewis,960,Ronny Huybrechts,1,0,28.04,2
-world-cup,2012,8371,2012 World Cup of Darts,2012-02-05,133,Adrian Lewis,9,Simon Whitlock,1,0,27.04,1
-world-cup,2010,8372,2010 World Cup of Darts,2010-12-05,11,Co Stompe,17,Barrie Bates,1,0,48.24,1
+world-cup,2026,10861,2026 World Cup of Darts,2026-06-14,46109,Humphries/Littler (ENG),48800,van Gerwen/van Veen (NLD),10,5,,1
+world-cup,2025,10625,2025 World Cup of Darts,2025-06-15,46114,Gurney/Rock (NIR),33645,Clayton/Price (WAL),10,9,,1
+world-cup,2024,10259,2024 World Cup of Darts,2024-06-30,43141,Humphries/Smith (ENG),11858,Rodriguez/Suljovic (AUT),10,6,,1
+world-cup,2023,10110,2023 World Cup of Darts,2023-06-18,33645,Clayton/Price (WAL),30970,Anderson/Wright (SCO),10,2,,2
+world-cup,2022,9921,2022 Cazoo World Cup of Darts,2022-06-19,37153,Heta/Whitlock (AUS),33645,Clayton/Price (WAL),3,1,,1
+world-cup,2021,9619,2021 Cazoo World Cup of Darts,2021-09-12,38260,Wright/Henderson (SCO),11858,Rodriguez/Suljovic (AUT),3,1,,1
+world-cup,2020,9387,2020 BetVictor World Cup of Darts,2020-11-08,33645,Clayton/Price (WAL),34987,Cross/Smith (ENG),3,0,,1
+world-cup,2019,9163,2019 World Cup of Darts,2019-06-09,30970,Anderson/Wright (SCO),33649,O'Connor/Lennon (IRL),3,1,,1
+world-cup,2018,8831,2018 World Cup of Darts,2018-06-03,11235,van Gerwen/van Barneveld (NLD),30970,Anderson/Wright (SCO),3,1,,3
+world-cup,2017,8705,2017 World Cup of Darts,2017-06-04,11235,van Gerwen/van Barneveld (NLD),31098,Webster/Price (WAL),3,1,,2
+world-cup,2016,8250,2016 World Cup of Darts,2016-06-05,11234,Taylor/Lewis (ENG),11235,van Gerwen/van Barneveld (NLD),3,2,,4
+world-cup,2015,8080,2015 World Cup of Darts,2015-06-14,11234,Taylor/Lewis (ENG),30970,Anderson/Wright (SCO),3,2,,3
+world-cup,2014,1436,2014 World Cup of Darts,2014-06-08,11235,van Gerwen/van Barneveld (NLD),11234,Taylor/Lewis (ENG),3,0,,1
+world-cup,2013,1080,2013 World Cup of Darts,2013-02-03,11234,Taylor/Lewis (ENG),11243,Huybrechts/Huybrechts (BEL),3,1,,2
+world-cup,2012,8371,2012 World Cup of Darts,2012-02-05,11234,Taylor/Lewis (ENG),11236,Whitlock/Nicholson (AUS),,,,1
+world-cup,2010,8372,2010 World Cup of Darts,2010-12-05,31483,van Barneveld/Stompe (NED),31482,Webster/Bates (WAL),4,2,,1
 world-darts-trophy,2007,8790,2007 World Darts Trophy,2007-12-09,4,Gary Anderson,332,Phil Taylor,7,3,36.96,1
 world-darts-trophy,2006,8791,2006 World Darts Trophy,2006-12-10,332,Phil Taylor,134,Martin Adams,7,2,46.32,1
 world-grand-prix,2026,10869,2026 World Grand Prix,2026-10-04,32102,Luke Humphries,11788,Gerwyn Price,6,4,31.64,2
@@ -2326,10 +2359,11 @@ world-grand-prix,2017,8768,2017 World Grand Prix,2017-10-07,2554,Daryl Gurney,9,
 world-grand-prix,2016,8258,2016 World Grand Prix,2016-10-08,19,Michael van Gerwen,4,Gary Anderson,5,2,27.46,3
 world-grand-prix,2015,8107,2015 World Grand Prix,2015-10-10,13,Robert Thornton,19,Michael van Gerwen,5,4,48.24,1
 world-grand-prix,2014,1457,2014 World Grand Prix,2014-10-12,19,Michael van Gerwen,22,James Wade,5,3,25.46,2
-world-grand-prix,2013,1360,2013 World Grand Prix,2013-10-13,332,Phil Taylor,142,Dave Chisnall,6,0,53.17,10
+world-grand-prix,2013,1360,2013 World Grand Prix,2013-10-13,332,Phil Taylor,142,Dave Chisnall,6,0,53.17,11
 world-grand-prix,2012,936,2012 World Grand Prix,2012-10-14,19,Michael van Gerwen,34,Mervyn King,6,4,23.47,1
-world-grand-prix,2011,819,2011 World Grand Prix,2011-10-09,332,Phil Taylor,136,Brendan Dolan,6,3,51.15,9
+world-grand-prix,2011,819,2011 World Grand Prix,2011-10-09,332,Phil Taylor,136,Brendan Dolan,6,3,51.15,10
 world-grand-prix,2010,72,2010 World Grand Prix,2010-10-10,22,James Wade,133,Adrian Lewis,6,3,27.51,2
+world-grand-prix,2009,486,2009 World Grand Prix,2009-10-11,332,Phil Taylor,317,Raymond van Barneveld,6,3,49.16,9
 world-grand-prix,2008,434,2008 World Grand Prix,2008-10-12,332,Phil Taylor,317,Raymond van Barneveld,6,2,48.16,8
 world-grand-prix,2007,389,2007 World Grand Prix,2007-10-14,22,James Wade,25,Terry Jenkins,6,3,24.52,1
 world-grand-prix,2006,1052,2006 World Grand Prix,2006-10-29,332,Phil Taylor,25,Terry Jenkins,7,4,46.21,7

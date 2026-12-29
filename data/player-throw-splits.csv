@@ -143,8 +143,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 30836,Alan Norris,2026,on-throw,251,167,66.5,17.03
 47258,Alan Richards,2026,against-throw,33,9,27.3,18.56
 47258,Alan Richards,2026,on-throw,33,14,42.4,18.71
-37349,Alan Soutar,2026,against-throw,513,192,37.4,14.86
-37349,Alan Soutar,2026,on-throw,527,327,62,15.61
+37349,Alan Soutar,2026,against-throw,522,197,37.7,14.84
+37349,Alan Soutar,2026,on-throw,537,336,62.6,15.61
 39580,Alberto Bezjian,2026,against-throw,5,2,40,18.5
 39580,Alberto Bezjian,2026,on-throw,6,3,50,20
 47504,Ales Basic,2026,against-throw,80,29,36.3,20.59
@@ -263,8 +263,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 44635,Andrew Callary,2026,on-throw,141,78,55.3,18.68
 41867,Andrew Cook,2026,against-throw,36,9,25,17.89
 41867,Andrew Cook,2026,on-throw,33,17,51.5,19.41
-231,Andrew Gilding,2026,against-throw,690,280,40.6,15.2
-231,Andrew Gilding,2026,on-throw,691,443,64.1,15.68
+231,Andrew Gilding,2026,against-throw,701,284,40.5,15.19
+231,Andrew Gilding,2026,on-throw,704,453,64.3,15.68
 41814,Andrew Hoare,2026,against-throw,50,14,28,21.71
 41814,Andrew Hoare,2026,on-throw,49,23,46.9,19.13
 33694,Andy Baetens,2026,against-throw,177,88,49.7,16.26
@@ -333,8 +333,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 33292,Arcangelo Tardio,2026,on-throw,4,1,25,17
 48222,Archie Fardell,2026,against-throw,6,2,33.3,24
 48222,Archie Fardell,2026,on-throw,6,2,33.3,33
-47320,Archie Self,2026,against-throw,665,317,47.7,16.29
-47320,Archie Self,2026,on-throw,695,505,72.7,16.73
+47320,Archie Self,2026,against-throw,678,320,47.2,16.28
+47320,Archie Self,2026,on-throw,706,512,72.5,16.72
 32810,Arjan Konterman,2026,against-throw,12,2,16.7,21
 32810,Arjan Konterman,2026,on-throw,14,7,50,20.86
 30950,Armin Glanzer,2026,against-throw,4,1,25,21
@@ -661,8 +661,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 34594,Callum Wilson,2026,on-throw,176,109,61.9,18.07
 41573,Calvin Nicolai,2026,against-throw,106,47,44.3,19.96
 41573,Calvin Nicolai,2026,on-throw,100,55,55,19.87
-38159,Cam Crabtree,2026,against-throw,751,348,46.3,16.21
-38159,Cam Crabtree,2026,on-throw,772,524,67.9,16.55
+38159,Cam Crabtree,2026,against-throw,764,355,46.5,16.23
+38159,Cam Crabtree,2026,on-throw,784,533,68,16.53
 48840,Camacho/De Sousa (POR),2026,against-throw,6,1,16.7,16
 48840,Camacho/De Sousa (POR),2026,on-throw,4,1,25,12
 48574,Cameron Fentiman,2026,against-throw,14,1,7.1,26
@@ -1087,16 +1087,16 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 47050,Darren McMahon,2026,on-throw,86,44,51.2,18.34
 33598,Darryl Pilgrim,2026,against-throw,463,168,36.3,15.28
 33598,Darryl Pilgrim,2026,on-throw,477,293,61.4,16.12
-2554,Daryl Gurney,2026,against-throw,516,207,40.1,15.28
-2554,Daryl Gurney,2026,on-throw,532,335,63,15.99
+2554,Daryl Gurney,2026,against-throw,529,213,40.3,15.23
+2554,Daryl Gurney,2026,on-throw,544,343,63.1,15.99
 44799,Daryl Hunt,2026,against-throw,157,52,33.1,18.12
 44799,Daryl Hunt,2026,on-throw,153,87,56.9,18.54
 47049,Daryl Sheehan,2026,against-throw,17,5,29.4,17.4
 47049,Daryl Sheehan,2026,on-throw,16,8,50,18.38
 33810,Dave Bayton,2026,against-throw,50,18,36,18.11
 33810,Dave Bayton,2026,on-throw,44,18,40.9,20.39
-142,Dave Chisnall,2026,against-throw,601,243,40.4,15.45
-142,Dave Chisnall,2026,on-throw,593,357,60.2,15.92
+142,Dave Chisnall,2026,against-throw,614,246,40.1,15.43
+142,Dave Chisnall,2026,on-throw,605,367,60.7,15.91
 46393,Dave Gerber,2026,against-throw,5,1,20,18
 46393,Dave Gerber,2026,on-throw,4,2,50,28.5
 47439,Dave Ian Wilson,2026,against-throw,131,42,32.1,19.45
@@ -1523,8 +1523,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 43811,Gareth Morgan,2026,on-throw,40,13,32.5,19.92
 43184,Garin Perkins,2026,against-throw,51,20,39.2,22.65
 43184,Garin Perkins,2026,on-throw,49,30,61.2,22.4
-4,Gary Anderson,2026,against-throw,355,156,43.9,14.54
-4,Gary Anderson,2026,on-throw,350,231,66,15.13
+4,Gary Anderson,2026,against-throw,363,162,44.6,14.53
+4,Gary Anderson,2026,on-throw,358,238,66.5,15.11
 435,Gary Blades,2026,against-throw,161,52,32.3,17.65
 435,Gary Blades,2026,on-throw,150,82,54.7,18.29
 39953,Gary Jackson,2026,against-throw,221,91,41.2,16.86
@@ -1579,8 +1579,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 48511,Gertjan Vermeulen,2026,on-throw,5,3,60,26.33
 11788,Gerwyn Price,2026,against-throw,799,347,43.4,14.42
 11788,Gerwyn Price,2026,on-throw,795,550,69.2,14.86
-33091,Gian van Veen,2026,against-throw,820,330,40.2,14.76
-33091,Gian van Veen,2026,on-throw,844,553,65.5,15.23
+33091,Gian van Veen,2026,against-throw,832,334,40.1,14.78
+33091,Gian van Veen,2026,on-throw,857,560,65.3,15.23
 47259,Gianni Durnez,2026,against-throw,39,23,59,19.78
 47259,Gianni Durnez,2026,on-throw,39,22,56.4,21.45
 46388,Gianni Van den Steen,2026,against-throw,13,5,38.5,18.6
@@ -2465,8 +2465,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 34991,Justin Hewitt,2026,on-throw,88,53,60.2,19.96
 42972,Justin Hoffmann,2026,against-throw,13,4,30.8,25.25
 42972,Justin Hoffmann,2026,on-throw,13,3,23.1,23.33
-36303,Justin Hood,2026,against-throw,494,204,41.3,14.82
-36303,Justin Hood,2026,on-throw,495,317,64,15.63
+36303,Justin Hood,2026,against-throw,502,205,40.8,14.82
+36303,Justin Hood,2026,on-throw,503,319,63.4,15.63
 34953,Justin Paul,2026,against-throw,57,26,45.6,20.5
 34953,Justin Paul,2026,on-throw,61,40,65.6,20.38
 42366,Justin van der Velden,2026,against-throw,20,8,40,20
@@ -2997,8 +2997,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 33688,Lukasz Waclawski,2026,on-throw,25,15,60,19.33
 40043,Luke Alan Smith,2026,against-throw,31,6,19.4,19.5
 40043,Luke Alan Smith,2026,on-throw,28,10,35.7,20
-32102,Luke Humphries,2026,against-throw,730,333,45.6,14.32
-32102,Luke Humphries,2026,on-throw,763,540,70.8,14.76
+32102,Luke Humphries,2026,against-throw,738,337,45.7,14.34
+32102,Luke Humphries,2026,on-throw,772,548,71,14.76
 49425,Luke Hurley,2026,against-throw,14,3,21.4,28.67
 49425,Luke Hurley,2026,on-throw,13,5,38.5,19.8
 47804,Luke Kinsella,2026,against-throw,12,4,33.3,28.25
@@ -3053,8 +3053,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 39658,Mal Cuming,2026,on-throw,14,9,64.3,16
 42921,Malik Istvan,2026,against-throw,8,4,50,17
 42921,Malik Istvan,2026,on-throw,9,6,66.7,19.67
-35633,Man Lok Leung,2026,against-throw,30,9,30,14.67
-35633,Man Lok Leung,2026,on-throw,30,22,73.3,16.05
+35633,Man Lok Leung,2026,against-throw,42,12,28.6,14.58
+35633,Man Lok Leung,2026,on-throw,43,28,65.1,15.86
 36104,Mandy Smith,2026,against-throw,130,62,47.7,25.65
 36104,Mandy Smith,2026,on-throw,129,69,53.5,24.1
 42503,Manfred Toesch,2026,against-throw,4,0,0,
@@ -3357,8 +3357,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 40029,Maurizio Castrovinci,2026,on-throw,9,0,0,
 41451,Max Arsenijevic,2026,against-throw,78,30,38.5,20.17
 41451,Max Arsenijevic,2026,on-throw,75,44,58.7,20.25
-585,Max Hopp,2026,against-throw,561,223,39.8,15.62
-585,Max Hopp,2026,on-throw,554,360,65,16.02
+585,Max Hopp,2026,against-throw,573,225,39.3,15.63
+585,Max Hopp,2026,on-throw,567,370,65.3,16.05
 47946,Maxim Lemahieu,2026,against-throw,5,1,20,18
 47946,Maxim Lemahieu,2026,on-throw,5,3,60,21
 42438,Maxim Scheynen,2026,against-throw,17,7,41.2,20.57
@@ -3691,16 +3691,16 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 42571,Niels De Bondt,2026,on-throw,18,7,38.9,27
 43081,Niels Van Mechelen,2026,against-throw,34,13,38.2,17.15
 43081,Niels Van Mechelen,2026,on-throw,32,18,56.3,19.17
-33014,Niels Zonneveld,2026,against-throw,697,276,39.6,14.75
-33014,Niels Zonneveld,2026,on-throw,689,468,67.9,15.54
+33014,Niels Zonneveld,2026,against-throw,708,280,39.5,14.73
+33014,Niels Zonneveld,2026,on-throw,698,472,67.6,15.53
 48109,Nigel Coudeville,2026,against-throw,186,85,45.7,17.72
 48109,Nigel Coudeville,2026,on-throw,186,118,63.4,19.02
 41807,Niklas Fahrenholz,2026,against-throw,69,28,40.6,20.39
 41807,Niklas Fahrenholz,2026,on-throw,65,34,52.3,20
 45272,Niklas Zoellner,2026,against-throw,57,22,38.6,20.32
 45272,Niklas Zoellner,2026,on-throw,60,32,53.3,19.28
-34874,Niko Springer,2026,against-throw,555,235,42.3,15.19
-34874,Niko Springer,2026,on-throw,558,353,63.3,15.8
+34874,Niko Springer,2026,against-throw,565,236,41.8,15.18
+34874,Niko Springer,2026,on-throw,567,357,63,15.79
 46801,Niko Tuta,2026,against-throw,5,2,40,19
 46801,Niko Tuta,2026,on-throw,5,2,40,19
 38043,Nils Muller,2026,against-throw,29,12,41.4,22.58
@@ -4023,8 +4023,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 49013,Ravi Sanders,2026,on-throw,9,2,22.2,21.5
 31498,Raymond Smith,2026,against-throw,55,15,27.3,14.4
 31498,Raymond Smith,2026,on-throw,53,36,67.9,16.53
-317,Raymond van Barneveld,2026,against-throw,437,169,38.7,15.78
-317,Raymond van Barneveld,2026,on-throw,417,246,59,16.41
+317,Raymond van Barneveld,2026,against-throw,447,171,38.3,15.77
+317,Raymond van Barneveld,2026,on-throw,427,250,58.5,16.43
 45952,Rebecca Allen,2026,against-throw,69,27,39.1,21.93
 45952,Rebecca Allen,2026,on-throw,67,34,50.7,20.94
 39046,Rebecca Brouse,2026,against-throw,32,12,37.5,25.42
@@ -4105,8 +4105,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 38205,Riley Rees-Tucker,2026,on-throw,72,38,52.8,21.82
 39575,Rino Ameel,2026,against-throw,11,6,54.5,20.67
 39575,Rino Ameel,2026,on-throw,9,5,55.6,21.4
-31028,Ritchie Edhouse,2026,against-throw,493,183,37.1,15.33
-31028,Ritchie Edhouse,2026,on-throw,488,302,61.9,15.87
+31028,Ritchie Edhouse,2026,against-throw,502,184,36.7,15.31
+31028,Ritchie Edhouse,2026,on-throw,496,306,61.7,15.85
 47335,Rob Channing,2026,against-throw,162,68,42,17.69
 47335,Rob Channing,2026,on-throw,162,92,56.8,18.17
 31041,Rob Cross,2026,against-throw,665,281,42.3,14.67
@@ -4203,8 +4203,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 48881,Rosie O'Connor,2026,on-throw,9,2,22.2,25.5
 44389,Ross Baines,2026,against-throw,42,9,21.4,24.56
 44389,Ross Baines,2026,on-throw,37,12,32.4,24.17
-754,Ross Smith,2026,against-throw,731,338,46.2,14.44
-754,Ross Smith,2026,on-throw,734,505,68.8,15.3
+754,Ross Smith,2026,against-throw,740,343,46.4,14.43
+754,Ross Smith,2026,on-throw,745,512,68.7,15.29
 40995,Roswitha Burkhard,2026,against-throw,11,1,9.1,36
 40995,Roswitha Burkhard,2026,on-throw,9,3,33.3,38
 38995,Rowan van Alebeek,2026,against-throw,112,44,39.3,19.41
@@ -4533,8 +4533,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 43643,Stepan Tunkiv,2026,on-throw,14,9,64.3,17.78
 37092,Steph Clarke,2026,against-throw,206,98,47.6,21.37
 37092,Steph Clarke,2026,on-throw,215,151,70.2,20.79
-876,Stephen Bunting,2026,against-throw,711,286,40.2,14.64
-876,Stephen Bunting,2026,on-throw,712,482,67.7,15.52
+876,Stephen Bunting,2026,against-throw,721,292,40.5,14.63
+876,Stephen Bunting,2026,on-throw,722,490,67.9,15.51
 32040,Stephen Burton,2026,against-throw,514,196,38.1,15.72
 32040,Stephen Burton,2026,on-throw,519,320,61.7,16.33
 32976,Stephen Rosney,2026,against-throw,437,148,33.9,15.93
@@ -16579,8 +16579,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 30836,Alan Norris,0,on-throw,526,333,63.3,17.34
 47258,Alan Richards,0,against-throw,33,9,27.3,18.56
 47258,Alan Richards,0,on-throw,33,14,42.4,18.71
-37349,Alan Soutar,0,against-throw,1593,600,37.7,15.29
-37349,Alan Soutar,0,on-throw,1647,1060,64.4,15.75
+37349,Alan Soutar,0,against-throw,1602,605,37.8,15.28
+37349,Alan Soutar,0,on-throw,1657,1069,64.5,15.75
 35,Alan Tabern,0,against-throw,126,43,34.1,16.12
 35,Alan Tabern,0,on-throw,127,89,70.1,16.84
 40195,Albert Golby,0,against-throw,15,5,33.3,20.6
@@ -16797,8 +16797,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 41867,Andrew Cook,0,on-throw,33,17,51.5,19.41
 31046,Andrew Davidson,0,against-throw,7,2,28.6,18
 31046,Andrew Davidson,0,on-throw,6,4,66.7,18.25
-231,Andrew Gilding,0,against-throw,1872,759,40.5,15.07
-231,Andrew Gilding,0,on-throw,1906,1208,63.4,15.7
+231,Andrew Gilding,0,against-throw,1883,763,40.5,15.06
+231,Andrew Gilding,0,on-throw,1919,1218,63.5,15.7
 41814,Andrew Hoare,0,against-throw,145,40,27.6,19.63
 41814,Andrew Hoare,0,on-throw,140,65,46.4,19.74
 40520,Andrew Houghton,0,against-throw,41,11,26.8,18.73
@@ -16937,8 +16937,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 48222,Archie Fardell,0,on-throw,6,2,33.3,33
 39067,Archie Macleod,0,against-throw,23,5,21.7,21.4
 39067,Archie Macleod,0,on-throw,22,8,36.4,21.63
-47320,Archie Self,0,against-throw,665,317,47.7,16.29
-47320,Archie Self,0,on-throw,695,505,72.7,16.73
+47320,Archie Self,0,against-throw,678,320,47.2,16.28
+47320,Archie Self,0,on-throw,706,512,72.5,16.72
 43968,Archie Sheppard,0,against-throw,4,0,0,
 43968,Archie Sheppard,0,on-throw,5,1,20,18
 45731,Archie Walker,0,against-throw,10,5,50,28
@@ -17507,8 +17507,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 42448,Callum Yates,0,on-throw,20,6,30,22.5
 41573,Calvin Nicolai,0,against-throw,596,235,39.4,19.64
 41573,Calvin Nicolai,0,on-throw,593,323,54.5,19.63
-38159,Cam Crabtree,0,against-throw,2582,1223,47.4,16.06
-38159,Cam Crabtree,0,on-throw,2663,1823,68.5,16.52
+38159,Cam Crabtree,0,against-throw,2595,1230,47.4,16.07
+38159,Cam Crabtree,0,on-throw,2675,1832,68.5,16.52
 48840,Camacho/De Sousa (POR),0,against-throw,6,1,16.7,16
 48840,Camacho/De Sousa (POR),0,on-throw,4,1,25,12
 34179,Cameron Anderson,0,against-throw,49,19,38.8,17.26
@@ -18255,16 +18255,16 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 32637,Darren Williams,0,on-throw,62,33,53.2,19.06
 33598,Darryl Pilgrim,0,against-throw,1628,667,41,15.28
 33598,Darryl Pilgrim,0,on-throw,1646,1052,63.9,16.26
-2554,Daryl Gurney,0,against-throw,1886,757,40.1,15.12
-2554,Daryl Gurney,0,on-throw,1908,1263,66.2,15.83
+2554,Daryl Gurney,0,against-throw,1899,763,40.2,15.11
+2554,Daryl Gurney,0,on-throw,1920,1271,66.2,15.83
 44799,Daryl Hunt,0,against-throw,157,52,33.1,18.12
 44799,Daryl Hunt,0,on-throw,153,87,56.9,18.54
 47049,Daryl Sheehan,0,against-throw,17,5,29.4,17.4
 47049,Daryl Sheehan,0,on-throw,16,8,50,18.38
 33810,Dave Bayton,0,against-throw,133,42,31.6,18.33
 33810,Dave Bayton,0,on-throw,122,50,41,19.24
-142,Dave Chisnall,0,against-throw,1897,772,40.7,14.97
-142,Dave Chisnall,0,on-throw,1882,1224,65,15.64
+142,Dave Chisnall,0,against-throw,1910,775,40.6,14.96
+142,Dave Chisnall,0,on-throw,1894,1234,65.2,15.64
 46393,Dave Gerber,0,against-throw,18,7,38.9,22.14
 46393,Dave Gerber,0,on-throw,17,10,58.8,25.4
 47439,Dave Ian Wilson,0,against-throw,131,42,32.1,19.45
@@ -19131,8 +19131,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 41891,Gareth Partridge,0,on-throw,19,11,57.9,19.45
 43184,Garin Perkins,0,against-throw,154,51,33.1,21.04
 43184,Garin Perkins,0,on-throw,147,79,53.7,21.47
-4,Gary Anderson,0,against-throw,1531,653,42.7,14.34
-4,Gary Anderson,0,on-throw,1533,1077,70.3,14.98
+4,Gary Anderson,0,against-throw,1539,659,42.8,14.34
+4,Gary Anderson,0,on-throw,1541,1084,70.3,14.98
 32831,Gary Blackwood,0,against-throw,14,6,42.9,16
 32831,Gary Blackwood,0,on-throw,15,5,33.3,18
 435,Gary Blades,0,against-throw,586,210,35.8,17.5
@@ -19247,8 +19247,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 42118,Gethyn Bennett,0,on-throw,93,53,57,18.74
 45855,Gian Baumgartner,0,against-throw,4,1,25,23
 45855,Gian Baumgartner,0,on-throw,3,0,0,
-33091,Gian van Veen,0,against-throw,2792,1224,43.8,14.81
-33091,Gian van Veen,0,on-throw,2851,1959,68.7,15.23
+33091,Gian van Veen,0,against-throw,2804,1228,43.8,14.82
+33091,Gian van Veen,0,on-throw,2864,1966,68.6,15.23
 40939,Gianluca Bartsch,0,against-throw,6,1,16.7,27
 40939,Gianluca Bartsch,0,on-throw,7,0,0,
 40296,Gianluca Esser,0,against-throw,50,21,42,20.81
@@ -20835,8 +20835,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 34991,Justin Hewitt,0,on-throw,255,144,56.5,19.91
 42972,Justin Hoffmann,0,against-throw,13,4,30.8,25.25
 42972,Justin Hoffmann,0,on-throw,13,3,23.1,23.33
-36303,Justin Hood,0,against-throw,1621,661,40.8,15.46
-36303,Justin Hood,0,on-throw,1649,1061,64.3,15.94
+36303,Justin Hood,0,against-throw,1629,662,40.6,15.46
+36303,Justin Hood,0,on-throw,1657,1063,64.2,15.94
 42917,Justin Jarvis Noerdtling,0,against-throw,56,17,30.4,23.24
 42917,Justin Jarvis Noerdtling,0,on-throw,54,24,44.4,23.63
 46056,Justin Lauderbach,0,against-throw,15,4,26.7,23.25
@@ -21819,8 +21819,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 45527,Luke Emmins,0,on-throw,27,9,33.3,24.33
 37333,Luke Hardy,0,against-throw,36,11,30.6,20.73
 37333,Luke Hardy,0,on-throw,34,12,35.3,19.83
-32102,Luke Humphries,0,against-throw,2644,1187,44.9,14.34
-32102,Luke Humphries,0,on-throw,2691,1917,71.2,14.94
+32102,Luke Humphries,0,against-throw,2652,1191,44.9,14.34
+32102,Luke Humphries,0,on-throw,2700,1925,71.3,14.94
 49425,Luke Hurley,0,against-throw,14,3,21.4,28.67
 49425,Luke Hurley,0,on-throw,13,5,38.5,19.8
 42275,Luke Jackman,0,against-throw,10,1,10,31
@@ -21911,8 +21911,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 42921,Malik Istvan,0,on-throw,49,30,61.2,21.13
 39283,Malte Duepont,0,against-throw,10,2,20,20
 39283,Malte Duepont,0,on-throw,11,4,36.4,23.5
-35633,Man Lok Leung,0,against-throw,41,12,29.3,14.33
-35633,Man Lok Leung,0,on-throw,42,27,64.3,16.15
+35633,Man Lok Leung,0,against-throw,53,15,28.3,14.33
+35633,Man Lok Leung,0,on-throw,55,33,60,15.97
 36104,Mandy Smith,0,against-throw,130,62,47.7,25.65
 36104,Mandy Smith,0,on-throw,129,69,53.5,24.1
 40044,Manfred Kobelt,0,against-throw,50,15,30,23.6
@@ -22519,8 +22519,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 41451,Max Arsenijevic,0,on-throw,164,95,57.9,20.04
 34077,Max Baulcomb,0,against-throw,158,25,15.8,19.04
 34077,Max Baulcomb,0,on-throw,154,63,40.9,20.43
-585,Max Hopp,0,against-throw,1599,673,42.1,16.05
-585,Max Hopp,0,on-throw,1601,1019,63.6,16.53
+585,Max Hopp,0,against-throw,1611,675,41.9,16.05
+585,Max Hopp,0,on-throw,1614,1029,63.8,16.54
 41478,Max Koenig,0,against-throw,61,24,39.3,21.13
 41478,Max Koenig,0,on-throw,57,27,47.4,22.11
 37127,Max Siller,0,against-throw,10,1,10,27
@@ -23111,8 +23111,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 43081,Niels Van Mechelen,0,on-throw,78,48,61.5,20.63
 45617,Niels Vanbergen,0,against-throw,14,6,42.9,19.83
 45617,Niels Vanbergen,0,on-throw,14,11,78.6,20.64
-33014,Niels Zonneveld,0,against-throw,2071,832,40.2,14.96
-33014,Niels Zonneveld,0,on-throw,2047,1365,66.7,15.61
+33014,Niels Zonneveld,0,against-throw,2082,836,40.2,14.95
+33014,Niels Zonneveld,0,on-throw,2056,1369,66.6,15.61
 44826,Niels de Meyts,0,against-throw,4,0,0,
 44826,Niels de Meyts,0,on-throw,4,2,50,22.5
 48109,Nigel Coudeville,0,against-throw,186,85,45.7,17.72
@@ -23133,8 +23133,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 45272,Niklas Zoellner,0,on-throw,60,32,53.3,19.28
 43850,Niko Quiel,0,against-throw,39,9,23.1,22
 43850,Niko Quiel,0,on-throw,35,9,25.7,20.89
-34874,Niko Springer,0,against-throw,1857,880,47.4,15.53
-34874,Niko Springer,0,on-throw,1881,1288,68.5,16.11
+34874,Niko Springer,0,against-throw,1867,881,47.2,15.52
+34874,Niko Springer,0,on-throw,1890,1292,68.4,16.1
 46801,Niko Tuta,0,against-throw,13,7,53.8,20.29
 46801,Niko Tuta,0,on-throw,14,7,50,21.71
 38043,Nils Muller,0,against-throw,29,12,41.4,22.58
@@ -23727,8 +23727,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 42147,Raymond Mulvey,0,on-throw,136,75,55.1,17.91
 31498,Raymond Smith,0,against-throw,55,15,27.3,14.4
 31498,Raymond Smith,0,on-throw,53,36,67.9,16.53
-317,Raymond van Barneveld,0,against-throw,1661,670,40.3,15.35
-317,Raymond van Barneveld,0,on-throw,1643,1050,63.9,15.83
+317,Raymond van Barneveld,0,against-throw,1671,672,40.2,15.35
+317,Raymond van Barneveld,0,on-throw,1653,1054,63.8,15.84
 45952,Rebecca Allen,0,against-throw,126,48,38.1,21.94
 45952,Rebecca Allen,0,on-throw,125,66,52.8,20.83
 39046,Rebecca Brouse,0,against-throw,196,79,40.3,22.99
@@ -23903,8 +23903,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 39575,Rino Ameel,0,on-throw,66,33,50,21.15
 44711,Ritchie Andrews,0,against-throw,2,0,0,
 44711,Ritchie Andrews,0,on-throw,3,1,33.3,30
-31028,Ritchie Edhouse,0,against-throw,1758,675,38.4,15.34
-31028,Ritchie Edhouse,0,on-throw,1767,1139,64.5,15.88
+31028,Ritchie Edhouse,0,against-throw,1767,676,38.3,15.34
+31028,Ritchie Edhouse,0,on-throw,1775,1143,64.4,15.87
 47335,Rob Channing,0,against-throw,162,68,42,17.69
 47335,Rob Channing,0,on-throw,162,92,56.8,18.17
 31041,Rob Cross,0,against-throw,2053,800,39,14.78
@@ -24103,8 +24103,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 31506,Ross Montgomery,0,on-throw,207,126,60.9,17.16
 34194,Ross Rimmer,0,against-throw,35,12,34.3,18.33
 34194,Ross Rimmer,0,on-throw,30,16,53.3,20.19
-754,Ross Smith,0,against-throw,2352,1042,44.3,14.58
-754,Ross Smith,0,on-throw,2353,1633,69.4,15.22
+754,Ross Smith,0,against-throw,2361,1047,44.3,14.57
+754,Ross Smith,0,on-throw,2364,1640,69.4,15.22
 44982,Rossi Haywood,0,against-throw,29,8,27.6,21
 44982,Rossi Haywood,0,on-throw,26,12,46.2,20.5
 40995,Roswitha Burkhard,0,against-throw,34,5,14.7,30.4
@@ -24769,8 +24769,8 @@ participant_id,name,season,throw_side,legs,legs_won,leg_win_pct,darts_per_leg_wo
 1484,Stephan Schaak,0,on-throw,98,46,46.9,19.67
 38263,Stephanie Potter,0,against-throw,27,16,59.3,23.81
 38263,Stephanie Potter,0,on-throw,24,14,58.3,23.57
-876,Stephen Bunting,0,against-throw,2571,1063,41.3,14.61
-876,Stephen Bunting,0,on-throw,2591,1791,69.1,15.18
+876,Stephen Bunting,0,against-throw,2581,1069,41.4,14.61
+876,Stephen Bunting,0,on-throw,2601,1799,69.2,15.18
 32040,Stephen Burton,0,against-throw,1561,596,38.2,15.5
 32040,Stephen Burton,0,on-throw,1587,965,60.8,16.32
 44189,Stephen Castle,0,against-throw,51,7,13.7,20.29

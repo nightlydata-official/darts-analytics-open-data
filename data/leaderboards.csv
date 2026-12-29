@@ -6,10 +6,10 @@ break_pct,2026,all,4,31025,Trina Gulliver,55.6,207
 break_pct,2026,all,5,35626,Aileen de Graaf,54.8,166
 break_pct,2026,all,6,39689,David Fidler,54.4,248
 break_pct,2026,all,6,192,Boris Krcmar,54.4,182
-break_pct,2026,all,8,46930,Maciej Luczak,54.3,127
 break_pct,2026,all,8,35156,Karolina Ratajska,54.3,175
-break_pct,2026,all,8,37010,Vicky Pruim,54.3,232
 break_pct,2026,all,8,47811,Lewis Cook,54.3,140
+break_pct,2026,all,8,46930,Maciej Luczak,54.3,127
+break_pct,2026,all,8,37010,Vicky Pruim,54.3,232
 break_pct,2026,all,12,36640,Beau Greaves,54.2,1090
 break_pct,2026,all,13,41158,Paul Krohne,54.1,148
 break_pct,2026,all,14,42633,Gemma Hayter,54,363
@@ -23,29 +23,30 @@ break_pct,2026,all,21,45139,Zac Prince,52.6,133
 break_pct,2026,all,22,2177,Lorraine Winstanley,52.4,105
 break_pct,2026,all,23,33107,Llew Bevan,52,125
 break_pct,2026,all,23,37074,Louise Pearson,52,102
-break_pct,2026,all,25,37028,Jo Locke,51.9,154
 break_pct,2026,all,25,42809,Ansh Sood,51.9,189
+break_pct,2026,all,25,37028,Jo Locke,51.9,154
 break_pct,2026,tv,1,22,James Wade,44,243
 break_pct,2026,tv,2,11902,Martin Schindler,43.8,153
 break_pct,2026,tv,3,11788,Gerwyn Price,43.1,554
 break_pct,2026,tv,4,32895,Kevin Doets,42.7,164
 break_pct,2026,tv,5,40676,Luke Littler,42.4,479
-break_pct,2026,tv,6,11821,Nathan Aspinall,42,174
-break_pct,2026,tv,7,32102,Luke Humphries,41.2,403
-break_pct,2026,tv,8,19,Michael van Gerwen,40.9,342
-break_pct,2026,tv,9,31356,Danny Noppert,40,110
-break_pct,2026,tv,10,754,Ross Smith,39.4,180
-break_pct,2026,tv,11,224,Krzysztof Ratajski,38.8,116
-break_pct,2026,tv,12,31041,Rob Cross,38.7,119
-break_pct,2026,tv,13,33014,Niels Zonneveld,37.7,106
-break_pct,2026,tv,14,876,Stephen Bunting,37.5,293
-break_pct,2026,tv,14,30859,Jonny Clayton,37.5,392
-break_pct,2026,tv,16,33091,Gian van Veen,37.4,412
-break_pct,2026,tv,17,36314,Damon Heta,35.6,101
-break_pct,2026,tv,18,30844,Jermaine Wattimena,33.3,111
-break_pct,2026,tv,19,32037,Ryan Searle,32.1,134
-break_pct,2026,tv,20,38552,Josh Rock,31.4,258
-break_pct,2026,tv,21,246,Dirk van Duijvenbode,31,116
+break_pct,2026,tv,6,4,Gary Anderson,42.3,104
+break_pct,2026,tv,7,11821,Nathan Aspinall,42,174
+break_pct,2026,tv,8,32102,Luke Humphries,41.4,411
+break_pct,2026,tv,9,19,Michael van Gerwen,40.9,342
+break_pct,2026,tv,10,754,Ross Smith,40.2,189
+break_pct,2026,tv,11,31356,Danny Noppert,40,110
+break_pct,2026,tv,12,224,Krzysztof Ratajski,38.8,116
+break_pct,2026,tv,13,31041,Rob Cross,38.7,119
+break_pct,2026,tv,14,876,Stephen Bunting,38.3,303
+break_pct,2026,tv,15,33014,Niels Zonneveld,37.6,117
+break_pct,2026,tv,16,30859,Jonny Clayton,37.5,392
+break_pct,2026,tv,17,33091,Gian van Veen,37.3,424
+break_pct,2026,tv,18,36314,Damon Heta,35.6,101
+break_pct,2026,tv,19,30844,Jermaine Wattimena,33.3,111
+break_pct,2026,tv,20,32037,Ryan Searle,32.1,134
+break_pct,2026,tv,21,38552,Josh Rock,31.4,258
+break_pct,2026,tv,22,246,Dirk van Duijvenbode,31,116
 break_pct,0,all,1,36640,Beau Greaves,58,2713
 break_pct,0,all,2,42650,Terry Clancy,56.6,122
 break_pct,0,all,3,35257,Mikuru Suzuki,56.1,367
@@ -57,8 +58,8 @@ break_pct,0,all,7,47811,Lewis Cook,54.3,140
 break_pct,0,all,9,2177,Lorraine Winstanley,53.9,610
 break_pct,0,all,10,37070,Robyn Byrne,53.7,654
 break_pct,0,all,11,35626,Aileen de Graaf,53.3,570
-break_pct,0,all,12,31025,Trina Gulliver,53.1,520
 break_pct,0,all,12,37036,Maria O'Brien,53.1,175
+break_pct,0,all,12,31025,Trina Gulliver,53.1,520
 break_pct,0,all,14,1096,Francois Schweyen,53,253
 break_pct,0,all,15,39296,Noa-Lynn van Leuven,52.9,1028
 break_pct,0,all,15,42633,Gemma Hayter,52.9,864
@@ -66,37 +67,36 @@ break_pct,0,all,17,37064,Rhian O'Sullivan,52.8,680
 break_pct,0,all,18,40679,Kirsi Viinikainen,52.7,649
 break_pct,0,all,19,43036,Francesco Basili,52.5,122
 break_pct,0,all,20,39689,David Fidler,52,544
-break_pct,0,all,21,42906,Paige Pauling,51.5,293
 break_pct,0,all,21,40694,Angela Kirkwood,51.5,579
+break_pct,0,all,21,42906,Paige Pauling,51.5,293
 break_pct,0,all,23,37498,Cedric Waegemans,51.2,164
 break_pct,0,all,24,48054,Kyle Gilding,51.1,135
 break_pct,0,all,25,191,Anastasia Dobromyslova,51,261
-break_pct,0,tv,1,40676,Luke Littler,44.4,1578
+break_pct,0,tv,1,40676,Luke Littler,44.7,1713
 break_pct,0,tv,2,36640,Beau Greaves,44,109
-break_pct,0,tv,3,32102,Luke Humphries,43.8,1371
+break_pct,0,tv,3,32102,Luke Humphries,43.7,1489
 break_pct,0,tv,4,11795,Rob Owen,43.3,120
 break_pct,0,tv,5,22,James Wade,42.9,567
 break_pct,0,tv,5,30829,Mike De Decker,42.9,280
-break_pct,0,tv,7,11788,Gerwyn Price,41.7,1209
-break_pct,0,tv,8,19,Michael van Gerwen,41.5,1030
-break_pct,0,tv,8,32895,Kevin Doets,41.5,340
-break_pct,0,tv,10,36303,Justin Hood,41.4,111
-break_pct,0,tv,11,146,Mensur Suljovic,41.2,131
-break_pct,0,tv,12,754,Ross Smith,39.3,394
-break_pct,0,tv,13,11821,Nathan Aspinall,39.2,737
-break_pct,0,tv,13,224,Krzysztof Ratajski,39.2,319
-break_pct,0,tv,15,33014,Niels Zonneveld,38.9,175
-break_pct,0,tv,16,876,Stephen Bunting,38.5,755
-break_pct,0,tv,17,34245,Dimitri Van den Bergh,38.1,286
-break_pct,0,tv,18,11843,Chris Dobey,38,437
-break_pct,0,tv,19,30859,Jonny Clayton,37.8,776
+break_pct,0,tv,7,32895,Kevin Doets,41.5,340
+break_pct,0,tv,8,11788,Gerwyn Price,41.3,1300
+break_pct,0,tv,9,19,Michael van Gerwen,41.2,1120
+break_pct,0,tv,9,146,Mensur Suljovic,41.2,131
+break_pct,0,tv,11,11821,Nathan Aspinall,39.7,833
+break_pct,0,tv,11,754,Ross Smith,39.7,403
+break_pct,0,tv,13,36303,Justin Hood,39.5,119
+break_pct,0,tv,14,224,Krzysztof Ratajski,39.2,319
+break_pct,0,tv,15,33014,Niels Zonneveld,38.7,186
+break_pct,0,tv,16,34245,Dimitri Van den Bergh,38.1,286
+break_pct,0,tv,16,11843,Chris Dobey,38.1,520
+break_pct,0,tv,18,876,Stephen Bunting,37.9,845
 break_pct,0,tv,19,31356,Danny Noppert,37.8,474
-break_pct,0,tv,21,33091,Gian van Veen,37.7,745
-break_pct,0,tv,22,36314,Damon Heta,37.3,408
-break_pct,0,tv,22,32037,Ryan Searle,37.3,332
-break_pct,0,tv,24,231,Andrew Gilding,37.1,240
-break_pct,0,tv,25,11902,Martin Schindler,36.9,347
-break_pct,0,tv,25,4,Gary Anderson,36.9,379
+break_pct,0,tv,19,30859,Jonny Clayton,37.8,776
+break_pct,0,tv,21,4,Gary Anderson,37.7,387
+break_pct,0,tv,22,33091,Gian van Veen,37.6,757
+break_pct,0,tv,23,36314,Damon Heta,37.3,408
+break_pct,0,tv,23,32037,Ryan Searle,37.3,332
+break_pct,0,tv,25,231,Andrew Gilding,37.1,251
 clutch_pct,2026,all,1,32956,Wessel Nijman,56,25
 clutch_pct,2026,all,2,36314,Damon Heta,50,20
 clutch_pct,2026,all,3,11788,Gerwyn Price,49,49
@@ -158,18 +158,18 @@ clutch_pct,0,tv,2,31501,Ryan Joyce,50,26
 clutch_pct,0,tv,2,38552,Josh Rock,50,28
 clutch_pct,0,tv,4,31356,Danny Noppert,49.1,53
 clutch_pct,0,tv,5,139,Peter Wright,48.1,27
-clutch_pct,0,tv,6,40676,Luke Littler,47.4,156
 clutch_pct,0,tv,6,32037,Ryan Searle,47.4,38
-clutch_pct,0,tv,8,11788,Gerwyn Price,46.3,82
-clutch_pct,0,tv,9,11821,Nathan Aspinall,45.5,66
-clutch_pct,0,tv,10,32102,Luke Humphries,44.4,133
-clutch_pct,0,tv,10,30859,Jonny Clayton,44.4,81
+clutch_pct,0,tv,7,11821,Nathan Aspinall,47.1,68
+clutch_pct,0,tv,8,40676,Luke Littler,47,166
+clutch_pct,0,tv,9,11788,Gerwyn Price,46,87
+clutch_pct,0,tv,10,32102,Luke Humphries,44.9,136
+clutch_pct,0,tv,11,30859,Jonny Clayton,44.4,81
 clutch_pct,0,tv,12,32895,Kevin Doets,43.5,23
 clutch_pct,0,tv,13,33091,Gian van Veen,41.5,65
-clutch_pct,0,tv,14,31041,Rob Cross,40.9,66
-clutch_pct,0,tv,15,876,Stephen Bunting,38.8,80
+clutch_pct,0,tv,14,876,Stephen Bunting,41.2,85
+clutch_pct,0,tv,15,31041,Rob Cross,40,70
+clutch_pct,0,tv,16,19,Michael van Gerwen,37.9,87
 clutch_pct,0,tv,16,11804,Luke Woodhouse,37.9,29
-clutch_pct,0,tv,17,19,Michael van Gerwen,37.6,85
 clutch_pct,0,tv,18,4,Gary Anderson,37.5,40
 clutch_pct,0,tv,19,36314,Damon Heta,34.8,46
 clutch_pct,0,tv,20,30844,Jermaine Wattimena,34.1,41
@@ -179,105 +179,105 @@ clutch_pct,0,tv,23,32956,Wessel Nijman,30.8,26
 clutch_pct,0,tv,24,34245,Dimitri Van den Bergh,30.6,36
 clutch_pct,0,tv,25,22,James Wade,29,31
 darts_per_leg_won,2026,all,1,40676,Luke Littler,14.36,729
-darts_per_leg_won,2026,all,2,32102,Luke Humphries,14.6,873
+darts_per_leg_won,2026,all,2,32102,Luke Humphries,14.6,885
 darts_per_leg_won,2026,all,3,11788,Gerwyn Price,14.69,897
 darts_per_leg_won,2026,all,4,11821,Nathan Aspinall,14.84,512
 darts_per_leg_won,2026,all,5,11843,Chris Dobey,14.87,880
+darts_per_leg_won,2026,all,6,4,Gary Anderson,14.88,400
 darts_per_leg_won,2026,all,6,32956,Wessel Nijman,14.88,1074
-darts_per_leg_won,2026,all,7,4,Gary Anderson,14.89,387
-darts_per_leg_won,2026,all,8,754,Ross Smith,14.95,843
+darts_per_leg_won,2026,all,8,754,Ross Smith,14.95,855
 darts_per_leg_won,2026,all,9,19,Michael van Gerwen,15.01,846
-darts_per_leg_won,2026,all,10,33091,Gian van Veen,15.05,883
-darts_per_leg_won,2026,all,11,246,Dirk van Duijvenbode,15.06,769
-darts_per_leg_won,2026,all,11,31041,Rob Cross,15.06,753
+darts_per_leg_won,2026,all,10,31041,Rob Cross,15.06,753
+darts_per_leg_won,2026,all,10,246,Dirk van Duijvenbode,15.06,769
+darts_per_leg_won,2026,all,10,33091,Gian van Veen,15.06,894
 darts_per_leg_won,2026,all,13,32895,Kevin Doets,15.11,1152
 darts_per_leg_won,2026,all,13,32037,Ryan Searle,15.11,561
 darts_per_leg_won,2026,all,15,11804,Luke Woodhouse,15.14,778
-darts_per_leg_won,2026,all,16,22,James Wade,15.15,695
 darts_per_leg_won,2026,all,16,38552,Josh Rock,15.15,579
+darts_per_leg_won,2026,all,16,22,James Wade,15.15,695
 darts_per_leg_won,2026,all,18,30859,Jonny Clayton,15.16,902
-darts_per_leg_won,2026,all,19,876,Stephen Bunting,15.19,768
-darts_per_leg_won,2026,all,20,33014,Niels Zonneveld,15.25,744
+darts_per_leg_won,2026,all,19,876,Stephen Bunting,15.18,782
+darts_per_leg_won,2026,all,20,33014,Niels Zonneveld,15.23,752
 darts_per_leg_won,2026,all,21,31356,Danny Noppert,15.27,777
 darts_per_leg_won,2026,all,22,156,Kim Huybrechts,15.28,774
 darts_per_leg_won,2026,all,23,11902,Martin Schindler,15.29,614
-darts_per_leg_won,2026,all,24,36303,Justin Hood,15.31,521
+darts_per_leg_won,2026,all,24,36303,Justin Hood,15.31,524
 darts_per_leg_won,2026,all,25,30844,Jermaine Wattimena,15.32,751
 darts_per_leg_won,2026,tv,1,40676,Luke Littler,14.25,560
 darts_per_leg_won,2026,tv,2,11821,Nathan Aspinall,14.57,185
-darts_per_leg_won,2026,tv,3,32102,Luke Humphries,14.59,459
+darts_per_leg_won,2026,tv,3,32102,Luke Humphries,14.59,471
 darts_per_leg_won,2026,tv,4,11843,Chris Dobey,14.7,80
 darts_per_leg_won,2026,tv,5,11788,Gerwyn Price,14.73,606
-darts_per_leg_won,2026,tv,6,19,Michael van Gerwen,14.9,359
-darts_per_leg_won,2026,tv,7,754,Ross Smith,14.91,200
+darts_per_leg_won,2026,tv,6,754,Ross Smith,14.87,212
+darts_per_leg_won,2026,tv,7,19,Michael van Gerwen,14.9,359
 darts_per_leg_won,2026,tv,8,11804,Luke Woodhouse,14.93,86
 darts_per_leg_won,2026,tv,8,2040,Cameron Menzies,14.93,61
 darts_per_leg_won,2026,tv,10,32627,Tom Sykes,14.94,72
 darts_per_leg_won,2026,tv,11,31041,Rob Cross,15,125
-darts_per_leg_won,2026,tv,12,32956,Wessel Nijman,15.02,95
-darts_per_leg_won,2026,tv,13,33091,Gian van Veen,15.05,431
-darts_per_leg_won,2026,tv,14,11902,Martin Schindler,15.07,178
-darts_per_leg_won,2026,tv,15,4,Gary Anderson,15.08,108
+darts_per_leg_won,2026,tv,12,4,Gary Anderson,15.01,121
+darts_per_leg_won,2026,tv,13,32956,Wessel Nijman,15.02,95
+darts_per_leg_won,2026,tv,14,33091,Gian van Veen,15.06,442
+darts_per_leg_won,2026,tv,15,11902,Martin Schindler,15.07,178
 darts_per_leg_won,2026,tv,16,246,Dirk van Duijvenbode,15.1,109
 darts_per_leg_won,2026,tv,17,81,Joe Cullen,15.14,50
 darts_per_leg_won,2026,tv,17,22,James Wade,15.14,271
 darts_per_leg_won,2026,tv,19,32895,Kevin Doets,15.18,182
 darts_per_leg_won,2026,tv,20,30859,Jonny Clayton,15.19,426
 darts_per_leg_won,2026,tv,21,32037,Ryan Searle,15.2,132
-darts_per_leg_won,2026,tv,22,38552,Josh Rock,15.23,239
-darts_per_leg_won,2026,tv,23,876,Stephen Bunting,15.24,296
-darts_per_leg_won,2026,tv,24,224,Krzysztof Ratajski,15.28,122
-darts_per_leg_won,2026,tv,25,33014,Niels Zonneveld,15.34,112
+darts_per_leg_won,2026,tv,22,876,Stephen Bunting,15.21,310
+darts_per_leg_won,2026,tv,23,33014,Niels Zonneveld,15.23,120
+darts_per_leg_won,2026,tv,23,38552,Josh Rock,15.23,239
+darts_per_leg_won,2026,tv,25,224,Krzysztof Ratajski,15.28,122
 darts_per_leg_won,0,all,1,40676,Luke Littler,14.41,3212
-darts_per_leg_won,0,all,2,32102,Luke Humphries,14.71,3104
-darts_per_leg_won,0,all,3,11788,Gerwyn Price,14.74,2780
-darts_per_leg_won,0,all,3,4,Gary Anderson,14.74,1730
+darts_per_leg_won,0,all,2,32102,Luke Humphries,14.71,3116
+darts_per_leg_won,0,all,3,4,Gary Anderson,14.73,1743
+darts_per_leg_won,0,all,4,11788,Gerwyn Price,14.74,2780
 darts_per_leg_won,0,all,5,19,Michael van Gerwen,14.91,2438
 darts_per_leg_won,0,all,6,11843,Chris Dobey,14.92,2683
 darts_per_leg_won,0,all,7,38552,Josh Rock,14.94,2163
-darts_per_leg_won,0,all,8,876,Stephen Bunting,14.97,2854
-darts_per_leg_won,0,all,8,754,Ross Smith,14.97,2675
+darts_per_leg_won,0,all,8,876,Stephen Bunting,14.96,2868
+darts_per_leg_won,0,all,9,754,Ross Smith,14.97,2687
 darts_per_leg_won,0,all,10,246,Dirk van Duijvenbode,15.01,2317
-darts_per_leg_won,0,all,11,31041,Rob Cross,15.06,2231
 darts_per_leg_won,0,all,11,11821,Nathan Aspinall,15.06,2055
-darts_per_leg_won,0,all,13,33091,Gian van Veen,15.07,3183
-darts_per_leg_won,0,all,14,32956,Wessel Nijman,15.09,3362
+darts_per_leg_won,0,all,11,31041,Rob Cross,15.06,2231
+darts_per_leg_won,0,all,13,33091,Gian van Veen,15.07,3194
 darts_per_leg_won,0,all,14,32037,Ryan Searle,15.09,2087
+darts_per_leg_won,0,all,14,32956,Wessel Nijman,15.09,3362
 darts_per_leg_won,0,all,16,31356,Danny Noppert,15.12,2600
 darts_per_leg_won,0,all,17,36314,Damon Heta,15.13,2435
 darts_per_leg_won,0,all,18,30859,Jonny Clayton,15.14,2630
 darts_per_leg_won,0,all,19,22,James Wade,15.25,2250
 darts_per_leg_won,0,all,20,30844,Jermaine Wattimena,15.28,2484
-darts_per_leg_won,0,all,21,11902,Martin Schindler,15.29,2066
 darts_per_leg_won,0,all,21,30829,Mike De Decker,15.29,2042
+darts_per_leg_won,0,all,21,11902,Martin Schindler,15.29,2066
 darts_per_leg_won,0,all,23,31162,Corey Cadby,15.3,88
 darts_per_leg_won,0,all,24,2040,Cameron Menzies,15.31,2234
 darts_per_leg_won,0,all,25,224,Krzysztof Ratajski,15.33,2158
-darts_per_leg_won,0,tv,1,40676,Luke Littler,14.26,1898
-darts_per_leg_won,0,tv,2,32102,Luke Humphries,14.71,1599
-darts_per_leg_won,0,tv,3,11788,Gerwyn Price,14.78,1316
-darts_per_leg_won,0,tv,4,33091,Gian van Veen,14.81,783
-darts_per_leg_won,0,tv,5,19,Michael van Gerwen,14.84,1092
-darts_per_leg_won,0,tv,6,4,Gary Anderson,14.87,399
-darts_per_leg_won,0,tv,7,754,Ross Smith,14.89,417
+darts_per_leg_won,0,tv,1,40676,Luke Littler,14.25,2059
+darts_per_leg_won,0,tv,2,32102,Luke Humphries,14.7,1720
+darts_per_leg_won,0,tv,3,11788,Gerwyn Price,14.79,1406
+darts_per_leg_won,0,tv,4,33091,Gian van Veen,14.82,794
+darts_per_leg_won,0,tv,5,4,Gary Anderson,14.86,412
+darts_per_leg_won,0,tv,6,754,Ross Smith,14.87,429
+darts_per_leg_won,0,tv,6,19,Michael van Gerwen,14.87,1176
 darts_per_leg_won,0,tv,8,32956,Wessel Nijman,14.92,219
 darts_per_leg_won,0,tv,9,11902,Martin Schindler,15.01,352
 darts_per_leg_won,0,tv,10,38552,Josh Rock,15.03,562
-darts_per_leg_won,0,tv,11,153,William O'Connor,15.06,121
-darts_per_leg_won,0,tv,12,32079,Callan Rydz,15.07,146
-darts_per_leg_won,0,tv,13,876,Stephen Bunting,15.08,788
-darts_per_leg_won,0,tv,14,32627,Tom Sykes,15.11,88
-darts_per_leg_won,0,tv,15,22,James Wade,15.12,610
-darts_per_leg_won,0,tv,15,31041,Rob Cross,15.12,722
-darts_per_leg_won,0,tv,17,11821,Nathan Aspinall,15.13,765
-darts_per_leg_won,0,tv,18,32037,Ryan Searle,15.15,339
-darts_per_leg_won,0,tv,18,31356,Danny Noppert,15.15,494
-darts_per_leg_won,0,tv,20,36712,Scott Williams,15.17,131
-darts_per_leg_won,0,tv,21,36314,Damon Heta,15.19,407
-darts_per_leg_won,0,tv,22,104,Michael Smith,15.21,518
-darts_per_leg_won,0,tv,22,224,Krzysztof Ratajski,15.21,332
-darts_per_leg_won,0,tv,22,11843,Chris Dobey,15.21,442
-darts_per_leg_won,0,tv,22,33014,Niels Zonneveld,15.21,181
+darts_per_leg_won,0,tv,11,31041,Rob Cross,15.04,792
+darts_per_leg_won,0,tv,12,876,Stephen Bunting,15.05,867
+darts_per_leg_won,0,tv,13,153,William O'Connor,15.06,121
+darts_per_leg_won,0,tv,14,32079,Callan Rydz,15.07,146
+darts_per_leg_won,0,tv,15,11821,Nathan Aspinall,15.09,872
+darts_per_leg_won,0,tv,16,32627,Tom Sykes,15.11,88
+darts_per_leg_won,0,tv,17,11843,Chris Dobey,15.12,520
+darts_per_leg_won,0,tv,17,22,James Wade,15.12,610
+darts_per_leg_won,0,tv,19,33014,Niels Zonneveld,15.14,189
+darts_per_leg_won,0,tv,20,31356,Danny Noppert,15.15,494
+darts_per_leg_won,0,tv,20,32037,Ryan Searle,15.15,339
+darts_per_leg_won,0,tv,22,36712,Scott Williams,15.17,131
+darts_per_leg_won,0,tv,23,36314,Damon Heta,15.19,407
+darts_per_leg_won,0,tv,24,224,Krzysztof Ratajski,15.21,332
+darts_per_leg_won,0,tv,24,104,Michael Smith,15.21,518
 dbl_pct,2026,all,1,32956,Wessel Nijman,42.81,1322
 dbl_pct,2026,all,2,11788,Gerwyn Price,42.29,1724
 dbl_pct,2026,all,3,36287,Sebastian Bialecki,41.79,481
@@ -360,62 +360,62 @@ dbl_pct,0,tv,4,33091,Gian van Veen,43,1644
 dbl_pct,0,tv,5,33669,Haupai Puha,42.86,105
 dbl_pct,0,tv,6,162,Mickey Mansell,41.79,268
 dbl_pct,0,tv,7,36640,Beau Greaves,41.59,214
-dbl_pct,0,tv,8,36314,Damon Heta,41.32,922
-dbl_pct,0,tv,9,40676,Luke Littler,41.18,4548
+dbl_pct,0,tv,8,40676,Luke Littler,41.38,4913
+dbl_pct,0,tv,9,36314,Damon Heta,41.32,922
 dbl_pct,0,tv,10,32079,Callan Rydz,41.14,299
 dbl_pct,0,tv,11,11858,Rodriguez/Suljovic (AUT),40.98,122
 dbl_pct,0,tv,12,32037,Ryan Searle,40.75,719
-dbl_pct,0,tv,13,32102,Luke Humphries,40.63,3840
-dbl_pct,0,tv,14,36303,Justin Hood,40.45,220
+dbl_pct,0,tv,13,36303,Justin Hood,40.45,220
+dbl_pct,0,tv,14,32102,Luke Humphries,40.4,4131
 dbl_pct,0,tv,15,22,James Wade,40.39,1399
 dbl_pct,0,tv,16,30859,Jonny Clayton,40.37,1967
 dbl_pct,0,tv,17,31034,Ryan Meikle,40.28,144
-dbl_pct,0,tv,18,11788,Gerwyn Price,39.86,3141
-dbl_pct,0,tv,19,32094,Madars Razma,39.66,232
-dbl_pct,0,tv,20,31356,Danny Noppert,39.6,1144
+dbl_pct,0,tv,18,32094,Madars Razma,39.66,232
+dbl_pct,0,tv,19,31356,Danny Noppert,39.6,1144
+dbl_pct,0,tv,19,11788,Gerwyn Price,39.6,3389
 dbl_pct,0,tv,21,32956,Wessel Nijman,39.46,484
 dbl_pct,0,tv,22,36712,Scott Williams,39.42,241
 dbl_pct,0,tv,23,33948,Andreas Harrysson,39.13,138
 dbl_pct,0,tv,24,32068,Martin Lukeman,39.1,312
-dbl_pct,0,tv,25,139,Peter Wright,38.88,854
+dbl_pct,0,tv,25,31041,Rob Cross,38.89,1931
 deciding_win_pct,2026,all,1,39129,Joanne Oldershaw,87.5,16
 deciding_win_pct,2026,all,2,49046,Kaya Baysal,82.4,17
 deciding_win_pct,2026,all,3,32461,Daniel Ayres,73.9,23
 deciding_win_pct,2026,all,4,40652,Jack Gillett,72.2,18
 deciding_win_pct,2026,all,5,35892,Jamai van den Herik,70.6,34
 deciding_win_pct,2026,all,5,38067,Ieuan Halsall,70.6,17
-deciding_win_pct,2026,all,7,391,Gilbert van der Meijden,70,20
 deciding_win_pct,2026,all,7,41858,Robbie Martin,70,20
+deciding_win_pct,2026,all,7,391,Gilbert van der Meijden,70,20
 deciding_win_pct,2026,all,9,38346,Patrik Williams,69.6,23
 deciding_win_pct,2026,all,10,35259,Angelo Balsamo,69.2,26
 deciding_win_pct,2026,all,11,39106,Sean McKeon,68.8,16
-deciding_win_pct,2026,all,11,38099,Connor Hopkins,68.8,16
 deciding_win_pct,2026,all,11,41314,Jade Gofford,68.8,16
+deciding_win_pct,2026,all,11,38099,Connor Hopkins,68.8,16
 deciding_win_pct,2026,all,14,47162,Adam Leek,67.7,31
-deciding_win_pct,2026,all,15,47320,Archie Self,67.3,52
-deciding_win_pct,2026,all,16,41098,JJ Wright,66.7,30
-deciding_win_pct,2026,all,16,36998,Tavis Dudeney,66.7,15
-deciding_win_pct,2026,all,18,32094,Madars Razma,65.8,38
-deciding_win_pct,2026,all,19,31014,Harry Ward,65.6,32
-deciding_win_pct,2026,all,20,33672,Ricardo Pietreczko,65.4,26
-deciding_win_pct,2026,all,21,38498,Tommy Morris,65,40
-deciding_win_pct,2026,all,22,40322,Jenson Walker,64.9,37
-deciding_win_pct,2026,all,23,36675,Nandor Major,64.7,17
-deciding_win_pct,2026,all,23,42772,Finn Behrens,64.7,34
-deciding_win_pct,2026,all,23,32526,Niall Culleton,64.7,17
-deciding_win_pct,2026,all,23,42904,Yorick Hofkens,64.7,34
-deciding_win_pct,2026,all,23,38993,Xanti Van den Bergh,64.7,17
-deciding_win_pct,2026,all,23,142,Dave Chisnall,64.7,34
-deciding_win_pct,2026,all,23,43881,Joseph Brady,64.7,17
+deciding_win_pct,2026,all,15,142,Dave Chisnall,66.7,36
+deciding_win_pct,2026,all,15,41098,JJ Wright,66.7,30
+deciding_win_pct,2026,all,15,36998,Tavis Dudeney,66.7,15
+deciding_win_pct,2026,all,18,47320,Archie Self,66,53
+deciding_win_pct,2026,all,19,32094,Madars Razma,65.8,38
+deciding_win_pct,2026,all,20,31014,Harry Ward,65.6,32
+deciding_win_pct,2026,all,21,33672,Ricardo Pietreczko,65.4,26
+deciding_win_pct,2026,all,22,38498,Tommy Morris,65,40
+deciding_win_pct,2026,all,23,40322,Jenson Walker,64.9,37
+deciding_win_pct,2026,all,24,38993,Xanti Van den Bergh,64.7,17
+deciding_win_pct,2026,all,24,36675,Nandor Major,64.7,17
+deciding_win_pct,2026,all,24,42772,Finn Behrens,64.7,34
+deciding_win_pct,2026,all,24,42904,Yorick Hofkens,64.7,34
+deciding_win_pct,2026,all,24,32526,Niall Culleton,64.7,17
+deciding_win_pct,2026,all,24,43881,Joseph Brady,64.7,17
 deciding_win_pct,2026,tv,1,40676,Luke Littler,68.3,41
-deciding_win_pct,2026,tv,2,32102,Luke Humphries,58.3,48
+deciding_win_pct,2026,tv,2,32102,Luke Humphries,59.2,49
 deciding_win_pct,2026,tv,3,11788,Gerwyn Price,57.9,38
 deciding_win_pct,2026,tv,4,33091,Gian van Veen,54.5,22
-deciding_win_pct,2026,tv,5,19,Michael van Gerwen,52.6,19
-deciding_win_pct,2026,tv,6,30859,Jonny Clayton,52,25
-deciding_win_pct,2026,tv,7,22,James Wade,46.7,15
-deciding_win_pct,2026,tv,7,754,Ross Smith,46.7,15
-deciding_win_pct,2026,tv,9,876,Stephen Bunting,44.4,18
+deciding_win_pct,2026,tv,5,754,Ross Smith,52.9,17
+deciding_win_pct,2026,tv,6,19,Michael van Gerwen,52.6,19
+deciding_win_pct,2026,tv,7,30859,Jonny Clayton,52,25
+deciding_win_pct,2026,tv,8,22,James Wade,46.7,15
+deciding_win_pct,2026,tv,9,876,Stephen Bunting,45,20
 deciding_win_pct,0,all,1,49046,Kaya Baysal,82.4,17
 deciding_win_pct,0,all,2,32563,Nico Kurz,81.3,16
 deciding_win_pct,0,all,3,35919,Jimmy Bristow,78.6,28
@@ -433,43 +433,42 @@ deciding_win_pct,0,all,14,43264,Jack Peet,68.2,22
 deciding_win_pct,0,all,15,33849,Roman Benecky,67.9,28
 deciding_win_pct,0,all,15,38984,Sascha Stuhlemmer,67.9,28
 deciding_win_pct,0,all,17,47162,Adam Leek,67.7,31
-deciding_win_pct,0,all,18,47320,Archie Self,67.3,52
 deciding_win_pct,0,all,18,32933,Keelan Kay,67.3,55
-deciding_win_pct,0,all,20,33558,Joe Hunt,66.7,78
-deciding_win_pct,0,all,20,35257,Mikuru Suzuki,66.7,27
-deciding_win_pct,0,all,20,41307,Mitja Gustorf,66.7,15
-deciding_win_pct,0,all,20,44106,Mason Teese,66.7,15
-deciding_win_pct,0,all,20,39910,Jonathan Kavanagh,66.7,21
-deciding_win_pct,0,all,20,41858,Robbie Martin,66.7,24
-deciding_win_pct,0,all,20,33107,Llew Bevan,66.7,27
-deciding_win_pct,0,all,20,34178,Scott Baker,66.7,24
-deciding_win_pct,0,all,20,38219,Adam Dee,66.7,15
-deciding_win_pct,0,all,20,36729,Kyle Macleod,66.7,15
+deciding_win_pct,0,all,19,38219,Adam Dee,66.7,15
+deciding_win_pct,0,all,19,35257,Mikuru Suzuki,66.7,27
+deciding_win_pct,0,all,19,34178,Scott Baker,66.7,24
+deciding_win_pct,0,all,19,44106,Mason Teese,66.7,15
+deciding_win_pct,0,all,19,41307,Mitja Gustorf,66.7,15
+deciding_win_pct,0,all,19,41858,Robbie Martin,66.7,24
+deciding_win_pct,0,all,19,33558,Joe Hunt,66.7,78
+deciding_win_pct,0,all,19,33107,Llew Bevan,66.7,27
+deciding_win_pct,0,all,19,39910,Jonathan Kavanagh,66.7,21
+deciding_win_pct,0,all,19,36729,Kyle Macleod,66.7,15
 deciding_win_pct,0,tv,1,11902,Martin Schindler,72.7,22
 deciding_win_pct,0,tv,2,32094,Madars Razma,70.6,17
-deciding_win_pct,0,tv,3,40676,Luke Littler,69.4,111
+deciding_win_pct,0,tv,3,40676,Luke Littler,68.1,119
 deciding_win_pct,0,tv,4,11795,Rob Owen,66.7,15
 deciding_win_pct,0,tv,5,33091,Gian van Veen,63.8,47
 deciding_win_pct,0,tv,6,271,Ricky Evans,63.6,22
 deciding_win_pct,0,tv,7,11804,Luke Woodhouse,62.5,24
 deciding_win_pct,0,tv,8,33672,Ricardo Pietreczko,61.1,18
-deciding_win_pct,0,tv,9,11821,Nathan Aspinall,60.8,51
+deciding_win_pct,0,tv,9,11821,Nathan Aspinall,60,55
 deciding_win_pct,0,tv,10,30859,Jonny Clayton,59.7,62
 deciding_win_pct,0,tv,11,104,Michael Smith,59.3,27
 deciding_win_pct,0,tv,12,30844,Jermaine Wattimena,58.1,31
-deciding_win_pct,0,tv,13,19,Michael van Gerwen,56.5,62
-deciding_win_pct,0,tv,14,876,Stephen Bunting,56.1,57
-deciding_win_pct,0,tv,15,31501,Ryan Joyce,55.6,27
-deciding_win_pct,0,tv,16,231,Andrew Gilding,52.9,17
-deciding_win_pct,0,tv,17,32037,Ryan Searle,52.8,36
-deciding_win_pct,0,tv,18,11788,Gerwyn Price,52.7,74
-deciding_win_pct,0,tv,18,31041,Rob Cross,52.7,55
-deciding_win_pct,0,tv,20,32102,Luke Humphries,52.5,118
-deciding_win_pct,0,tv,21,30829,Mike De Decker,52,25
-deciding_win_pct,0,tv,22,38552,Josh Rock,51.7,29
-deciding_win_pct,0,tv,23,32895,Kevin Doets,50,28
+deciding_win_pct,0,tv,13,876,Stephen Bunting,57.8,64
+deciding_win_pct,0,tv,14,231,Andrew Gilding,55.6,18
+deciding_win_pct,0,tv,14,31501,Ryan Joyce,55.6,27
+deciding_win_pct,0,tv,16,19,Michael van Gerwen,55.4,65
+deciding_win_pct,0,tv,17,32102,Luke Humphries,53.3,122
+deciding_win_pct,0,tv,18,32037,Ryan Searle,52.8,36
+deciding_win_pct,0,tv,19,30829,Mike De Decker,52,25
+deciding_win_pct,0,tv,20,11788,Gerwyn Price,51.9,79
+deciding_win_pct,0,tv,21,38552,Josh Rock,51.7,29
+deciding_win_pct,0,tv,22,31041,Rob Cross,50.8,59
 deciding_win_pct,0,tv,23,31356,Danny Noppert,50,52
 deciding_win_pct,0,tv,23,2554,Daryl Gurney,50,16
+deciding_win_pct,0,tv,23,32895,Kevin Doets,50,28
 hold_pct,2026,all,1,49046,Kaya Baysal,78.5,205
 hold_pct,2026,all,2,38065,Cole Davey,76.3,215
 hold_pct,2026,all,3,45904,Jack Drayton,75.8,380
@@ -487,34 +486,35 @@ hold_pct,2026,all,14,48889,Arthur Allston,73,100
 hold_pct,2026,all,15,34958,Daniel Klose,72.9,621
 hold_pct,2026,all,16,40873,Charlie Stocks,72.8,213
 hold_pct,2026,all,17,36287,Sebastian Bialecki,72.7,974
-hold_pct,2026,all,17,47320,Archie Self,72.7,695
-hold_pct,2026,all,19,195,Krzysztof Kciuk,72.5,138
+hold_pct,2026,all,18,47320,Archie Self,72.5,706
+hold_pct,2026,all,18,195,Krzysztof Kciuk,72.5,138
 hold_pct,2026,all,20,31491,Lisa Ashton,72.3,343
 hold_pct,2026,all,21,33107,Llew Bevan,72,125
 hold_pct,2026,all,22,40703,Jan Schmidt,71.8,234
 hold_pct,2026,all,23,32956,Wessel Nijman,71.7,897
 hold_pct,2026,all,24,47811,Lewis Cook,71.6,141
 hold_pct,2026,all,24,38099,Connor Hopkins,71.6,232
+hold_pct,2026,tv,1,4,Gary Anderson,73.3,105
 hold_pct,2026,tv,1,40676,Luke Littler,73.3,487
-hold_pct,2026,tv,2,754,Ross Smith,70.9,182
-hold_pct,2026,tv,3,31041,Rob Cross,69.9,113
-hold_pct,2026,tv,4,32102,Luke Humphries,69.8,420
-hold_pct,2026,tv,5,30859,Jonny Clayton,69.2,403
-hold_pct,2026,tv,6,11902,Martin Schindler,68.1,163
-hold_pct,2026,tv,6,224,Krzysztof Ratajski,68.1,113
-hold_pct,2026,tv,8,32895,Kevin Doets,67.9,165
-hold_pct,2026,tv,9,11788,Gerwyn Price,66.8,549
-hold_pct,2026,tv,10,33091,Gian van Veen,66.6,416
+hold_pct,2026,tv,3,754,Ross Smith,70.5,193
+hold_pct,2026,tv,4,32102,Luke Humphries,70.2,429
+hold_pct,2026,tv,5,31041,Rob Cross,69.9,113
+hold_pct,2026,tv,6,30859,Jonny Clayton,69.2,403
+hold_pct,2026,tv,7,11902,Martin Schindler,68.1,163
+hold_pct,2026,tv,7,224,Krzysztof Ratajski,68.1,113
+hold_pct,2026,tv,9,32895,Kevin Doets,67.9,165
+hold_pct,2026,tv,10,11788,Gerwyn Price,66.8,549
 hold_pct,2026,tv,11,32037,Ryan Searle,66.4,134
-hold_pct,2026,tv,12,33014,Niels Zonneveld,66.1,109
+hold_pct,2026,tv,12,33091,Gian van Veen,66.2,429
 hold_pct,2026,tv,13,22,James Wade,65.6,250
 hold_pct,2026,tv,14,19,Michael van Gerwen,65.2,336
-hold_pct,2026,tv,15,11821,Nathan Aspinall,64.7,173
-hold_pct,2026,tv,16,876,Stephen Bunting,64.6,288
-hold_pct,2026,tv,17,31356,Danny Noppert,63.8,116
-hold_pct,2026,tv,18,38552,Josh Rock,62.2,254
-hold_pct,2026,tv,19,246,Dirk van Duijvenbode,61.9,118
-hold_pct,2026,tv,20,30844,Jermaine Wattimena,60.5,114
+hold_pct,2026,tv,15,876,Stephen Bunting,65.1,298
+hold_pct,2026,tv,16,11821,Nathan Aspinall,64.7,173
+hold_pct,2026,tv,17,33014,Niels Zonneveld,64.4,118
+hold_pct,2026,tv,18,31356,Danny Noppert,63.8,116
+hold_pct,2026,tv,19,38552,Josh Rock,62.2,254
+hold_pct,2026,tv,20,246,Dirk van Duijvenbode,61.9,118
+hold_pct,2026,tv,21,30844,Jermaine Wattimena,60.5,114
 hold_pct,0,all,1,49046,Kaya Baysal,78.5,205
 hold_pct,0,all,2,36640,Beau Greaves,77.9,2792
 hold_pct,0,all,3,45904,Jack Drayton,75.9,489
@@ -523,77 +523,77 @@ hold_pct,0,all,5,42633,Gemma Hayter,74.2,886
 hold_pct,0,all,6,40676,Luke Littler,73.1,2713
 hold_pct,0,all,7,48889,Arthur Allston,73,100
 hold_pct,0,all,8,31493,Fallon Sherrock,72.8,1528
-hold_pct,0,all,9,47320,Archie Self,72.7,695
-hold_pct,0,all,10,31491,Lisa Ashton,72.4,1050
+hold_pct,0,all,9,47320,Archie Self,72.5,706
 hold_pct,0,all,10,38682,Sybren Gijbels,72.4,105
+hold_pct,0,all,10,31491,Lisa Ashton,72.4,1050
 hold_pct,0,all,12,40873,Charlie Stocks,72.3,437
 hold_pct,0,all,13,41962,Vladimir Kovalev,72.1,104
 hold_pct,0,all,14,32956,Wessel Nijman,71.9,2818
-hold_pct,0,all,15,47811,Lewis Cook,71.6,141
 hold_pct,0,all,15,36287,Sebastian Bialecki,71.6,2759
+hold_pct,0,all,15,47811,Lewis Cook,71.6,141
 hold_pct,0,all,17,33908,Derek Coulson,71.5,691
-hold_pct,0,all,18,32091,Justin Smith,71.4,185
 hold_pct,0,all,18,33698,Sam Cankett,71.4,119
-hold_pct,0,all,20,32102,Luke Humphries,71.2,2691
+hold_pct,0,all,18,32091,Justin Smith,71.4,185
+hold_pct,0,all,20,32102,Luke Humphries,71.3,2700
 hold_pct,0,all,21,32563,Nico Kurz,70.9,261
 hold_pct,0,all,21,38279,Charlie Manby,70.9,1876
-hold_pct,0,all,23,11837,Simon Stevenson,70.7,215
 hold_pct,0,all,23,35626,Aileen de Graaf,70.7,594
+hold_pct,0,all,23,11837,Simon Stevenson,70.7,215
 hold_pct,0,all,25,230,Jamie Atkins,70.6,737
-hold_pct,0,tv,1,40676,Luke Littler,74.2,1614
-hold_pct,0,tv,2,32102,Luke Humphries,71.6,1395
-hold_pct,0,tv,3,4,Gary Anderson,68.9,376
+hold_pct,0,tv,1,40676,Luke Littler,73.9,1752
+hold_pct,0,tv,2,32102,Luke Humphries,70.8,1511
+hold_pct,0,tv,3,4,Gary Anderson,69.3,384
 hold_pct,0,tv,4,32079,Callan Rydz,68.1,138
-hold_pct,0,tv,5,31041,Rob Cross,68,700
-hold_pct,0,tv,6,33091,Gian van Veen,67.1,748
-hold_pct,0,tv,7,754,Ross Smith,67,391
-hold_pct,0,tv,8,11788,Gerwyn Price,66.8,1215
+hold_pct,0,tv,5,31041,Rob Cross,67.1,777
+hold_pct,0,tv,6,754,Ross Smith,66.9,402
+hold_pct,0,tv,6,33091,Gian van Veen,66.9,761
+hold_pct,0,tv,8,11788,Gerwyn Price,66.7,1302
 hold_pct,0,tv,9,30859,Jonny Clayton,66.4,795
 hold_pct,0,tv,10,36640,Beau Greaves,66.1,109
-hold_pct,0,tv,11,31356,Danny Noppert,65.8,479
-hold_pct,0,tv,12,224,Krzysztof Ratajski,65.7,315
-hold_pct,0,tv,12,32895,Kevin Doets,65.7,338
-hold_pct,0,tv,14,876,Stephen Bunting,65.6,758
-hold_pct,0,tv,15,19,Michael van Gerwen,65.5,1016
-hold_pct,0,tv,16,104,Michael Smith,65.3,516
-hold_pct,0,tv,17,36373,James Hurrell,65.2,115
-hold_pct,0,tv,17,38279,Charlie Manby,65.2,112
-hold_pct,0,tv,19,36712,Scott Williams,64.9,131
-hold_pct,0,tv,19,11821,Nathan Aspinall,64.9,734
-hold_pct,0,tv,21,33672,Ricardo Pietreczko,64.8,193
-hold_pct,0,tv,22,271,Ricky Evans,64.6,195
-hold_pct,0,tv,23,32037,Ryan Searle,64.2,335
-hold_pct,0,tv,23,33014,Niels Zonneveld,64.2,176
-hold_pct,0,tv,23,33144,Keane Barry,64.2,123
+hold_pct,0,tv,10,37349,Alan Soutar,66.1,115
+hold_pct,0,tv,12,31356,Danny Noppert,65.8,479
+hold_pct,0,tv,13,32895,Kevin Doets,65.7,338
+hold_pct,0,tv,13,224,Krzysztof Ratajski,65.7,315
+hold_pct,0,tv,15,104,Michael Smith,65.3,516
+hold_pct,0,tv,16,38279,Charlie Manby,65.2,112
+hold_pct,0,tv,16,36373,James Hurrell,65.2,115
+hold_pct,0,tv,18,36712,Scott Williams,64.9,131
+hold_pct,0,tv,19,19,Michael van Gerwen,64.8,1104
+hold_pct,0,tv,19,33672,Ricardo Pietreczko,64.8,193
+hold_pct,0,tv,21,876,Stephen Bunting,64.6,847
+hold_pct,0,tv,21,271,Ricky Evans,64.6,195
+hold_pct,0,tv,21,11821,Nathan Aspinall,64.6,838
+hold_pct,0,tv,24,33144,Keane Barry,64.2,123
+hold_pct,0,tv,24,32037,Ryan Searle,64.2,335
 legs_15_pct_of_won,2026,all,1,40676,Luke Littler,75.3,729
 legs_15_pct_of_won,2026,all,2,11788,Gerwyn Price,70.5,897
-legs_15_pct_of_won,2026,all,3,32102,Luke Humphries,70.1,873
+legs_15_pct_of_won,2026,all,3,32102,Luke Humphries,70.1,885
 legs_15_pct_of_won,2026,all,4,11821,Nathan Aspinall,67.4,512
 legs_15_pct_of_won,2026,all,5,32956,Wessel Nijman,67.1,1074
 legs_15_pct_of_won,2026,all,6,11843,Chris Dobey,65.5,880
-legs_15_pct_of_won,2026,all,7,754,Ross Smith,65.1,843
+legs_15_pct_of_won,2026,all,7,754,Ross Smith,65.4,855
 legs_15_pct_of_won,2026,all,8,19,Michael van Gerwen,64.2,846
-legs_15_pct_of_won,2026,all,9,11804,Luke Woodhouse,63.8,778
-legs_15_pct_of_won,2026,all,10,4,Gary Anderson,63.6,387
+legs_15_pct_of_won,2026,all,9,4,Gary Anderson,64,400
+legs_15_pct_of_won,2026,all,10,11804,Luke Woodhouse,63.8,778
 legs_15_pct_of_won,2026,all,11,31041,Rob Cross,63.3,753
 legs_15_pct_of_won,2026,all,12,22,James Wade,63,695
-legs_15_pct_of_won,2026,all,13,33091,Gian van Veen,62.4,883
+legs_15_pct_of_won,2026,all,13,33091,Gian van Veen,62.4,894
 legs_15_pct_of_won,2026,all,13,246,Dirk van Duijvenbode,62.4,769
 legs_15_pct_of_won,2026,all,15,32895,Kevin Doets,62.2,1152
-legs_15_pct_of_won,2026,all,16,37349,Alan Soutar,61.7,519
-legs_15_pct_of_won,2026,all,16,38552,Josh Rock,61.7,579
-legs_15_pct_of_won,2026,all,18,876,Stephen Bunting,61.6,768
+legs_15_pct_of_won,2026,all,16,37349,Alan Soutar,61.9,533
+legs_15_pct_of_won,2026,all,17,876,Stephen Bunting,61.8,782
+legs_15_pct_of_won,2026,all,18,38552,Josh Rock,61.7,579
 legs_15_pct_of_won,2026,all,19,32037,Ryan Searle,61.5,561
 legs_15_pct_of_won,2026,all,20,30859,Jonny Clayton,61.1,902
 legs_15_pct_of_won,2026,all,21,224,Krzysztof Ratajski,59.9,764
 legs_15_pct_of_won,2026,all,22,31356,Danny Noppert,59.8,777
 legs_15_pct_of_won,2026,all,22,32081,Connor Scutt,59.8,584
 legs_15_pct_of_won,2026,all,24,30844,Jermaine Wattimena,59.7,751
-legs_15_pct_of_won,2026,all,25,32079,Callan Rydz,59.5,531
 legs_15_pct_of_won,2026,all,25,36314,Damon Heta,59.5,659
+legs_15_pct_of_won,2026,all,25,32079,Callan Rydz,59.5,531
 legs_15_pct_of_won,2026,tv,1,40676,Luke Littler,75.9,560
 legs_15_pct_of_won,2026,tv,2,11821,Nathan Aspinall,73.5,185
-legs_15_pct_of_won,2026,tv,3,32102,Luke Humphries,71.2,459
+legs_15_pct_of_won,2026,tv,3,32102,Luke Humphries,71.1,471
 legs_15_pct_of_won,2026,tv,4,11788,Gerwyn Price,70.3,606
 legs_15_pct_of_won,2026,tv,5,32627,Tom Sykes,69.4,72
 legs_15_pct_of_won,2026,tv,6,11804,Luke Woodhouse,67.4,86
@@ -601,38 +601,37 @@ legs_15_pct_of_won,2026,tv,7,2040,Cameron Menzies,65.6,61
 legs_15_pct_of_won,2026,tv,8,32956,Wessel Nijman,65.3,95
 legs_15_pct_of_won,2026,tv,9,11843,Chris Dobey,65,80
 legs_15_pct_of_won,2026,tv,10,19,Michael van Gerwen,64.9,359
-legs_15_pct_of_won,2026,tv,11,246,Dirk van Duijvenbode,64.2,109
-legs_15_pct_of_won,2026,tv,12,81,Joe Cullen,64,50
-legs_15_pct_of_won,2026,tv,13,754,Ross Smith,63.5,200
-legs_15_pct_of_won,2026,tv,13,11902,Martin Schindler,63.5,178
+legs_15_pct_of_won,2026,tv,11,754,Ross Smith,64.6,212
+legs_15_pct_of_won,2026,tv,12,246,Dirk van Duijvenbode,64.2,109
+legs_15_pct_of_won,2026,tv,13,81,Joe Cullen,64,50
+legs_15_pct_of_won,2026,tv,14,11902,Martin Schindler,63.5,178
 legs_15_pct_of_won,2026,tv,15,38552,Josh Rock,63.2,239
 legs_15_pct_of_won,2026,tv,16,22,James Wade,63.1,271
 legs_15_pct_of_won,2026,tv,17,31041,Rob Cross,62.4,125
-legs_15_pct_of_won,2026,tv,18,876,Stephen Bunting,61.8,296
-legs_15_pct_of_won,2026,tv,19,33091,Gian van Veen,61.7,431
-legs_15_pct_of_won,2026,tv,20,32895,Kevin Doets,61.5,182
-legs_15_pct_of_won,2026,tv,21,38279,Charlie Manby,61.4,57
-legs_15_pct_of_won,2026,tv,21,32037,Ryan Searle,61.4,132
-legs_15_pct_of_won,2026,tv,23,30844,Jermaine Wattimena,61.3,106
-legs_15_pct_of_won,2026,tv,24,30859,Jonny Clayton,61,426
-legs_15_pct_of_won,2026,tv,25,224,Krzysztof Ratajski,60.7,122
-legs_15_pct_of_won,2026,tv,25,33144,Keane Barry,60.7,56
+legs_15_pct_of_won,2026,tv,18,37349,Alan Soutar,62.3,53
+legs_15_pct_of_won,2026,tv,18,876,Stephen Bunting,62.3,310
+legs_15_pct_of_won,2026,tv,20,33091,Gian van Veen,61.8,442
+legs_15_pct_of_won,2026,tv,21,32895,Kevin Doets,61.5,182
+legs_15_pct_of_won,2026,tv,22,32037,Ryan Searle,61.4,132
+legs_15_pct_of_won,2026,tv,22,38279,Charlie Manby,61.4,57
+legs_15_pct_of_won,2026,tv,24,30844,Jermaine Wattimena,61.3,106
+legs_15_pct_of_won,2026,tv,25,30859,Jonny Clayton,61,426
 legs_15_pct_of_won,0,all,1,40676,Luke Littler,74.2,3212
 legs_15_pct_of_won,0,all,2,11788,Gerwyn Price,69.5,2780
-legs_15_pct_of_won,0,all,3,32102,Luke Humphries,69,3104
-legs_15_pct_of_won,0,all,4,4,Gary Anderson,68.6,1730
+legs_15_pct_of_won,0,all,3,32102,Luke Humphries,69,3116
+legs_15_pct_of_won,0,all,4,4,Gary Anderson,68.6,1743
 legs_15_pct_of_won,0,all,5,19,Michael van Gerwen,65.7,2438
 legs_15_pct_of_won,0,all,6,38552,Josh Rock,65.4,2163
 legs_15_pct_of_won,0,all,7,11843,Chris Dobey,65.3,2683
-legs_15_pct_of_won,0,all,8,754,Ross Smith,64.2,2675
-legs_15_pct_of_won,0,all,9,876,Stephen Bunting,63.9,2854
-legs_15_pct_of_won,0,all,10,246,Dirk van Duijvenbode,63.8,2317
+legs_15_pct_of_won,0,all,8,754,Ross Smith,64.3,2687
+legs_15_pct_of_won,0,all,9,876,Stephen Bunting,63.9,2868
 legs_15_pct_of_won,0,all,10,11821,Nathan Aspinall,63.8,2055
+legs_15_pct_of_won,0,all,10,246,Dirk van Duijvenbode,63.8,2317
 legs_15_pct_of_won,0,all,12,31041,Rob Cross,63.6,2231
 legs_15_pct_of_won,0,all,13,32956,Wessel Nijman,63.4,3362
 legs_15_pct_of_won,0,all,14,32037,Ryan Searle,63.2,2087
 legs_15_pct_of_won,0,all,15,36314,Damon Heta,62.8,2435
-legs_15_pct_of_won,0,all,16,33091,Gian van Veen,62.7,3183
+legs_15_pct_of_won,0,all,16,33091,Gian van Veen,62.7,3194
 legs_15_pct_of_won,0,all,17,30859,Jonny Clayton,62.5,2630
 legs_15_pct_of_won,0,all,18,31356,Danny Noppert,62.3,2600
 legs_15_pct_of_won,0,all,19,30844,Jermaine Wattimena,60.7,2484
@@ -640,30 +639,30 @@ legs_15_pct_of_won,0,all,20,30829,Mike De Decker,60.3,2042
 legs_15_pct_of_won,0,all,21,22,James Wade,60,2250
 legs_15_pct_of_won,0,all,22,224,Krzysztof Ratajski,59.9,2158
 legs_15_pct_of_won,0,all,23,2040,Cameron Menzies,59.5,2234
-legs_15_pct_of_won,0,all,24,11902,Martin Schindler,59.4,2066
 legs_15_pct_of_won,0,all,24,11804,Luke Woodhouse,59.4,2256
-legs_15_pct_of_won,0,tv,1,40676,Luke Littler,76.7,1898
-legs_15_pct_of_won,0,tv,2,11788,Gerwyn Price,69.2,1316
-legs_15_pct_of_won,0,tv,3,32102,Luke Humphries,69,1599
+legs_15_pct_of_won,0,all,24,11902,Martin Schindler,59.4,2066
+legs_15_pct_of_won,0,tv,1,40676,Luke Littler,76.6,2059
+legs_15_pct_of_won,0,tv,2,11788,Gerwyn Price,69.1,1406
+legs_15_pct_of_won,0,tv,3,32102,Luke Humphries,69,1720
 legs_15_pct_of_won,0,tv,4,32956,Wessel Nijman,68.5,219
 legs_15_pct_of_won,0,tv,5,38552,Josh Rock,67.1,562
 legs_15_pct_of_won,0,tv,6,153,William O'Connor,66.9,121
-legs_15_pct_of_won,0,tv,7,19,Michael van Gerwen,66.8,1092
-legs_15_pct_of_won,0,tv,8,33091,Gian van Veen,65.8,783
-legs_15_pct_of_won,0,tv,9,4,Gary Anderson,65.7,399
-legs_15_pct_of_won,0,tv,10,754,Ross Smith,65.2,417
+legs_15_pct_of_won,0,tv,7,19,Michael van Gerwen,66.8,1176
+legs_15_pct_of_won,0,tv,8,4,Gary Anderson,66,412
+legs_15_pct_of_won,0,tv,9,754,Ross Smith,65.7,429
+legs_15_pct_of_won,0,tv,9,33091,Gian van Veen,65.7,794
 legs_15_pct_of_won,0,tv,11,22,James Wade,64.8,610
-legs_15_pct_of_won,0,tv,12,36303,Justin Hood,64.7,116
-legs_15_pct_of_won,0,tv,13,32079,Callan Rydz,63.7,146
-legs_15_pct_of_won,0,tv,14,32627,Tom Sykes,63.6,88
-legs_15_pct_of_won,0,tv,15,11821,Nathan Aspinall,63.5,765
-legs_15_pct_of_won,0,tv,16,11902,Martin Schindler,63.4,352
-legs_15_pct_of_won,0,tv,17,876,Stephen Bunting,63.2,788
-legs_15_pct_of_won,0,tv,18,34245,Dimitri Van den Bergh,63.1,298
-legs_15_pct_of_won,0,tv,19,231,Andrew Gilding,63,227
-legs_15_pct_of_won,0,tv,19,224,Krzysztof Ratajski,63,332
-legs_15_pct_of_won,0,tv,21,31041,Rob Cross,62.7,722
-legs_15_pct_of_won,0,tv,22,104,Michael Smith,62.5,518
-legs_15_pct_of_won,0,tv,22,32037,Ryan Searle,62.5,339
-legs_15_pct_of_won,0,tv,24,11843,Chris Dobey,62.4,442
+legs_15_pct_of_won,0,tv,12,36303,Justin Hood,64.7,119
+legs_15_pct_of_won,0,tv,13,31041,Rob Cross,64.3,792
+legs_15_pct_of_won,0,tv,14,876,Stephen Bunting,63.8,867
+legs_15_pct_of_won,0,tv,15,32079,Callan Rydz,63.7,146
+legs_15_pct_of_won,0,tv,16,11821,Nathan Aspinall,63.6,872
+legs_15_pct_of_won,0,tv,16,32627,Tom Sykes,63.6,88
+legs_15_pct_of_won,0,tv,18,11843,Chris Dobey,63.5,520
+legs_15_pct_of_won,0,tv,19,11902,Martin Schindler,63.4,352
+legs_15_pct_of_won,0,tv,20,34245,Dimitri Van den Bergh,63.1,298
+legs_15_pct_of_won,0,tv,21,224,Krzysztof Ratajski,63,332
+legs_15_pct_of_won,0,tv,21,33014,Niels Zonneveld,63,189
+legs_15_pct_of_won,0,tv,23,104,Michael Smith,62.5,518
+legs_15_pct_of_won,0,tv,23,32037,Ryan Searle,62.5,339
 legs_15_pct_of_won,0,tv,25,32081,Connor Scutt,62.3,159

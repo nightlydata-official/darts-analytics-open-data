@@ -419,6 +419,7 @@ participant_id,name,kind,series,season,tournament_id,date
 224,Krzysztof Ratajski,tour,players-championship,2019,9169,2019-06-22
 142,Dave Chisnall,tour,european-tour,2019,9168,2019-06-16
 76,Ian White,tour,european-tour,2019,9162,2019-05-26
+19,Michael van Gerwen,major,premier-league,2019,9161,2019-05-23
 31014,Harry Ward,tour,players-championship,2019,9160,2019-05-19
 859,Glen Durrant,tour,players-championship,2019,9159,2019-05-18
 76,Ian White,tour,european-tour,2019,9153,2019-05-12
@@ -475,6 +476,7 @@ participant_id,name,kind,series,season,tournament_id,date
 146,Mensur Suljovic,tour,world-series,2018,8830,2018-05-25
 39188,Josh Payne,tour,players-championship,2018,8843,2018-05-20
 4,Gary Anderson,tour,players-championship,2018,8842,2018-05-19
+19,Michael van Gerwen,major,premier-league,2018,8829,2018-05-17
 19,Michael van Gerwen,tour,european-tour,2018,8815,2018-05-13
 19,Michael van Gerwen,tour,european-tour,2018,8814,2018-05-06
 668,Jeffrey De Zwaan,tour,players-championship,2018,8841,2018-04-29
@@ -526,6 +528,7 @@ participant_id,name,kind,series,season,tournament_id,date
 4,Gary Anderson,tour,world-series,2017,8706,2017-05-25
 31041,Rob Cross,tour,players-championship,2017,8718,2017-05-21
 139,Peter Wright,tour,players-championship,2017,8717,2017-05-20
+19,Michael van Gerwen,major,premier-league,2017,8700,2017-05-18
 104,Michael Smith,tour,european-tour,2017,8704,2017-05-14
 139,Peter Wright,tour,european-tour,2017,8703,2017-05-07
 4,Gary Anderson,tour,players-championship,2017,8716,2017-04-30
@@ -575,6 +578,7 @@ participant_id,name,kind,series,season,tournament_id,date
 4,Gary Anderson,tour,world-series,2016,8287,2016-05-26
 211,Benito van de Pas,tour,players-championship,2016,8739,2016-05-22
 11788,Gerwyn Price,tour,players-championship,2016,8738,2016-05-21
+19,Michael van Gerwen,major,premier-league,2016,8249,2016-05-19
 22,James Wade,tour,european-tour,2016,8248,2016-05-13
 19,Michael van Gerwen,tour,european-tour,2016,8247,2016-05-06
 11788,Gerwyn Price,tour,players-championship,2016,8737,2016-05-01
@@ -616,6 +620,7 @@ participant_id,name,kind,series,season,tournament_id,date
 19,Michael van Gerwen,tour,world-series,2015,8076,2015-05-28
 139,Peter Wright,tour,players-championship,2015,8083,2015-05-24
 142,Dave Chisnall,tour,players-championship,2015,8082,2015-05-23
+4,Gary Anderson,major,premier-league,2015,8075,2015-05-21
 228,Joe Murnan,tour,players-championship,2015,8081,2015-05-17
 332,Phil Taylor,tour,players-championship,2015,8073,2015-05-16
 741,Keegan Brown,tour,players-championship,2015,8072,2015-05-03
@@ -659,11 +664,13 @@ participant_id,name,kind,series,season,tournament_id,date
 19,Michael van Gerwen,tour,world-series,2014,1498,2014-05-29
 25,Terry Jenkins,tour,players-championship,2014,1490,2014-05-25
 139,Peter Wright,tour,players-championship,2014,1489,2014-05-24
+317,Raymond van Barneveld,major,premier-league,2014,1428,2014-05-22
 13,Robert Thornton,tour,players-championship,2014,1488,2014-05-04
 13,Robert Thornton,tour,players-championship,2014,1487,2014-05-03
 332,Phil Taylor,tour,european-tour,2014,1478,2014-04-19
 13,Robert Thornton,tour,players-championship,2014,1486,2014-04-13
 136,Brendan Dolan,tour,players-championship,2014,1485,2014-04-12
+332,Phil Taylor,tour,players-championship,2014,1484,2014-03-23
 4,Gary Anderson,tour,players-championship,2014,1483,2014-03-22
 19,Michael van Gerwen,tour,players-championship,2014,1482,2014-03-16
 4,Gary Anderson,tour,players-championship,2014,1481,2014-03-15
@@ -700,6 +707,7 @@ participant_id,name,kind,series,season,tournament_id,date
 10,Jamie Caven,tour,players-championship,2013,1154,2013-05-25
 19,Michael van Gerwen,tour,world-series,2013,1204,2013-05-23
 19,Michael van Gerwen,tour,european-tour,2013,1153,2013-05-17
+19,Michael van Gerwen,major,premier-league,2013,1183,2013-05-16
 19,Michael van Gerwen,tour,players-championship,2013,1152,2013-05-05
 13,Robert Thornton,tour,players-championship,2013,1151,2013-05-04
 24,Wes Newton,tour,european-tour,2013,1145,2013-03-30
@@ -731,6 +739,7 @@ participant_id,name,kind,series,season,tournament_id,date
 13,Robert Thornton,major,uk-open,2012,71,2012-06-07
 142,Dave Chisnall,tour,players-championship,2012,110,2012-05-27
 142,Dave Chisnall,tour,players-championship,2012,109,2012-05-26
+332,Phil Taylor,major,premier-league,2012,46,2012-05-17
 137,Justin Pipe,tour,european-tour,2012,8324,2012-04-27
 142,Dave Chisnall,tour,players-championship,2012,25,2012-03-11
 332,Phil Taylor,tour,players-championship,2012,8782,2012-03-10
@@ -766,12 +775,14 @@ participant_id,name,kind,series,season,tournament_id,date
 22,James Wade,major,uk-open,2011,76,2011-06-02
 5,Paul Nicholson,tour,players-championship,2011,176,2011-05-22
 4,Gary Anderson,tour,players-championship,2011,175,2011-05-21
+4,Gary Anderson,major,premier-league,2011,810,2011-05-19
 15,Vincent van der voort,tour,players-championship,2011,174,2011-05-15
 36,John Part,tour,players-championship,2011,173,2011-05-14
 24,Wes Newton,tour,players-championship,2011,168,2011-03-27
 5,Paul Nicholson,tour,players-championship,2011,167,2011-03-26
 36,John Part,tour,players-championship,2011,162,2011-02-20
 10,Jamie Caven,tour,players-championship,2011,161,2011-02-19
+332,Phil Taylor,major,players-championship-finals,2011,180,2011-02-03
 18,Ronnie Baxter,tour,players-championship,2011,160,2011-01-30
 34,Mervyn King,tour,players-championship,2011,159,2011-01-29
 133,Adrian Lewis,major,world-championship,2010,36,2010-12-16
@@ -803,6 +814,7 @@ participant_id,name,kind,series,season,tournament_id,date
 18,Ronnie Baxter,tour,players-championship,2010,208,2010-06-13
 4,Gary Anderson,tour,players-championship,2010,207,2010-06-12
 332,Phil Taylor,major,uk-open,2010,206,2010-06-03
+332,Phil Taylor,major,premier-league,2010,924,2010-05-24
 332,Phil Taylor,tour,players-championship,2010,205,2010-05-16
 9,Simon Whitlock,tour,players-championship,2010,204,2010-05-15
 9,Simon Whitlock,tour,players-championship,2010,202,2010-05-08
@@ -818,6 +830,22 @@ participant_id,name,kind,series,season,tournament_id,date
 29,Denis Ovens,tour,players-championship,2010,185,2010-02-07
 37,Colin Lloyd,tour,players-championship,2010,184,2010-02-06
 5,Paul Nicholson,major,players-championship-finals,2010,47,2010-01-28
+332,Phil Taylor,major,world-championship,2009,494,2009-12-18
+332,Phil Taylor,major,grand-slam,2009,866,2009-11-14
+27,Colin Osborne,tour,players-championship,2009,492,2009-11-08
+24,Wes Newton,tour,players-championship,2009,491,2009-11-07
+332,Phil Taylor,major,european-championship,2009,490,2009-10-29
+22,James Wade,tour,players-championship,2009,489,2009-10-25
+20,Steve Beaton,tour,players-championship,2009,488,2009-10-24
+332,Phil Taylor,tour,players-championship,2009,487,2009-10-18
+332,Phil Taylor,major,world-grand-prix,2009,486,2009-10-05
+332,Phil Taylor,tour,players-championship,2009,485,2009-10-04
+133,Adrian Lewis,tour,players-championship,2009,484,2009-10-03
+10,Jamie Caven,tour,players-championship,2009,483,2009-09-06
+133,Adrian Lewis,tour,players-championship,2009,482,2009-09-05
+37,Colin Lloyd,tour,players-championship,2009,480,2009-08-22
+68,Dennis Priestley,tour,players-championship,2009,479,2009-08-16
+5,Paul Nicholson,tour,players-championship,2009,478,2009-08-09
 332,Phil Taylor,major,world-matchplay,2009,477,2009-07-19
 18,Ronnie Baxter,tour,players-championship,2009,475,2009-06-30
 23,Mark Walsh,tour,players-championship,2009,473,2009-06-21
@@ -825,6 +853,7 @@ participant_id,name,kind,series,season,tournament_id,date
 27,Colin Osborne,tour,players-championship,2009,471,2009-06-14
 23,Mark Walsh,tour,players-championship,2009,470,2009-06-13
 332,Phil Taylor,major,uk-open,2009,469,2009-06-07
+22,James Wade,major,premier-league,2009,896,2009-05-25
 4,Gary Anderson,tour,players-championship,2009,466,2009-05-09
 22,James Wade,tour,players-championship,2009,464,2009-04-18
 19,Michael van Gerwen,tour,players-championship,2009,462,2009-04-11
@@ -868,6 +897,7 @@ participant_id,name,kind,series,season,tournament_id,date
 68,Dennis Priestley,tour,players-championship,2008,417,2008-06-15
 332,Phil Taylor,tour,players-championship,2008,416,2008-06-14
 22,James Wade,major,uk-open,2008,415,2008-06-05
+332,Phil Taylor,major,premier-league,2008,8440,2008-05-26
 317,Raymond van Barneveld,tour,players-championship,2008,413,2008-04-26
 34,Mervyn King,tour,players-championship,2008,412,2008-04-19
 332,Phil Taylor,tour,players-championship,2008,411,2008-04-12
@@ -899,6 +929,7 @@ participant_id,name,kind,series,season,tournament_id,date
 25,Terry Jenkins,tour,players-championship,2007,1338,2007-06-16
 317,Raymond van Barneveld,major,uk-open,2007,1029,2007-06-10
 26,Roland Scholten,tour,players-championship,2007,8483,2007-06-03
+332,Phil Taylor,major,premier-league,2007,1026,2007-05-28
 16,Peter Manley,tour,players-championship,2007,1361,2007-04-29
 25,Terry Jenkins,tour,players-championship,2007,8482,2007-04-15
 317,Raymond van Barneveld,tour,players-championship,2007,1067,2007-03-24
@@ -916,6 +947,7 @@ participant_id,name,kind,series,season,tournament_id,date
 317,Raymond van Barneveld,tour,players-championship,2006,8471,2006-06-18
 37,Colin Lloyd,tour,players-championship,2006,8470,2006-06-17
 317,Raymond van Barneveld,major,uk-open,2006,1335,2006-06-09
+332,Phil Taylor,major,premier-league,2006,1047,2006-05-29
 332,Phil Taylor,tour,world-series,2006,1048,2006-05-20
 68,Dennis Priestley,tour,players-championship,2006,8458,2006-01-21
 332,Phil Taylor,major,world-championship,2005,1085,2005-12-19
@@ -930,6 +962,7 @@ participant_id,name,kind,series,season,tournament_id,date
 37,Colin Lloyd,tour,players-championship,2005,8532,2005-06-19
 18,Ronnie Baxter,tour,players-championship,2005,1074,2005-06-18
 332,Phil Taylor,major,uk-open,2005,8351,2005-06-11
+332,Phil Taylor,major,premier-league,2005,1071,2005-05-30
 332,Phil Taylor,major,world-championship,2004,1137,2004-12-26
 39,Mark Dudbridge,tour,players-championship,2004,8387,2004-11-13
 18,Ronnie Baxter,tour,players-championship,2004,8388,2004-11-06
